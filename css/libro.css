@@ -1,0 +1,239 @@
+/* =========================================================
+   BEYOND PHYSICS — Estilos del libro interactivo
+   Principio: una columna de lectura, pocos colores y pocos
+   recuadros. La jerarquía la dan los títulos y el espacio.
+   Colores: violeta (acción y títulos), gris (texto secundario)
+   y solo dos acentos: verde (correcto/resultado) y rojo (cuidado).
+   ========================================================= */
+
+.saltar { position: absolute; left: -999px; top: 0; background: var(--violeta); color: #fff; padding: 8px 12px; z-index: 100; }
+.saltar:focus { left: 10px; }
+body { background: #FBF9FA; }
+
+/* ---------- Distribución: índice a la izquierda + columna de lectura ---------- */
+.libro-cuerpo { max-width: 1120px; margin: 0 auto; padding: 0 20px 70px; display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 48px; align-items: start; }
+.libro-principal, .libro-contenido, .libro-ubicacion, .libro-lateral { min-width: 0; }
+.libro-principal { max-width: 780px; }
+
+/* Ubicación: capítulo actual y progreso */
+.libro-ubicacion { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; padding: 18px 0 14px; border-bottom: 1px solid var(--borde); margin-bottom: 30px; }
+.libro-capitulo { margin: 0; font-size: 14px; font-weight: 700; color: var(--texto-suave); flex: 1; min-width: 200px; }
+.boton-indice-lecciones { display: none; font: inherit; font-size: 14px; font-weight: 700; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--borde); background: var(--blanco); color: var(--violeta); cursor: pointer; }
+.boton-indice-lecciones[aria-expanded="true"] { background: var(--violeta); color: #fff; border-color: var(--violeta); }
+.libro-progreso { flex-basis: 100%; }
+.barra-progreso { height: 4px; background: #EEE6EC; border-radius: 99px; overflow: hidden; }
+.barra-progreso i { display: block; height: 100%; width: 0; background: var(--violeta); border-radius: 99px; transition: width .4s; }
+.subnav-capitulo { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 14px; }
+.subnav-capitulo a { text-decoration: none; color: var(--texto-suave); font-weight: 600; }
+.subnav-capitulo a[aria-current] { color: var(--violeta); font-weight: 800; text-decoration: underline; text-underline-offset: 4px; }
+
+/* Índice lateral de lecciones (en computadora siempre visible) */
+.libro-indice { position: sticky; top: 84px; max-height: calc(100vh - 100px); overflow-y: auto; padding: 18px 0; }
+.libro-indice-titulo { margin: 0 10px 8px; font-size: 12px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: var(--ciruela); }
+.libro-indice ol { list-style: none; margin: 0; padding: 0; }
+.libro-indice a { display: flex; gap: 10px; align-items: baseline; padding: 7px 10px; border-radius: 8px; text-decoration: none; color: var(--texto); font-size: 14px; line-height: 1.35; }
+.libro-indice a:hover { background: #F4EDF3; }
+.libro-indice a[aria-current] { color: var(--violeta); font-weight: 700; background: #F4EDF3; }
+.libro-indice .num { min-width: 26px; font: 600 12px "DM Mono", monospace; color: var(--texto-suave); }
+.libro-indice a.leida .num { color: #2B8A3E; }
+.libro-indice a.leida .num::after { content: " ✓"; }
+.libro-indice-pie { margin: 8px 10px 0; font-size: 12px; color: var(--texto-suave); }
+@media (min-width: 1001px) { .libro-indice[hidden] { display: block; } }
+@media (max-width: 1000px) {
+  .libro-cuerpo { grid-template-columns: minmax(0, 1fr); gap: 0; max-width: 820px; }
+  .libro-lateral { position: fixed; left: 16px; right: 16px; top: 76px; z-index: 60; }
+  .boton-indice-lecciones { display: inline-block; }
+  .libro-indice { position: static; max-height: none; border: 1px solid var(--borde); border-radius: 14px; background: var(--blanco); padding: 10px; max-height: 70vh; overflow-y: auto; box-shadow: 0 18px 40px rgba(30,21,48,.16); }
+  .libro-indice[hidden] { display: none; }
+}
+
+/* ---------- Lección ---------- */
+.js [data-libro] .leccion { display: none; }
+.js [data-libro] .leccion.activa { display: block; }
+.leccion, .libro-contenido { scroll-margin-top: 80px; }
+.leccion-cabecera { margin-bottom: 26px; }
+.leccion-num { margin: 0 0 6px; font-size: 13px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: var(--ciruela); }
+.leccion-cabecera h2 { font-size: clamp(26px, 4vw, 34px); margin: 0 0 8px; }
+.leccion-meta { margin: 0; font-size: 15px; color: var(--texto-suave); }
+.indicador-partes { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 16px; font-size: 13px; color: var(--texto-suave); }
+.indicador-partes[hidden] { display: none; }
+.segmentos { display: inline-flex; gap: 4px; }
+.segmentos i { width: 26px; height: 4px; border-radius: 99px; background: #E6DCE4; }
+.segmentos i.hecho { background: var(--violeta); }
+.enlace-boton { font: inherit; font-size: 13px; background: none; border: 0; padding: 0; color: var(--ciruela); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.enlace-boton:hover { color: var(--violeta); }
+
+.leccion-cuerpo { font-size: 17px; line-height: 1.7; }
+.leccion-cuerpo p, .leccion-cuerpo li { font-size: 17px; }
+.leccion-cuerpo p { margin: 0 0 16px; }
+.leccion-cuerpo li { margin-bottom: 8px; }
+.leccion-cuerpo h3 { font-size: 22px; margin: 34px 0 12px; color: var(--texto); }
+.parte-leccion > h3:first-child, .parte-leccion > section:first-child > h3:first-child { margin-top: 0; }
+.parte-leccion[hidden] { display: none; }
+.js .parte-leccion:not([hidden]) { animation: aparecer .25s ease-out; }
+@keyframes aparecer { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .js .parte-leccion:not([hidden]) { animation: none; } }
+
+/* Botón "Continuar" dentro de la lección */
+.pasos-leccion { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 34px; padding-top: 22px; border-top: 1px solid var(--borde); }
+.pasos-leccion[hidden] { display: none; }
+.pasos-leccion .boton { max-width: 100%; white-space: normal; text-align: center; }
+
+/* Navegación entre lecciones (solo al terminar la lección aparece "Siguiente") */
+.leccion-nav { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; margin-top: 34px; padding-top: 22px; border-top: 1px solid var(--borde); }
+.leccion-nav.solo-volver { border-top: 0; padding-top: 0; margin-top: 18px; }
+.leccion-nav .nav-anterior { font-size: 14px; color: var(--texto-suave); text-decoration: none; }
+.leccion-nav .nav-anterior:hover { color: var(--violeta); }
+.leccion-nav .nav-siguiente { display: inline-flex; flex-direction: column; align-items: flex-start; padding: 12px 22px; text-decoration: none; white-space: normal; }
+.leccion-nav .nav-siguiente small { font-size: 12px; font-weight: 600; opacity: .85; }
+
+/* ---------- Portada del capítulo ---------- */
+.objetivos li { margin-bottom: 6px; }
+.indice-portada { list-style: none; padding: 0; margin: 0 0 20px; }
+.indice-portada a { display: flex; gap: 12px; padding: 9px 2px; border-bottom: 1px solid var(--borde); text-decoration: none; color: var(--texto); font-size: 16px; }
+.indice-portada a:hover { color: var(--violeta); }
+.indice-portada .num { min-width: 30px; font: 600 13px "DM Mono", monospace; color: var(--ciruela); padding-top: 3px; }
+.portada-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; color: var(--texto-suave); font-size: 14px !important; }
+
+/* ---------- Apoyos (pocas variantes, sin íconos) ---------- */
+.caja { margin: 22px 0; padding: 4px 0 4px 18px; border-left: 3px solid var(--orquidea); }
+.caja-titulo { margin: 0 0 4px !important; font-size: 13px !important; font-weight: 800; letter-spacing: .5px; text-transform: uppercase; color: var(--ciruela); }
+.caja > :last-child { margin-bottom: 0; }
+.caja-idea { border-left-color: var(--violeta); }
+.caja-idea .caja-titulo { color: var(--violeta); }
+.caja-ejemplo { border-left-color: #B9AEBB; }
+.caja-ejemplo .caja-titulo { color: var(--texto-suave); }
+.caja-cuidado { border-left-color: #C8385E; }
+.caja-cuidado .caja-titulo { color: #9B2445; }
+.caja-nota { border-left-color: #B9AEBB; font-size: 15px; }
+.nota-conexion { color: var(--texto-suave); font-size: 16px; margin: 0 0 22px; }
+.nota-conexion > span { font-weight: 700; color: var(--ciruela); }
+.nota-conexion p { display: inline; font-size: 16px !important; color: inherit; }
+
+/* Contenido para profundizar (plegado) */
+.profundizar { margin: 18px 0; border: 1px solid var(--borde); border-radius: 12px; background: var(--blanco); }
+.profundizar > summary { padding: 11px 16px; font-size: 15px; font-weight: 700; color: var(--violeta); cursor: pointer; border: 0; }
+.profundizar[open] > summary { border-bottom: 1px solid var(--borde); }
+.profundizar-cuerpo { padding: 12px 16px 4px; }
+.profundizar-cuerpo p, .profundizar-cuerpo li { font-size: 15px !important; }
+
+/* Fórmulas */
+.tex-bloque { overflow-x: auto; overflow-y: hidden; margin: 14px 0; }
+.tex-bloque .katex-display { margin: 0.3em 0; }
+.tex .katex { font-size: 1.04em; }
+
+/* Diagramas: sin marco, solo cuando aportan */
+.diagrama { margin: 22px 0; }
+.diagrama svg { width: 100%; height: auto; display: block; border-radius: 12px; }
+.diagrama svg > rect:first-of-type { fill: #F5F1F4; }
+.diagrama figcaption { font-size: 14px; color: var(--texto-suave); margin-top: 8px; }
+.d-txt { font: 600 13px "Manrope", Arial, sans-serif; fill: #3D3447; }
+
+/* Tablas */
+.tabla-simple { border-collapse: collapse; margin: 16px 0; font-size: 15px; display: block; width: max-content; max-width: 100%; overflow-x: auto; }
+.tabla-simple th, .tabla-simple td { border: 0; border-bottom: 1px solid var(--borde); padding: 8px 14px 8px 0; text-align: left; vertical-align: top; background: none; }
+.tabla-simple th { color: var(--texto-suave); font-size: 13px; font-weight: 700; background: none; }
+.tabla-simple td:first-child, .tabla-variables td:first-child { font-family: inherit; color: inherit; width: auto; }
+.tabla-variables td:first-child { width: 70px; }
+
+/* ---------- Ficha de fórmula ---------- */
+.ficha-formula { scroll-margin-top: 90px; }
+.ficha-formula .tex-bloque { font-size: 1.2em; padding: 14px 0; border-top: 1px solid var(--borde); border-bottom: 1px solid var(--borde); }
+.tabla-variables { width: 100%; border-collapse: collapse; font-size: 15px; margin: 6px 0 12px; }
+.tabla-variables th, .tabla-variables td { border: 0; border-bottom: 1px solid var(--borde); padding: 7px 8px 7px 0; text-align: left; background: none; }
+.tabla-variables th { font-size: 12px; color: var(--texto-suave); text-transform: uppercase; letter-spacing: .5px; background: none; }
+
+/* ---------- Ejercicio resuelto (paso a paso) ---------- */
+.origen-ejercicio { font-size: 13px !important; color: var(--texto-suave); margin: -6px 0 12px !important; }
+.ejercicio-pasos { border: 1px solid var(--borde); border-radius: 14px; background: var(--blanco); padding: 14px 18px; }
+.ejercicio-cabeza { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 13px; color: var(--violeta); margin-bottom: 8px; }
+.ejercicio-cabeza .puntos { display: inline-flex; gap: 4px; }
+.ejercicio-cabeza .puntos i { width: 18px; height: 4px; border-radius: 99px; background: #E6DCE4; }
+.ejercicio-cabeza .puntos i.hecho { background: var(--violeta); }
+.grupo-paso[hidden] { display: none; }
+.grupo-titulo { font-size: 17px !important; font-weight: 800; margin: 4px 0 8px !important; }
+.ejercicio-botones { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--borde); }
+.ejercicio-botones .enlace-boton { margin-left: auto; }
+
+/* ---------- Simulación dentro de la lección ----------
+   En pantallas anchas, el simulador ocupa más que la columna de texto. */
+.bloque-simulacion { margin: 10px 0 24px; }
+@media (min-width: 1001px) { .libro-contenido .sim-cuerpo { grid-template-columns: minmax(0, 1fr) 260px; } }
+
+
+/* ---------- Autoevaluación: una pregunta a la vez ---------- */
+.quiz { border: 1px solid var(--borde); border-radius: 14px; background: var(--blanco); padding: 18px 20px; }
+.quiz h3 { margin: 0 0 12px !important; font-size: 20px !important; }
+.pregunta[hidden] { display: none; }
+.pregunta .enunciado { font-weight: 700; margin: 0 0 12px !important; }
+.nivel { display: block; font-size: 12px; font-weight: 700; color: var(--texto-suave); margin-bottom: 4px; text-transform: uppercase; letter-spacing: .5px; }
+.opciones { display: flex; flex-direction: column; gap: 8px; }
+.opciones button { font: inherit; font-size: 16px; text-align: left; padding: 11px 14px; border-radius: 10px; border: 1px solid var(--borde); background: var(--blanco); cursor: pointer; }
+.opciones button:hover:not(:disabled) { border-color: var(--orquidea); }
+.opciones button:disabled { cursor: default; color: var(--texto-suave); }
+.opciones button.correcta { border-color: #2B8A3E; color: var(--texto); font-weight: 700; box-shadow: inset 3px 0 0 #2B8A3E; }
+.opciones button.incorrecta { border-color: #C8385E; color: var(--texto); box-shadow: inset 3px 0 0 #C8385E; }
+.retro { margin-top: 12px; }
+.retro p { font-size: 15px !important; margin: 0 0 6px !important; }
+.retro .veredicto { font-weight: 800; }
+.acierto .retro .veredicto { color: #2B6A43; }
+.fallo .retro .veredicto { color: #9B2445; }
+.quiz-pie { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-top: 14px; }
+.quiz-pie [hidden] { display: none; }
+.quiz-marcador { margin: 0 !important; font-weight: 700; font-size: 15px !important; color: var(--violeta); }
+
+.retos li { margin-bottom: 12px; }
+.retos details { margin-top: 6px; }
+.resumen-capitulo h3 { margin-top: 10px !important; }
+
+/* Tarjetas que llevan a 2.1 y 2.2 (capítulo 2) */
+.dos-columnas { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0; }
+.tarjeta-concepto { padding: 4px 0 4px 16px; border-left: 3px solid var(--borde); }
+.tarjeta-concepto h4 { margin: 0 0 4px; font-size: 17px; }
+.tarjeta-concepto p { margin: 0 0 6px !important; font-size: 15px !important; }
+.enlace-tarjeta { text-decoration: none; color: var(--texto); border-left-color: var(--violeta); }
+.enlace-tarjeta h4 { color: var(--violeta); }
+
+/* Laboratorio interactivo opcional (código propio: js/vista/laboratorios.js) */
+.lab-extra .simulacion-botones { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* ---------- Índice general (portada del sitio) ---------- */
+.indice-libro { display: grid; gap: 10px; max-width: 860px; }
+.capitulo-indice { background: var(--blanco); border: 1px solid var(--borde); border-radius: 14px; overflow: hidden; }
+.capitulo-indice > summary { list-style: none; display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center; padding: 14px 18px; cursor: pointer; border: 0; }
+.capitulo-indice > summary::-webkit-details-marker { display: none; }
+.capitulo-indice .cap-num { width: 42px; height: 42px; border-radius: 12px; background: var(--violeta); color: #fff; font: 700 16px "DM Mono", monospace; display: flex; align-items: center; justify-content: center; }
+.capitulo-indice.sub { margin-left: 28px; }
+.capitulo-indice.sub .cap-num { background: var(--orquidea); }
+.capitulo-indice h3 { margin: 0; font-size: 18px; }
+.capitulo-indice p { margin: 2px 0 0; font-size: 14px; color: var(--texto-suave); }
+.cap-progreso { min-width: 110px; text-align: right; font-size: 12px; color: var(--texto-suave); }
+.cap-progreso .barra-progreso { margin-top: 4px; }
+.capitulo-indice ol { margin: 0; padding: 0 18px 12px 74px; }
+.capitulo-indice li { font-size: 15px; margin-bottom: 5px; }
+.capitulo-indice li a { text-decoration: none; }
+.capitulo-indice li.leida a::after { content: " ✓"; color: #2B8A3E; font-weight: 800; }
+.capitulo-indice .abrir { padding: 0 18px 16px 74px; margin: 0; }
+.continuar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; border: 1px solid var(--borde); background: var(--blanco); border-radius: 14px; padding: 14px 18px; margin-bottom: 14px; max-width: 860px; }
+.continuar[hidden] { display: none; }
+.continuar p { margin: 0; }
+.reiniciar-progreso { font: inherit; font-size: 12px; background: none; border: 0; color: var(--texto-suave); text-decoration: underline; cursor: pointer; }
+.boton-chico { padding: 7px 12px; font-size: 13px; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 700px) {
+  .libro-cuerpo { padding: 0 16px 50px; }
+  .leccion-cuerpo p, .leccion-cuerpo li { font-size: 16px; }
+  .leccion-cuerpo h3 { font-size: 20px; }
+  .dos-columnas { grid-template-columns: 1fr; }
+  .pasos-leccion { flex-direction: column-reverse; align-items: stretch; }
+  .pasos-leccion > span { display: none; }
+  .ejercicio-pasos, .quiz { padding: 14px; }
+  .capitulo-indice ol, .capitulo-indice .abrir { padding-left: 18px; }
+  .capitulo-indice.sub { margin-left: 0; }
+  .capitulo-indice > summary { grid-template-columns: auto 1fr; }
+  .cap-progreso { grid-column: 1 / -1; text-align: left; }
+}
+
+.aplicaciones li { margin-bottom: 12px; }
+.portada-previo { color: var(--texto-suave); }

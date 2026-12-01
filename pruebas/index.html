@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pruebas del motor físico | Beyond Physics</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+  <style>
+    main { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+    .prueba { padding: 10px 14px; border-radius: 10px; margin-bottom: 8px; background: #fff; border: 1px solid var(--borde); }
+    .prueba.ok b { color: #2F7548; }
+    .prueba.fallo { border-color: #E3A3B5; background: #FBE7EC; }
+    .prueba.fallo b { color: #9B2445; }
+    .prueba small { display: block; color: #6A6070; margin-top: 4px; font-family: "DM Mono", monospace; }
+  </style>
+</head>
+<body>
+  <!-- Abre esta página para comprobar que el motor físico calcula bien.
+       Las pruebas usan los resultados de los ejercicios del material del curso. -->
+  <main>
+    <span class="etiqueta">CONTROL DE CALIDAD</span>
+    <h1>Pruebas automáticas del motor físico</h1>
+    <p id="resumen">Ejecutando…</p>
+    <div id="lista"></div>
+    <p><a href="../index.html">← Volver al inicio</a></p>
+  </main>
+
+  <script src="../js/fisica/nucleo.js"></script>
+  <script src="../js/fisica/fuentes.js"></script>
+  <script src="../js/fisica/simulacion-base.js"></script>
+  <script src="../js/fisica/sim-puntuales.js"></script>
+  <script src="../js/fisica/sim-continuas.js"></script>
+  <script src="../js/fisica/sim-gauss.js"></script>
+  <script src="../js/fisica/sim-potencial.js"></script>
+  <script src="../js/fisica/sim-capacitor.js"></script>
+  <script src="../js/fisica/registro.js"></script>
+  <script src="../js/config/ejercicios.js"></script>
+  <script src="../js/config/guias.js"></script>
+  <script src="pruebas.js"></script>
+  <script>
+    const resultados = ejecutarPruebas();
+    const fallos = resultados.filter((r) => !r.ok).length;
+    document.getElementById("resumen").innerHTML = `<b>${resultados.length - fallos} de ${resultados.length}</b> pruebas superadas.`;
+    document.getElementById("lista").innerHTML = resultados.map((r) =>
+      `<div class="prueba ${r.ok ? "ok" : "fallo"}"><b>${r.ok ? "✓" : "✗"}</b> ${r.nombre}${r.ok ? "" : `<small>${r.error}</small>`}</div>`).join("");
+  </script>
+</body>
+</html>

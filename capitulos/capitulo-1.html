@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Capítulo 1: Ley de Coulomb | Beyond Physics</title>
+  <meta name="description" content="Qué es la carga eléctrica, por qué los cuerpos cargados se atraen o se repelen y cómo calcular exactamente esa fuerza.">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="stylesheet" href="../lib/katex/katex.min.css">
+  <link rel="stylesheet" href="../css/simulador.css">
+  <link rel="stylesheet" href="../css/libro.css">
+</head>
+<!-- Página GENERADA por herramientas/libro/generar.py — edita el contenido allí y vuelve a generar. -->
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="barra">
+    <nav class="contenedor">
+      <a href="../index.html" class="logo"><span class="logo-icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="12" rx="9" ry="3.7"/><ellipse cx="12" cy="12" rx="9" ry="3.7" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.7" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg></span> Beyond <span>Physics</span></a>
+      <button class="boton-menu" aria-label="Abrir menú">☰</button>
+      <ul class="menu"><li><a href="../index.html#indice">Índice</a></li><li><a href="capitulo-1.html" class="activo">1. Coulomb</a></li><li><a href="capitulo-2.html">2. Campo</a></li><li><a href="capitulo-3.html">3. Gauss</a></li><li><a href="capitulo-4.html">4. Potencial</a></li><li><a href="capitulo-5.html">5. Capacitancia</a></li></ul>
+    </nav>
+  </header>
+
+  <div class="libro-cuerpo" data-libro data-capitulo="cap1" data-titulo-capitulo="Ley de Coulomb" data-siguiente-url="capitulo-2.html" data-siguiente-titulo="Capítulo 2: Campo eléctrico">
+    <aside class="libro-lateral">
+      <nav class="libro-indice" aria-label="Lecciones del capítulo" hidden>
+        <p class="libro-indice-titulo">Capítulo 1</p>
+        <a href="#portada" data-leccion="portada"><span class="num">·</span><span class="tit">Portada</span></a>
+        <ol><li><a href="#l1" data-leccion="l1"><span class="num">1</span><span class="tit">Introducción a las cargas eléctricas</span></a></li><li><a href="#l2" data-leccion="l2"><span class="num">2</span><span class="tit">Cargas positivas y negativas</span></a></li><li><a href="#l3" data-leccion="l3"><span class="num">3</span><span class="tit">Atracción y repulsión eléctrica</span></a></li><li><a href="#l4" data-leccion="l4"><span class="num">4</span><span class="tit">Concepto de fuerza electrostática</span></a></li><li><a href="#l5" data-leccion="l5"><span class="num">5</span><span class="tit">Ley de Coulomb</span></a></li><li><a href="#l6" data-leccion="l6"><span class="num">6</span><span class="tit">Explicación de la fórmula y sus variables</span></a></li><li><a href="#l7" data-leccion="l7"><span class="num">7</span><span class="tit">Ejercicios resueltos</span></a></li><li><a href="#l8" data-leccion="l8"><span class="num">8</span><span class="tit">Simulación interactiva de la ley de Coulomb</span></a></li><li><a href="#l9" data-leccion="l9"><span class="num">9</span><span class="tit">Actividades de práctica y autoevaluación</span></a></li><li><a href="#resumen" data-leccion="resumen"><span class="num">·</span><span class="tit">Resumen del capítulo</span></a></li></ol>
+        <p class="libro-indice-pie"><span class="texto-progreso"></span></p>
+      </nav>
+    </aside>
+    <div class="libro-principal">
+      <div class="libro-ubicacion">
+        <p class="libro-capitulo">Capítulo 1: Ley de Coulomb</p>
+        <button type="button" class="boton-indice-lecciones" aria-expanded="false">Lecciones <span class="contador-lecciones"></span></button>
+        <div class="libro-progreso" aria-label="Progreso de lectura del capítulo"><div class="barra-progreso"><i></i></div></div>
+        
+      </div>
+      <main class="libro-contenido" id="contenido">
+
+<section class="leccion" id="portada" data-titulo="Portada del capítulo" data-partes="A">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Capítulo 1</p>
+    <h2>Ley de Coulomb</h2>
+    <p class="leccion-meta">Qué es la carga eléctrica, por qué los cuerpos cargados se atraen o se repelen y cómo calcular exactamente esa fuerza.</p>
+  </header>
+  <div class="leccion-cuerpo">
+    <p class="portada-previo"><b>Antes de empezar.</b> No necesitas saber nada de electricidad. Solo usaremos ideas de Física I: qué es una <b>fuerza</b> (se mide en newtons), que las fuerzas son <b>vectores</b> (tienen magnitud y dirección) y la <b>tercera ley de Newton</b> (acción y reacción). También repasaremos la notación científica: 10⁻⁶ = 0.000001.</p>
+  </div>
+</section>
+<section class="leccion" id="l1" data-titulo="Introducción a las cargas eléctricas" data-etiqueta="Lección 1 de 9" data-partes="BC">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 1 de 9</p>
+    <h2>Introducción a las cargas eléctricas</h2>
+    <p class="leccion-meta">Aprenderás qué es la carga, de dónde viene y en qué unidades se mide.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>¿Alguna vez frotaste un globo en tu cabello y después lo pegaste a la pared? ¿O sentiste un pequeño "toque" al tocar la manija de una puerta después de caminar sobre una alfombra? Detrás de esos fenómenos hay una propiedad de la materia llamada <b>carga eléctrica</b>.</p>
+<aside class="caja caja-idea"><p class="caja-titulo">¿Qué es la carga eléctrica?</p><p>La carga eléctrica es una <b>propiedad</b> de las partículas (como la masa) que hace que se ejerzan fuerzas entre ellas. Hay dos tipos: <b>positiva (+)</b> y <b>negativa (−)</b>.</p></aside>
+<h3>¿De dónde viene la carga?</h3>
+<p>Toda la materia está hecha de átomos. Cada átomo tiene un <b>núcleo</b> con protones (carga +) y neutrones (sin carga), y a su alrededor se mueven los <b>electrones</b> (carga −).</p>
+<figure class="diagrama"><svg viewBox="0 0 560 220" role="img" aria-label="Átomo con protones, neutrones y electrones" class="svg-diagrama"><defs>
+  <marker id="fc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E8590C"/></marker>
+  <marker id="ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2B8A3E"/></marker>
+  <marker id="fv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#613D90"/></marker>
+  <marker id="fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8E8496"/></marker>
+</defs><rect width="560" height="220" rx="12" fill="#FBF8FA"/><g fill="none" stroke="#B177B0" stroke-width="1.6"><ellipse cx="150" cy="110" rx="110" ry="40"/><ellipse cx="150" cy="110" rx="110" ry="40" transform="rotate(60 150 110)"/><ellipse cx="150" cy="110" rx="110" ry="40" transform="rotate(120 150 110)"/></g><circle cx="141" cy="104" r="7" fill="#C8385E"/><text x="141" y="106.66" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">+</text><circle cx="158" cy="103" r="7" fill="#8E8496"/><text x="158" y="105.66" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">0</text><circle cx="150" cy="118" r="7" fill="#C8385E"/><text x="150" y="120.66" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">+</text><circle cx="140" cy="118" r="7" fill="#8E8496"/><text x="140" y="120.66" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">0</text><circle cx="160" cy="116" r="7" fill="#C8385E"/><text x="160" y="118.66" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">+</text><circle cx="150" cy="109" r="7" fill="#8E8496"/><text x="150" y="111.66" text-anchor="middle" fill="#fff" font-size="8" font-weight="700">0</text><circle cx="251.29886452072094" cy="123.68080573302674" r="8" fill="#3E6FC4"/><text x="251.29886452072094" y="126.72080573302675" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">−</text><circle cx="67.42040903177418" cy="135.7115043874616" r="8" fill="#3E6FC4"/><text x="67.42040903177418" y="138.75150438746158" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">−</text><circle cx="131.28072644750492" cy="70.60768987951168" r="8" fill="#3E6FC4"/><text x="131.28072644750492" y="73.64768987951169" text-anchor="middle" fill="#fff" font-size="10" font-weight="700">−</text><text x="420" y="70" text-anchor="middle" class="d-txt">Núcleo: protones (+) y neutrones (0)</text><text x="420" y="95" text-anchor="middle" class="d-txt">Electrones (−) alrededor del núcleo</text><text x="420" y="140" text-anchor="middle" class="d-txt">Carga del protón: +1.602 × 10⁻¹⁹ C</text><text x="420" y="165" text-anchor="middle" class="d-txt">Carga del electrón: −1.602 × 10⁻¹⁹ C</text></svg><figcaption>Un átomo neutro tiene tantos protones como electrones: sus cargas se compensan.</figcaption></figure>
+<p>La carga de un protón y la de un electrón tienen exactamente el mismo valor, pero signo contrario. Ese valor se llama <b>carga elemental</b>:</p>
+<div class="tex-bloque">e = 1.602\times10^{-19}\ \text{C}</div>
+<p>La letra <b>C</b> es el <b>coulomb</b>, la unidad de carga del Sistema Internacional. Un coulomb es muchísima carga: equivale a unos 6.24 × 10¹⁸ electrones. Por eso en los ejercicios usaremos casi siempre submúltiplos:</p>
+<table class="tabla-simple"><thead><tr><th>Prefijo</th><th>Símbolo</th><th>Equivale a</th></tr></thead><tbody>
+<tr><td>micro</td><td>μC</td><td>10⁻⁶ C</td></tr><tr><td>nano</td><td>nC</td><td>10⁻⁹ C</td></tr><tr><td>pico</td><td>pC</td><td>10⁻¹² C</td></tr></tbody></table>
+<h3>Dos reglas que nunca fallan</h3>
+<ul>
+<li><b>La carga se conserva.</b> No se crea ni se destruye: solo pasa de un cuerpo a otro. Si un globo gana electrones, tu cabello los pierde.</li>
+<li><b>La carga está cuantizada.</b> Cualquier carga es un número entero de veces e: no existe "medio electrón".</li>
+</ul>
+<aside class="caja caja-ejemplo"><p class="caja-titulo">Ejemplo</p><p>Cuando frotas el globo con tu cabello, algunos electrones pasan del cabello al globo. El globo queda con carga <b>negativa</b> (le sobran electrones) y tu cabello con carga <b>positiva</b> (le faltan). Por eso después el cabello "persigue" al globo.</p></aside>
+
+<h3>¿Para qué sirve en la vida real?</h3>
+<ul class="aplicaciones"><li><b>Impresoras láser y fotocopiadoras.</b> Un rayo láser deja zonas con carga en un tambor; las partículas de tóner, cargadas con signo opuesto, son atraídas solo a esas zonas y luego se pasan al papel. Es atracción de Coulomb dibujando cada letra.</li><li><b>Pintura electrostática de carros y electrodomésticos.</b> La pistola carga las gotas de pintura y la carrocería se conecta a tierra; las gotas son atraídas incluso hacia las partes que no están de frente, y se desperdicia mucha menos pintura que con un aerosol común.</li><li><b>Filtros de chimeneas (precipitadores electrostáticos).</b> En plantas eléctricas y cementeras se carga el humo al pasar por alambres a alto voltaje; las partículas de ceniza cargadas son atraídas a placas metálicas y retiradas antes de salir al aire.</li><li><b>Mascarillas N95.</b> Su capa filtrante está hecha de fibras con carga eléctrica permanente; atraen y retienen partículas más pequeñas que los huecos entre fibras, que de otro modo pasarían.</li><li><b>Pulseras antiestáticas en electrónica.</b> Al reparar una computadora, la carga acumulada en el cuerpo puede saltar y dañar un chip; la pulsera conectada a tierra descarga el cuerpo de forma continua.</li></ul>
+<section class="quiz" data-quiz="cap1-l1">
+  <h3>Comprueba</h3>
+  
+  <div class="pregunta" data-correcta="1" data-razon="Un cuerpo neutro tiene igual número de protones y electrones. Si gana electrones, tiene más carga − que +; los protones no se transfieren al frotar.">
+    <p class="enunciado"><span class="nivel">Pregunta 1 de 2 · básico</span>Un cuerpo tiene carga negativa. ¿Qué le pasó?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Los protones están en el núcleo y no se mueven en la electrización.">Ganó protones</button><button type="button" data-i="1" data-porque="">Ganó electrones</button><button type="button" data-i="2" data-porque="Si perdiera electrones quedaría con carga positiva.">Perdió electrones</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="El prefijo micro (μ) significa 10⁻⁶: 5 μC = 5 × 10⁻⁶ C. Siempre hay que convertir a coulombs antes de usar las fórmulas.">
+    <p class="enunciado"><span class="nivel">Pregunta 2 de 2 · básico</span>¿Cuántos coulombs son 5 μC?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Ese sería el prefijo mili (m), no micro.">5 × 10⁻³ C</button><button type="button" data-i="1" data-porque="">5 × 10⁻⁶ C</button><button type="button" data-i="2" data-porque="El prefijo micro divide, no multiplica.">5 × 10⁶ C</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="quiz-pie"><p class="quiz-marcador" aria-live="polite"></p><button type="button" class="boton boton-claro boton-chico quiz-siguiente" hidden>Siguiente pregunta →</button><button type="button" class="boton boton-claro boton-chico quiz-reintentar" hidden>Reintentar</button></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l2" data-titulo="Cargas positivas y negativas" data-etiqueta="Lección 2 de 9" data-partes="C">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 2 de 9</p>
+    <h2>Cargas positivas y negativas</h2>
+    <p class="leccion-meta">Aprenderás cómo se carga un objeto y la diferencia entre conductores y aislantes.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<div class="nota-conexion"><span>Lo que ya sabes.</span> <p>En la lección anterior viste que la carga viene de protones (+) y electrones (−). Ahora veremos cómo un objeto <b>se carga</b> y por qué algunos materiales conducen la carga y otros no.</p></div>
+<p>Un objeto está <b>neutro</b> cuando tiene la misma cantidad de carga positiva que negativa. Se <b>carga</b> cuando gana o pierde electrones (los electrones son las partículas que se pueden mover; los protones están fijos en los núcleos).</p>
+<div class="dos-columnas">
+  <div class="tarjeta-concepto"><h4 style="color:#C8385E">Carga positiva (+)</h4><p>El objeto <b>perdió electrones</b>. Ejemplo: el cabello después de frotarlo con un globo; el vidrio frotado con seda.</p></div>
+  <div class="tarjeta-concepto"><h4 style="color:#3E6FC4">Carga negativa (−)</h4><p>El objeto <b>ganó electrones</b>. Ejemplo: el globo frotado con el cabello; un peine de plástico frotado con lana.</p></div>
+</div>
+<h3>Tres formas de cargar un objeto</h3>
+<ol>
+<li><b>Frotamiento:</b> al frotar dos materiales distintos, uno le "arranca" electrones al otro. Quedan con cargas iguales y opuestas.</li>
+<li><b>Contacto:</b> un objeto cargado toca a uno neutro y comparte con él parte de su carga (ambos quedan con el mismo signo).</li>
+<li><b>Inducción:</b> se acerca un objeto cargado <i>sin tocar</i>; las cargas del otro objeto se reacomodan (las opuestas se acercan). Si se conecta a tierra en ese momento, queda cargado con signo contrario.</li>
+</ol>
+<h3>Conductores y aislantes</h3>
+<p>En los <b>conductores</b> (metales, el cuerpo humano, el agua con sales) algunos electrones se mueven libremente. En los <b>aislantes</b> (plástico, vidrio, goma, aire seco) los electrones están atados a sus átomos y la carga se queda donde se depositó.</p>
+<aside class="caja caja-ejemplo"><p class="caja-titulo">Ejemplo</p><p>Los cables tienen el centro de cobre (conductor) para que circulen los electrones y un forro de plástico (aislante) para que la carga no pase a tu mano.</p></aside>
+<aside class="caja caja-cuidado"><p class="caja-titulo">Error frecuente</p><p>Decir que un cuerpo "tiene carga positiva" <b>no</b> significa que ganó protones. Significa que <b>perdió electrones</b>.</p></aside>
+
+<section class="quiz" data-quiz="cap1-l2">
+  <h3>Comprueba</h3>
+  
+  <div class="pregunta" data-correcta="1" data-razon="En la carga por contacto, los electrones sobrantes de la primera esfera se reparten entre las dos, así que ambas quedan negativas.">
+    <p class="enunciado"><span class="nivel">Pregunta 1 de 1 · básico</span>Tocas una esfera metálica cargada negativamente con otra esfera metálica neutra. ¿Con qué signo queda la segunda?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Eso pasaría por inducción con conexión a tierra, no por contacto.">Positiva</button><button type="button" data-i="1" data-porque="">Negativa</button><button type="button" data-i="2" data-porque="Al tocarse, los electrones en exceso se reparten entre ambas.">Sigue neutra</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="quiz-pie"><p class="quiz-marcador" aria-live="polite"></p><button type="button" class="boton boton-claro boton-chico quiz-siguiente" hidden>Siguiente pregunta →</button><button type="button" class="boton boton-claro boton-chico quiz-reintentar" hidden>Reintentar</button></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l3" data-titulo="Atracción y repulsión eléctrica" data-etiqueta="Lección 3 de 9" data-partes="C">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 3 de 9</p>
+    <h2>Atracción y repulsión eléctrica</h2>
+    <p class="leccion-meta">Aprenderás cuándo las cargas se atraen y cuándo se repelen.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>La regla más importante de la electrostática cabe en una línea:</p>
+<aside class="caja caja-idea"><p class="caja-titulo">Regla de los signos</p><p><b>Cargas del mismo signo se repelen. Cargas de signo opuesto se atraen.</b></p></aside>
+<figure class="diagrama"><svg viewBox="0 0 640 230" role="img" aria-label="Atracción y repulsión entre cargas" class="svg-diagrama"><defs>
+  <marker id="fc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E8590C"/></marker>
+  <marker id="ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2B8A3E"/></marker>
+  <marker id="fv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#613D90"/></marker>
+  <marker id="fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8E8496"/></marker>
+</defs><rect width="640" height="230" rx="12" fill="#FBF8FA"/><circle cx="170" cy="50" r="16" fill="#C8385E"/><text x="170" y="56.08" text-anchor="middle" fill="#fff" font-size="19" font-weight="700">+</text><circle cx="290" cy="50" r="16" fill="#C8385E"/><text x="290" y="56.08" text-anchor="middle" fill="#fff" font-size="19" font-weight="700">+</text><line x1="150" y1="50" x2="100" y2="50" stroke="#2B8A3E" stroke-width="3" marker-end="url(#ff)"/><line x1="310" y1="50" x2="360" y2="50" stroke="#2B8A3E" stroke-width="3" marker-end="url(#ff)"/><text x="390" y="55" text-anchor="start" class="d-txt">Repulsión: cargas iguales se alejan</text><circle cx="170" cy="125" r="16" fill="#3E6FC4"/><text x="170" y="131.08" text-anchor="middle" fill="#fff" font-size="19" font-weight="700">−</text><circle cx="290" cy="125" r="16" fill="#3E6FC4"/><text x="290" y="131.08" text-anchor="middle" fill="#fff" font-size="19" font-weight="700">−</text><line x1="150" y1="125" x2="100" y2="125" stroke="#2B8A3E" stroke-width="3" marker-end="url(#ff)"/><line x1="310" y1="125" x2="360" y2="125" stroke="#2B8A3E" stroke-width="3" marker-end="url(#ff)"/><text x="390" y="130" text-anchor="start" class="d-txt">Repulsión: cargas iguales se alejan</text><circle cx="170" cy="200" r="16" fill="#C8385E"/><text x="170" y="206.08" text-anchor="middle" fill="#fff" font-size="19" font-weight="700">+</text><circle cx="290" cy="200" r="16" fill="#3E6FC4"/><text x="290" y="206.08" text-anchor="middle" fill="#fff" font-size="19" font-weight="700">−</text><line x1="190" y1="200" x2="225" y2="200" stroke="#2B8A3E" stroke-width="3" marker-end="url(#ff)"/><line x1="270" y1="200" x2="235" y2="200" stroke="#2B8A3E" stroke-width="3" marker-end="url(#ff)"/><text x="390" y="205" text-anchor="start" class="d-txt">Atracción: cargas opuestas se acercan</text></svg><figcaption>Las flechas verdes son las fuerzas que siente cada carga. Siempre aparecen en pares iguales y opuestos.</figcaption></figure>
+<h3>Siempre en pareja</h3>
+<p>Si la carga A empuja a la carga B, entonces B empuja a A con <b>la misma fuerza</b> en sentido contrario. Es la <b>tercera ley de Newton</b>: no importa que una carga sea más grande que la otra; las dos fuerzas tienen la misma magnitud.</p>
+<aside class="caja caja-ejemplo"><p class="caja-titulo">Ejemplo</p><p>Un peine cargado atrae trocitos de papel <i>neutros</i>. ¿Cómo, si el papel no tiene carga? El peine reacomoda las cargas del papel (inducción): las de signo contrario quedan un poco más cerca del peine que las del mismo signo. Como la fuerza es más intensa a menor distancia, gana la atracción.</p></aside>
+<details class="profundizar"><summary>Profundizar: ¿Y la gravedad?</summary><div class="profundizar-cuerpo"><p>La gravedad solo atrae. La fuerza eléctrica puede atraer <b>o</b> repeler. Por eso los objetos grandes suelen ser neutros: las atracciones y repulsiones de sus muchísimas cargas se compensan.</p></div></details>
+
+<section class="quiz" data-quiz="cap1-l3">
+  <h3>Comprueba</h3>
+  
+  <div class="pregunta" data-correcta="1" data-razon="Ambos globos ganaron electrones del mismo pañuelo: tienen carga del mismo signo (negativa) y se repelen.">
+    <p class="enunciado"><span class="nivel">Pregunta 1 de 2 · básico</span>Dos globos frotados con el mismo pañuelo cuelgan juntos. ¿Qué pasa?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Para atraerse necesitarían cargas de signo opuesto.">Se atraen</button><button type="button" data-i="1" data-porque="">Se repelen</button><button type="button" data-i="2" data-porque="Están cargados, así que sí hay fuerza eléctrica.">No interactúan</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="2" data-razon="Por la tercera ley de Newton, las fuerzas de interacción son iguales en magnitud y opuestas en dirección, sin importar el tamaño de las cargas.">
+    <p class="enunciado"><span class="nivel">Pregunta 2 de 2 · intermedio</span>La carga A (+8 μC) y la carga B (+2 μC) se repelen. ¿Cuál siente mayor fuerza?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="La fuerza depende del producto de ambas cargas y es la misma para las dos.">A, porque tiene más carga</button><button type="button" data-i="1" data-porque="Una carga pequeña no siente más fuerza; lo que pasa es que se movería más si tuviera menos masa.">B, porque tiene menos carga</button><button type="button" data-i="2" data-porque="">Ambas sienten la misma</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="quiz-pie"><p class="quiz-marcador" aria-live="polite"></p><button type="button" class="boton boton-claro boton-chico quiz-siguiente" hidden>Siguiente pregunta →</button><button type="button" class="boton boton-claro boton-chico quiz-reintentar" hidden>Reintentar</button></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l4" data-titulo="Concepto de fuerza electrostática" data-etiqueta="Lección 4 de 9" data-partes="C">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 4 de 9</p>
+    <h2>Concepto de fuerza electrostática</h2>
+    <p class="leccion-meta">Aprenderás qué es la fuerza electrostática y de qué depende.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<div class="nota-conexion"><span>Lo que ya sabes.</span> <p>Ya sabes <b>si</b> dos cargas se atraen o se repelen. Ahora la pregunta es <b>con cuánta fuerza</b> y <b>en qué dirección</b>.</p></div>
+<p>La <b>fuerza electrostática</b> es la fuerza que ejercen entre sí dos cargas <b>en reposo</b>. Tiene tres características:</p>
+<ol>
+<li><b>Actúa a distancia:</b> no hace falta que las cargas se toquen.</li>
+<li><b>Es un vector:</b> tiene magnitud (cuántos newtons) y dirección. La dirección está sobre la <b>recta que une las dos cargas</b>.</li>
+<li><b>Depende de dos cosas:</b> de cuánta carga hay y de qué tan lejos están.</li>
+</ol>
+<h3>¿Cómo depende de las cargas y de la distancia?</h3>
+<p>Los experimentos (Charles-Augustin de Coulomb los hizo en 1785 con una balanza de torsión) muestran que:</p>
+<ul>
+<li>Si una de las cargas se <b>duplica</b>, la fuerza se <b>duplica</b>. La fuerza es proporcional al producto <span class="tex">q_1 q_2</span>.</li>
+<li>Si la distancia se <b>duplica</b>, la fuerza se reduce a la <b>cuarta parte</b>. La fuerza es proporcional a <span class="tex">1/r^2</span> (ley del <b>inverso del cuadrado</b>).</li>
+</ul>
+<aside class="caja caja-ejemplo"><p class="caja-titulo">¿Por qué "al cuadrado"?</p><p>Piensa en una lámpara: su luz se reparte sobre esferas cada vez más grandes. A doble distancia, la misma luz cubre un área 4 veces mayor (el área de una esfera es 4πr²), así que ilumina 4 veces menos. La influencia eléctrica de una carga se "diluye" de la misma manera.</p></aside>
+<details class="profundizar"><summary>Un poco de historia</summary><div class="profundizar-cuerpo"><p>Coulomb colgó una barra de un hilo muy fino y midió cuánto se torcía el hilo cuando acercaba esferas cargadas. Así comprobó la dependencia 1/r², la misma forma que la ley de gravitación de Newton.</p></div></details>
+
+  </div>
+</section>
+<section class="leccion" id="l5" data-titulo="Ley de Coulomb" data-etiqueta="Lección 5 de 9" data-partes="CD">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 5 de 9</p>
+    <h2>Ley de Coulomb</h2>
+    <p class="leccion-meta">Aprenderás la ley de Coulomb y el significado de la constante k.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Todo lo anterior se resume en una sola ecuación, la <b>ley de Coulomb</b>:</p>
+<aside class="caja caja-idea"><p class="caja-titulo">Ley de Coulomb</p><div class="tex-bloque">F = k\,\dfrac{|q_1\,q_2|}{r^2}</div><p>La magnitud de la fuerza entre dos cargas puntuales es proporcional al producto de sus cargas e inversamente proporcional al cuadrado de la distancia que las separa.</p></aside>
+<p>La <b>constante de Coulomb</b> <span class="tex">k</span> hace que las unidades den newtons. En este curso usamos:</p>
+<div class="tex-bloque">k = 8.99\times10^{9}\ \dfrac{\text{N}\cdot\text{m}^2}{\text{C}^2} \qquad\text{también se escribe}\qquad k=\dfrac{1}{4\pi\varepsilon_0},\ \ \varepsilon_0 = 8.854\times10^{-12}\ \dfrac{\text{C}^2}{\text{N}\cdot\text{m}^2}</div>
+<details class="profundizar"><summary>Profundizar: ¿Qué es ε₀?</summary><div class="profundizar-cuerpo"><p>ε₀ es la <b>permitividad del vacío</b>: mide cómo "deja pasar" el vacío la influencia eléctrica. La usaremos mucho en la ley de Gauss y en capacitores. Fíjate: 1/(4π·8.854 × 10⁻¹²) = 8.988 × 10⁹, que redondeamos a 8.99 × 10⁹.</p></div></details>
+<h3>¿Por qué el valor absoluto?</h3>
+<p>La fórmula da la <b>magnitud</b> (siempre positiva). El signo de las cargas lo usamos aparte, solo para decidir el <b>sentido</b>: signos iguales → repulsión; signos opuestos → atracción.</p>
+<h3>¿Qué tan fuerte es la fuerza eléctrica?</h3>
+<p>Entre dos protones, la fuerza eléctrica es unas <b>1.24 × 10³⁶ veces</b> mayor que la gravitatoria. La gravedad solo domina a gran escala porque los cuerpos grandes son prácticamente neutros.</p>
+<details class="profundizar"><summary>Profundizar: Forma vectorial (para cuando necesites la dirección)</summary><div class="profundizar-cuerpo"><div class="tex-bloque">\vec{F}_{12} = k\,\dfrac{q_1\,q_2}{r^2}\,\hat{r}_{12}</div><p>Aquí <b>sí</b> se usan los signos: <span class="tex">\hat{r}_{12}</span> es un vector de longitud 1 que apunta de q₁ hacia q₂. Si q₁q₂ &gt; 0, la fuerza sobre q₂ apunta alejándose de q₁ (repulsión); si q₁q₂ &lt; 0, apunta hacia q₁ (atracción).</p></div></details>
+
+  </div>
+</section>
+<section class="leccion" id="l6" data-titulo="Explicación de la fórmula y sus variables" data-etiqueta="Lección 6 de 9" data-partes="D">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 6 de 9</p>
+    <h2>Explicación de la fórmula y sus variables</h2>
+    <p class="leccion-meta">Aprenderás a leer y aplicar la fórmula sin errores de unidades ni de signos.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+
+<section class="ficha-formula" id="formula-coulomb">
+  <h3>Ley de Coulomb</h3>
+  <div class="tex-bloque">F = k\,\dfrac{|q_1\,q_2|}{r^2}</div>
+  <p>La magnitud de la fuerza eléctrica que una carga puntual ejerce sobre otra (y viceversa: es la misma).</p>
+  <table class="tabla-variables"><thead><tr><th>Símbolo</th><th>Significado</th><th>Unidad</th></tr></thead><tbody><tr><td><span class="tex">F</span></td><td>Magnitud de la fuerza eléctrica</td><td>N (newton)</td></tr><tr><td><span class="tex">k</span></td><td>Constante de Coulomb = 8.99 × 10⁹</td><td>N·m²/C²</td></tr><tr><td><span class="tex">q_1,\ q_2</span></td><td>Valores de las cargas (se usa su valor absoluto)</td><td>C (coulomb)</td></tr><tr><td><span class="tex">r</span></td><td>Distancia entre los centros de las cargas</td><td>m (metro)</td></tr></tbody></table>
+  <details class="profundizar"><summary>Cuándo se usa, unidades y un ejemplo</summary><div class="profundizar-cuerpo">
+    <p><b>Cuándo se utiliza:</b> Cuando las cargas se pueden considerar <b>puntuales</b> (su tamaño es pequeño frente a la distancia que las separa) y están <b>en reposo</b>. Para cuerpos grandes o cargas repartidas se divide en trozos pequeños (capítulo 2.2).</p>
+    <p><b>Unidades del resultado:</b> newtons (N). Comprobación: (N·m²/C²)·C·C / m² = N.</p>
+    <p><b>Ejemplo:</b> dos cargas de 1 μC separadas 1 m se repelen con F = (8.99 × 10⁹)(10⁻⁶)(10⁻⁶)/1² = 8.99 × 10⁻³ N ≈ 9 mN.</p>
+  </div></details>
+</section>
+<h3>Antes de sustituir: convierte al SI</h3>
+<table class="tabla-simple"><thead><tr><th>Si te dan…</th><th>Multiplica por</th><th>Ejemplo</th></tr></thead><tbody>
+<tr><td>μC</td><td>10⁻⁶</td><td>4 μC = 4 × 10⁻⁶ C</td></tr><tr><td>nC</td><td>10⁻⁹</td><td>3 nC = 3 × 10⁻⁹ C</td></tr>
+<tr><td>cm</td><td>10⁻²</td><td>30 cm = 0.30 m</td></tr><tr><td>mm</td><td>10⁻³</td><td>5 mm = 0.005 m</td></tr></tbody></table>
+<h3>Razonar con proporciones (sin calculadora)</h3>
+<table class="tabla-simple"><thead><tr><th>Si cambias…</th><th>La fuerza…</th><th>Porque…</th></tr></thead><tbody>
+<tr><td>q₁ al doble</td><td>se duplica (×2)</td><td>F ∝ q₁</td></tr><tr><td>q₁ y q₂ al doble</td><td>se cuadruplica (×4)</td><td>F ∝ q₁q₂</td></tr>
+<tr><td>r al doble</td><td>se divide entre 4</td><td>F ∝ 1/r²</td></tr><tr><td>r a la mitad</td><td>se multiplica por 4</td><td>(1/2)² = 1/4 en el denominador</td></tr>
+<tr><td>r al triple</td><td>se divide entre 9</td><td>3² = 9</td></tr></tbody></table>
+<h3>Varias cargas: superposición de fuerzas</h3>
+<p>Si sobre una carga actúan varias otras, se calcula la fuerza de <b>cada una por separado</b> (como si las demás no existieran) y luego se <b>suman como vectores</b>:</p>
+<div class="tex-bloque">\vec{F}_{\text{total}} = \vec{F}_1 + \vec{F}_2 + \vec{F}_3 + \dots</div>
+<aside class="caja caja-cuidado"><p class="caja-titulo">Error frecuente</p><p>No sumes magnitudes de fuerzas que apuntan en direcciones distintas. Primero asigna un sentido (+ o −) a cada fuerza, o descompón en componentes x e y.</p></aside>
+
+  </div>
+</section>
+<section class="leccion" id="l7" data-titulo="Ejercicios resueltos" data-etiqueta="Lección 7 de 9" data-partes="E">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 7 de 9</p>
+    <h2>Ejercicios resueltos</h2>
+    <p class="leccion-meta">Aprenderás a resolver problemas de Coulomb con el procedimiento completo.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Estudia cada ejercicio parte por parte. Fíjate en <b>por qué</b> se hace cada paso, no solo en las operaciones.</p>
+
+<section class="ejercicio-resuelto">
+  <h3>Ejercicio 1 · Fuerza entre dos cargas puntuales</h3>
+  <p class="origen-ejercicio">Ejercicio del material</p>
+  <ol class="ejercicio-10"><li class="parte parte-enunciado"><h4>1. Enunciado</h4><p>Dos cargas puntuales, q₁ = +4 μC y q₂ = −2 μC, están separadas 0.30 m. Calcula la fuerza eléctrica entre ellas e indica si es de atracción o de repulsión.</p></li><li class="parte parte-datos"><h4>2. Datos conocidos</h4><p><span class="tex">q_1 = +4\ \mu\text{C}</span>, <span class="tex">q_2 = -2\ \mu\text{C}</span>, <span class="tex">r = 0.30\ \text{m}</span>, <span class="tex">k = 8.99\times10^{9}\ \text{N}\cdot\text{m}^2/\text{C}^2</span></p></li><li class="parte parte-incognita"><h4>3. Incógnita</h4><p>La magnitud de la fuerza F (en N) y su tipo (atracción o repulsión).</p></li><li class="parte parte-formula"><h4>4. Fórmula</h4><div class="tex-bloque">F = k\,\dfrac{|q_1 q_2|}{r^2}</div></li><li class="parte parte-justificacion"><h4>5. Justificación de la fórmula</h4><p>Las cargas son puntuales y están en reposo: es exactamente la situación de la ley de Coulomb.</p></li><li class="parte parte-conversion"><h4>6. Conversión de unidades</h4><div class="tex-bloque">q_1 = 4\ \mu\text{C} = 4\times10^{-6}\ \text{C},\qquad q_2 = -2\ \mu\text{C} = -2\times10^{-6}\ \text{C}</div><p>La distancia ya está en metros.</p></li><li class="parte parte-sustitucion"><h4>7. Sustitución</h4><div class="tex-bloque">F = (8.99\times10^{9})\,\dfrac{|(4\times10^{-6})(-2\times10^{-6})|}{(0.30)^2}</div></li><li class="parte parte-operaciones"><h4>8. Operaciones matemáticas</h4><p>Numerador: el producto de las cargas en valor absoluto y luego por k. Denominador: la distancia al cuadrado.</p><div class="tex-bloque">|q_1q_2| = 8\times10^{-12}\ \text{C}^2,\quad k|q_1q_2| = 7.192\times10^{-2}\ \text{N}\cdot\text{m}^2,\quad r^2 = 0.09\ \text{m}^2</div><div class="tex-bloque">F = \dfrac{7.192\times10^{-2}}{0.09}</div></li><li class="parte parte-resultado"><h4>9. Resultado</h4><div class="tex-bloque">\boxed{F \approx 0.799\ \text{N}}</div><p>Fuerza de <b>atracción</b>.</p></li><li class="parte parte-interpretacion"><h4>10. Interpretación física</h4><p>Las cargas tienen signos opuestos, por eso se atraen: q₂ es jalada hacia q₁ y q₁ hacia q₂, ambas con 0.799 N (tercera ley de Newton). Es una fuerza comparable al peso de un objeto de unos 80 g, ¡producida por cargas de millonésimas de coulomb!</p></li></ol>
+</section>
+
+
+<section class="ejercicio-resuelto">
+  <h3>Ejercicio 2 · Practica la conversión de unidades</h3>
+  <p class="origen-ejercicio">Ejercicio de práctica</p>
+  <ol class="ejercicio-10"><li class="parte parte-enunciado"><h4>1. Enunciado</h4><p>Dos esferas pequeñas con cargas q₁ = +3 nC y q₂ = +5 nC están separadas 4 cm. ¿Qué fuerza se ejercen?</p></li><li class="parte parte-datos"><h4>2. Datos conocidos</h4><p><span class="tex">q_1 = 3\ \text{nC}</span>, <span class="tex">q_2 = 5\ \text{nC}</span>, <span class="tex">r = 4\ \text{cm}</span></p></li><li class="parte parte-incognita"><h4>3. Incógnita</h4><p>La magnitud de la fuerza y su tipo.</p></li><li class="parte parte-formula"><h4>4. Fórmula</h4><div class="tex-bloque">F = k\,\dfrac{|q_1 q_2|}{r^2}</div></li><li class="parte parte-justificacion"><h4>5. Justificación de la fórmula</h4><p>Esferas pequeñas frente a 4 cm → se tratan como cargas puntuales.</p></li><li class="parte parte-conversion"><h4>6. Conversión de unidades</h4><div class="tex-bloque">q_1 = 3\times10^{-9}\ \text{C},\quad q_2 = 5\times10^{-9}\ \text{C},\quad r = 4\ \text{cm} = 0.04\ \text{m}</div><aside class="caja caja-cuidado"><p class="caja-titulo">Error frecuente</p><p>Olvidar pasar los centímetros a metros es el error más común: daría una fuerza 10 000 veces menor.</p></aside></li><li class="parte parte-sustitucion"><h4>7. Sustitución</h4><div class="tex-bloque">F = (8.99\times10^{9})\,\dfrac{(3\times10^{-9})(5\times10^{-9})}{(0.04)^2}</div></li><li class="parte parte-operaciones"><h4>8. Operaciones matemáticas</h4><div class="tex-bloque">F = \dfrac{(8.99\times10^{9})(1.5\times10^{-17})}{1.6\times10^{-3}} = \dfrac{1.3485\times10^{-7}}{1.6\times10^{-3}}</div></li><li class="parte parte-resultado"><h4>9. Resultado</h4><div class="tex-bloque">\boxed{F \approx 8.43\times10^{-5}\ \text{N}}</div><p>Fuerza de <b>repulsión</b>.</p></li><li class="parte parte-interpretacion"><h4>10. Interpretación física</h4><p>Las dos cargas son positivas y se repelen. La fuerza es pequeña (≈ 0.08 mN) porque las cargas son de nanocoulombs.</p></li></ol>
+</section>
+
+
+<section class="ejercicio-resuelto">
+  <h3>Ejercicio 3 · Superposición: tres cargas en línea</h3>
+  <p class="origen-ejercicio">Ejercicio de práctica (intermedio)</p>
+  <ol class="ejercicio-10"><li class="parte parte-enunciado"><h4>1. Enunciado</h4><p>Sobre el eje x hay tres cargas: q₁ = +2 μC en x = 0, q₃ = −1 μC en x = 0.20 m y q₂ = +3 μC en x = 0.50 m. Calcula la fuerza neta sobre q₃.</p></li><li class="parte parte-datos"><h4>2. Datos conocidos</h4><p><span class="tex">q_1 = +2\ \mu\text{C},\ x_1=0</span>; <span class="tex">q_3 = -1\ \mu\text{C},\ x_3=0.20\ \text{m}</span>; <span class="tex">q_2 = +3\ \mu\text{C},\ x_2=0.50\ \text{m}</span></p></li><li class="parte parte-incognita"><h4>3. Incógnita</h4><p>La fuerza neta sobre q₃ (magnitud y sentido).</p></li><li class="parte parte-formula"><h4>4. Fórmula</h4><div class="tex-bloque">\vec{F}_3 = \vec{F}_{13} + \vec{F}_{23},\qquad F_{i3} = k\,\dfrac{|q_i\,q_3|}{r_{i3}^2}</div></li><li class="parte parte-justificacion"><h4>5. Justificación de la fórmula</h4><p>Principio de superposición: cada carga actúa sobre q₃ como si la otra no existiera; luego se suman los vectores. Como todo está sobre el eje x, basta con asignar signo + (derecha) o − (izquierda).</p></li><li class="parte parte-conversion"><h4>6. Conversión de unidades</h4><div class="tex-bloque">q_1 = 2\times10^{-6}\,\text{C},\ q_2 = 3\times10^{-6}\,\text{C},\ q_3 = -1\times10^{-6}\,\text{C};\quad r_{13} = 0.20\,\text{m},\ r_{23} = 0.30\,\text{m}</div></li><li class="parte parte-sustitucion"><h4>7. Sustitución</h4><div class="tex-bloque">F_{13} = \dfrac{(8.99\times10^{9})(2\times10^{-6})(1\times10^{-6})}{(0.20)^2},\qquad F_{23} = \dfrac{(8.99\times10^{9})(3\times10^{-6})(1\times10^{-6})}{(0.30)^2}</div></li><li class="parte parte-operaciones"><h4>8. Operaciones matemáticas</h4><div class="tex-bloque">F_{13} = 0.4495\ \text{N}\ (\text{hacia } q_1:\ -x),\qquad F_{23} = 0.2997\ \text{N}\ (\text{hacia } q_2:\ +x)</div><p>q₃ es negativa y ambas son positivas: q₃ es <b>atraída</b> por las dos, una hacia la izquierda y otra hacia la derecha.</p><div class="tex-bloque">F_{3,x} = -0.4495 + 0.2997</div></li><li class="parte parte-resultado"><h4>9. Resultado</h4><div class="tex-bloque">\boxed{\vec{F}_3 \approx -0.15\,\hat{i}\ \text{N}}</div><p>0.150 N hacia la izquierda (hacia q₁).</p></li><li class="parte parte-interpretacion"><h4>10. Interpretación física</h4><p>Aunque q₂ tiene más carga, está más lejos: su atracción (0.300 N) es menor que la de q₁ (0.450 N), porque la distancia está al cuadrado. Gana q₁.</p></li></ol>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l8" data-titulo="Simulación interactiva de la ley de Coulomb" data-etiqueta="Lección 8 de 9" data-partes="FG">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 8 de 9</p>
+    <h2>Simulación interactiva de la ley de Coulomb</h2>
+    <p class="leccion-meta">Aprenderás a usar el simulador en modo guiado y libre.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<div class="nota-conexion"><span>Lo que ya sabes.</span> <p>Ya conoces la ley de Coulomb y resolviste el ejercicio del material. Ahora vas a <b>verla funcionar</b>.</p></div>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="coulomb" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Ahora que conoces cómo interactúan las cargas eléctricas, vamos a comprobarlo. En la siguiente simulación podrás modificar sus valores y observar cómo cambia la fuerza. Empieza en <b>Aprendizaje guiado</b>: te pediremos que hagas un cambio, que predigas el resultado y luego te explicaremos lo que ocurrió. Después pasa a <b>Experimentación libre</b>.</p></div>
+</section>
+<aside class="caja caja-idea"><p class="caja-titulo">Qué deberías haber observado</p><ul><li>Las dos flechas de fuerza siempre tienen el mismo tamaño (3.ª ley de Newton).</li><li>Al duplicar r, F se divide entre 4.</li><li>El signo de las cargas cambia el sentido (atracción/repulsión), no la magnitud.</li></ul></aside>
+
+  </div>
+</section>
+<section class="leccion" id="l9" data-titulo="Actividades de práctica y autoevaluación" data-etiqueta="Lección 9 de 9" data-partes="GH">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 9 de 9</p>
+    <h2>Actividades de práctica y autoevaluación</h2>
+    <p class="leccion-meta">Aprenderás a comprobar lo aprendido y a experimentar por tu cuenta.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<h3>Retos de experimentación libre</h3>
+<p>Vuelve al simulador de la lección 8 (modo <b>Experimentación libre</b>) e intenta resolver estos retos. Primero calcula en papel, luego comprueba.</p>
+<ol class="retos">
+<li>¿A qué distancia deben estar q₁ = +4 μC y q₂ = −2 μC para que la fuerza sea 0.2 N? <details><summary>Ver respuesta</summary><p><span class="tex">r = \sqrt{k|q_1q_2|/F} = \sqrt{0.07192/0.2} \approx 0.60\ \text{m}</span>: el doble de 0.30 m, porque la fuerza es la cuarta parte.</p></details></li>
+<li>Con r = 0.30 m, ¿qué valor de q₂ da una fuerza de repulsión de 1.2 N? <details><summary>Ver respuesta</summary><p><span class="tex">|q_2| = Fr^2/(k q_1) = (1.2)(0.09)/(8.99\times10^9\cdot4\times10^{-6}) \approx 3\ \mu\text{C}</span>, positiva para que haya repulsión.</p></details></li>
+<li>Encuentra dos combinaciones distintas de cargas y distancia que den <b>la misma</b> fuerza que el ejercicio original. ¿Qué tienen en común? <details><summary>Ver respuesta</summary><p>Todas cumplen |q₁q₂|/r² = 8.89 × 10⁻¹¹ C²/m². Por ejemplo, duplicar q₁ y multiplicar r por √2.</p></details></li>
+</ol>
+
+<section class="quiz" data-quiz="cap1-final">
+  <h3>Autoevaluación del capítulo 1</h3>
+  
+  <div class="pregunta" data-correcta="1" data-razon="Cargas del mismo signo se repelen. En la ley de Coulomb vectorial, q₁q₂ &gt; 0 da una fuerza que apunta alejándose de la otra carga.">
+    <p class="enunciado"><span class="nivel">Pregunta 1 de 6 · básico</span>¿Qué sucede cuando dos cargas tienen el mismo signo?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="La atracción ocurre entre signos opuestos.">Se atraen</button><button type="button" data-i="1" data-porque="">Se repelen</button><button type="button" data-i="2" data-porque="Toda pareja de cargas (no nulas) interactúa.">No se ejercen fuerza</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="F ∝ 1/r². Si r → 3r, entonces r² → 9r² y la fuerza se divide entre 9.">
+    <p class="enunciado"><span class="nivel">Pregunta 2 de 6 · básico</span>¿Cómo cambia la fuerza si la distancia entre dos cargas aumenta al triple?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Eso sería si F dependiera de 1/r, pero depende de 1/r².">Se reduce a 1/3</button><button type="button" data-i="1" data-porque="">Se reduce a 1/9</button><button type="button" data-i="2" data-porque="Más distancia significa menos fuerza.">Aumenta 9 veces</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="2" data-razon="Las cargas multiplican la fuerza por 2·2 = 4 y la distancia la divide entre 2² = 4. El efecto neto es ×1: no cambia.">
+    <p class="enunciado"><span class="nivel">Pregunta 3 de 6 · intermedio</span>Si duplicas ambas cargas y también duplicas la distancia, la fuerza…</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Olvidaste el efecto de la distancia.">Se cuadruplica</button><button type="button" data-i="1" data-porque="Olvidaste el efecto de las cargas.">Se reduce a la cuarta parte</button><button type="button" data-i="2" data-porque="">No cambia</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="0" data-razon="F = (8.99 × 10⁹)(10⁻⁶)(10⁻⁶)/(0.1)² = 8.99 × 10⁻³ / 0.01 = 0.899 N. Hay que pasar 10 cm a 0.1 m.">
+    <p class="enunciado"><span class="nivel">Pregunta 4 de 6 · intermedio</span>Convierte y calcula: dos cargas de 1 μC separadas 10 cm. ¿Cuál es la fuerza?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="">0.899 N</button><button type="button" data-i="1" data-porque="Ese resultado corresponde a r = 1 m, no a 0.1 m.">8.99 × 10⁻³ N</button><button type="button" data-i="2" data-porque="Revisa la conversión de μC: 1 μC = 10⁻⁶ C.">899 N</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="2" data-razon="Tercera ley de Newton: la fuerza que A ejerce sobre B es igual en magnitud y opuesta a la que B ejerce sobre A.">
+    <p class="enunciado"><span class="nivel">Pregunta 5 de 6 · básico</span>Una carga de 2 μC y otra de 8 μC se repelen. ¿Cuál de las dos siente más fuerza?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="La fuerza depende del producto de ambas, que es el mismo para las dos.">La de 8 μC</button><button type="button" data-i="1" data-porque="Sentiría más aceleración solo si su masa fuera menor, pero la fuerza es igual.">La de 2 μC</button><button type="button" data-i="2" data-porque="">Las dos sienten la misma</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="Cada positiva la atrae con la misma fuerza (misma carga y misma distancia) pero en sentidos opuestos: los vectores se cancelan (superposición).">
+    <p class="enunciado"><span class="nivel">Pregunta 6 de 6 · intermedio</span>Una carga negativa está entre dos positivas iguales, exactamente en el punto medio. ¿Cuál es la fuerza neta sobre ella?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Las dos atracciones son iguales.">Hacia la derecha</button><button type="button" data-i="1" data-porque="">Cero</button><button type="button" data-i="2" data-porque="Las dos atracciones son iguales.">Hacia la izquierda</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="quiz-pie"><p class="quiz-marcador" aria-live="polite"></p><button type="button" class="boton boton-claro boton-chico quiz-siguiente" hidden>Siguiente pregunta →</button><button type="button" class="boton boton-claro boton-chico quiz-reintentar" hidden>Reintentar</button></div>
+</section>
+
+<section class="lab-extra">
+  <details class="profundizar">
+    <summary>Opcional: laboratorio interactivo "Ley de Coulomb"</summary>
+    <div class="profundizar-cuerpo">
+      <div class="lab-libre" data-lab="coulomb" role="application" aria-label="Laboratorio interactivo: Ley de Coulomb"></div>
+      <div class="simulacion-botones">
+        <button type="button" class="boton boton-claro boton-chico" data-pantalla-completa>Pantalla completa</button>
+      </div>
+      <div class="guia"><h3>Qué hacer en el laboratorio</h3><p>Cambia q₁ y q₂, arrastra una de las cargas sobre la regla y observa las flechas de fuerza. Comprueba que al duplicar la distancia la fuerza se reduce a la cuarta parte y que las dos fuerzas siempre son iguales y opuestas.</p></div>
+    </div>
+  </details>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="resumen" data-titulo="Resumen del capítulo" data-etiqueta="Resumen" data-partes="I">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Resumen</p>
+    <h2>Resumen del capítulo</h2>
+    
+  </header>
+  <div class="leccion-cuerpo">
+
+<div class="resumen-capitulo">
+<h3>Conceptos clave</h3>
+<ul>
+<li>La <b>carga eléctrica</b> es una propiedad de la materia; hay cargas positivas (protones) y negativas (electrones). Se mide en coulombs (C) y se conserva.</li>
+<li>Un objeto se carga al <b>ganar</b> (−) o <b>perder</b> (+) electrones, por frotamiento, contacto o inducción.</li>
+<li>Cargas iguales se <b>repelen</b>; opuestas se <b>atraen</b>. Las fuerzas aparecen en pares iguales y opuestos.</li>
+<li>La fuerza es <b>proporcional al producto de las cargas</b> e <b>inversamente proporcional al cuadrado de la distancia</b>.</li>
+<li>Con varias cargas, las fuerzas se suman como <b>vectores</b> (superposición).</li>
+</ul>
+<h3>Fórmulas</h3>
+<table class="tabla-simple"><tbody>
+<tr><td>Ley de Coulomb (magnitud)</td><td><span class="tex">F = k\dfrac{|q_1q_2|}{r^2}</span></td></tr>
+<tr><td>Forma vectorial</td><td><span class="tex">\vec F_{12} = k\dfrac{q_1q_2}{r^2}\hat r_{12}</span></td></tr>
+<tr><td>Constantes</td><td><span class="tex">k = 8.99\times10^{9}\ \text{N}\cdot\text{m}^2/\text{C}^2 = \dfrac{1}{4\pi\varepsilon_0}</span></td></tr>
+<tr><td>Superposición</td><td><span class="tex">\vec F_{\text{total}} = \sum_i \vec F_i</span></td></tr>
+</tbody></table>
+<h3>Lo que viene</h3>
+<p>En el capítulo 2 daremos un paso clave: en lugar de hablar de la fuerza entre dos cargas, hablaremos del <b>campo eléctrico</b> que una carga crea a su alrededor, aunque no haya otra carga para sentirlo.</p>
+</div>
+
+  </div>
+</section>
+        <nav class="leccion-nav" aria-label="Navegación entre lecciones"></nav>
+      </main>
+    </div>
+  </div>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <span>© 2026 BeyondPhysics · Proyecto de Física II — PUCMM</span>
+    </div>
+  </footer>
+
+  <script src="../lib/katex/katex.min.js"></script>
+  <script src="../js/libro/almacen.js"></script>
+  <script src="../js/fisica/nucleo.js"></script>
+  <script src="../js/fisica/fuentes.js"></script>
+  <script src="../js/fisica/simulacion-base.js"></script>
+  <script src="../js/fisica/sim-puntuales.js"></script>
+  <script src="../js/fisica/sim-continuas.js"></script>
+  <script src="../js/fisica/sim-gauss.js"></script>
+  <script src="../js/fisica/sim-potencial.js"></script>
+  <script src="../js/fisica/sim-capacitor.js"></script>
+  <script src="../js/fisica/registro.js"></script>
+  <script src="../js/config/ejercicios.js"></script>
+  <script src="../js/config/guias.js"></script>
+  <script src="../js/vista/lienzo.js"></script>
+  <script src="../js/vista/grafica.js"></script>
+  <script src="../js/vista/paneles.js"></script>
+  <script src="../js/app/tutorial.js"></script>
+  <script src="../js/app/practica-guiada.js"></script>
+  <script src="../js/app/simulador.js"></script>
+  <script src="../js/vista/laboratorios.js"></script>
+  <script src="../js/libro/libro.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Capítulo 2.1: Campo eléctrico de cargas puntuales | Beyond Physics</title>
+  <meta name="description" content="Cómo calcular el campo de una carga puntual, de dos cargas y de varias cargas usando vectores y el principio de superposición.">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="stylesheet" href="../lib/katex/katex.min.css">
+  <link rel="stylesheet" href="../css/simulador.css">
+  <link rel="stylesheet" href="../css/libro.css">
+</head>
+<!-- Página GENERADA por herramientas/libro/generar.py — edita el contenido allí y vuelve a generar. -->
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="barra">
+    <nav class="contenedor">
+      <a href="../index.html" class="logo"><span class="logo-icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="12" rx="9" ry="3.7"/><ellipse cx="12" cy="12" rx="9" ry="3.7" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.7" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg></span> Beyond <span>Physics</span></a>
+      <button class="boton-menu" aria-label="Abrir menú">☰</button>
+      <ul class="menu"><li><a href="../index.html#indice">Índice</a></li><li><a href="capitulo-1.html">1. Coulomb</a></li><li><a href="capitulo-2.html" class="activo">2. Campo</a></li><li><a href="capitulo-3.html">3. Gauss</a></li><li><a href="capitulo-4.html">4. Potencial</a></li><li><a href="capitulo-5.html">5. Capacitancia</a></li></ul>
+    </nav>
+  </header>
+
+  <div class="libro-cuerpo" data-libro data-capitulo="cap2-1" data-titulo-capitulo="Campo eléctrico de cargas puntuales" data-anterior-url="capitulo-2.html" data-anterior-titulo="Capítulo 2: Campo eléctrico" data-siguiente-url="capitulo-2-2.html" data-siguiente-titulo="Capítulo 2.2: Campo eléctrico de distribuciones continuas">
+    <aside class="libro-lateral">
+      <nav class="libro-indice" aria-label="Lecciones del capítulo" hidden>
+        <p class="libro-indice-titulo">Capítulo 2.1</p>
+        <a href="#portada" data-leccion="portada"><span class="num">·</span><span class="tit">Portada</span></a>
+        <ol><li><a href="#l1" data-leccion="l1"><span class="num">1</span><span class="tit">Concepto de carga puntual</span></a></li><li><a href="#l2" data-leccion="l2"><span class="num">2</span><span class="tit">Campo eléctrico de una carga puntual</span></a></li><li><a href="#l3" data-leccion="l3"><span class="num">3</span><span class="tit">Campo de cargas positivas y negativas</span></a></li><li><a href="#l4" data-leccion="l4"><span class="num">4</span><span class="tit">Campo eléctrico de varias cargas</span></a></li><li><a href="#l5" data-leccion="l5"><span class="num">5</span><span class="tit">Principio de superposición</span></a></li><li><a href="#l6" data-leccion="l6"><span class="num">6</span><span class="tit">Componentes vectoriales del campo</span></a></li><li><a href="#l7" data-leccion="l7"><span class="num">7</span><span class="tit">Ejercicios resueltos</span></a></li><li><a href="#l8" data-leccion="l8"><span class="num">8</span><span class="tit">Simulaciones y actividades</span></a></li><li><a href="#resumen" data-leccion="resumen"><span class="num">·</span><span class="tit">Resumen del tema 2.1</span></a></li></ol>
+        <p class="libro-indice-pie"><span class="texto-progreso"></span></p>
+      </nav>
+    </aside>
+    <div class="libro-principal">
+      <div class="libro-ubicacion">
+        <p class="libro-capitulo">Capítulo 2.1: Campo eléctrico de cargas puntuales</p>
+        <button type="button" class="boton-indice-lecciones" aria-expanded="false">Lecciones <span class="contador-lecciones"></span></button>
+        <div class="libro-progreso" aria-label="Progreso de lectura del capítulo"><div class="barra-progreso"><i></i></div></div>
+        <nav class="subnav-capitulo" aria-label="Partes del capítulo 2"><a href="capitulo-2.html">Introducción al campo</a><a href="capitulo-2-1.html" aria-current=page>2.1 Cargas puntuales</a><a href="capitulo-2-2.html">2.2 Cargas continuas</a></nav>
+      </div>
+      <main class="libro-contenido" id="contenido">
+
+<section class="leccion" id="portada" data-titulo="Portada del capítulo" data-partes="A">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Capítulo 2.1</p>
+    <h2>Campo eléctrico de cargas puntuales</h2>
+    <p class="leccion-meta">Cómo calcular el campo de una carga puntual, de dos cargas y de varias cargas usando vectores y el principio de superposición.</p>
+  </header>
+  <div class="leccion-cuerpo">
+    <p class="portada-previo"><b>Antes de empezar.</b> Necesitas la ley de Coulomb (capítulo 1) y la introducción al campo eléctrico (capítulo 2): definición E = F/q₀, dirección del campo y superposición.</p>
+  </div>
+</section>
+<section class="leccion" id="l1" data-titulo="Concepto de carga puntual" data-etiqueta="Lección 1 de 8" data-partes="BC">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 1 de 8</p>
+    <h2>Concepto de carga puntual</h2>
+    <p class="leccion-meta">Aprenderás cuándo podemos usar el modelo de carga puntual.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<div class="nota-conexion"><span>Lo que ya sabes.</span> <p>En la introducción viste qué es el campo. Ahora lo calcularemos para el caso más sencillo: cargas <b>puntuales</b>.</p></div>
+<p>Una <b>carga puntual</b> es un modelo: imaginamos que toda la carga está concentrada en un solo punto, sin tamaño. Es una aproximación excelente cuando el tamaño del objeto es <b>mucho menor</b> que la distancia a la que medimos el campo.</p>
+<div class="dos-columnas">
+  <div class="tarjeta-concepto"><h4>✔ Se puede tratar como puntual</h4><p>Un electrón o un protón; una esfera de 1 mm vista desde 30 cm; una gota cargada lejos de la placa que la mide.</p></div>
+  <div class="tarjeta-concepto"><h4>✘ No es puntual</h4><p>Una barra de 4 m vista desde 3 m; un cable largo; una placa de un capacitor. Para estos casos está el tema 2.2.</p></div>
+</div>
+<details class="profundizar"><summary>Profundizar: ¿Y una esfera grande?</summary><div class="profundizar-cuerpo"><p>Una esfera con carga uniforme produce <b>fuera de ella</b> exactamente el mismo campo que una carga puntual en su centro. Lo demostraremos con la ley de Gauss en el capítulo 3.</p></div></details>
+
+<h3>¿Para qué sirve en la vida real?</h3>
+<ul class="aplicaciones"><li><b>Horno de microondas.</b> La molécula de agua es un dipolo (un lado +, otro −). El horno crea un campo que cambia de sentido unos 2 450 millones de veces por segundo; las moléculas giran para alinearse con él y ese movimiento calienta la comida.</li><li><b>Por qué la sal se disuelve en agua.</b> Cada ion Na⁺ y Cl⁻ actúa como una carga puntual y las moléculas de agua (dipolos) se orientan a su alrededor; la suma de esos campos separa el cristal de sal.</li><li><b>Computadoras cuánticas de iones atrapados.</b> Los iones se mantienen suspendidos en el vacío con campos de electrodos cercanos; sus posiciones se calculan sumando, carga por carga, campos como los de este tema.</li><li><b>Detectar a otros seres vivos.</b> Tiburones y rayas tienen órganos (ampollas de Lorenzini) que sienten campos eléctricos diminutos producidos por los músculos de sus presas, aun enterradas en la arena.</li></ul>
+  </div>
+</section>
+<section class="leccion" id="l2" data-titulo="Campo eléctrico de una carga puntual" data-etiqueta="Lección 2 de 8" data-partes="CDF">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 2 de 8</p>
+    <h2>Campo eléctrico de una carga puntual</h2>
+    <p class="leccion-meta">Aprenderás a calcular el campo de una carga puntual y la fuerza que produce.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Usemos la definición <span class="tex">E = F/q_0</span> con la ley de Coulomb. Una carga fuente q ejerce sobre una carga de prueba q₀, a una distancia r, una fuerza <span class="tex">F = k|q\,q_0|/r^2</span>. Dividiendo entre q₀:</p>
+<div class="tex-bloque">E = \dfrac{F}{q_0} = \dfrac{k\,|q|\,q_0/r^2}{q_0} = k\,\dfrac{|q|}{r^2}</div>
+<p>¡La carga de prueba desapareció! El campo depende solo de la carga fuente y de la distancia.</p>
+
+<section class="ficha-formula" id="formula-campo-puntual">
+  <h3>Campo de una carga puntual</h3>
+  <div class="tex-bloque">E = k\,\dfrac{|q|}{r^2}\qquad\qquad \vec{E} = k\,\dfrac{q}{r^2}\,\hat{r}</div>
+  <p>La magnitud (izquierda) y el vector (derecha) del campo que una carga puntual q crea a una distancia r. <span class="tex">\hat{r}</span> es un vector de longitud 1 que apunta desde la carga hacia el punto.</p>
+  <table class="tabla-variables"><thead><tr><th>Símbolo</th><th>Significado</th><th>Unidad</th></tr></thead><tbody><tr><td><span class="tex">E</span></td><td>Magnitud del campo</td><td>N/C</td></tr><tr><td><span class="tex">q</span></td><td>Carga fuente (en la forma vectorial, con su signo)</td><td>C</td></tr><tr><td><span class="tex">r</span></td><td>Distancia de la carga al punto</td><td>m</td></tr><tr><td><span class="tex">\hat r</span></td><td>Vector unitario de la carga hacia el punto</td><td>—</td></tr></tbody></table>
+  <details class="profundizar"><summary>Cuándo se usa, unidades y un ejemplo</summary><div class="profundizar-cuerpo">
+    <p><b>Cuándo se utiliza:</b> Para cualquier carga que pueda considerarse puntual. Con varias cargas, se aplica a cada una y se suman los vectores.</p>
+    <p><b>Unidades del resultado:</b> N/C (equivalente a V/m, como veremos en el capítulo 4).</p>
+    <p><b>Ejemplo:</b> una carga de +3 μC crea a 0.5 m un campo E = (8.99 × 10⁹)(3 × 10⁻⁶)/(0.5)² = 1.08 × 10⁵ N/C, apuntando alejándose de la carga.</p>
+  </div></details>
+</section>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="carga-prueba" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Vas a ver juntos el <b>campo</b> E (creado por la carga fuente) y la <b>fuerza</b> F = q₀E que siente una carga de prueba colocada en P. Observa qué cambia y qué no cambia al modificar la carga de prueba.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l3" data-titulo="Campo de cargas positivas y negativas" data-etiqueta="Lección 3 de 8" data-partes="CF">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 3 de 8</p>
+    <h2>Campo de cargas positivas y negativas</h2>
+    <p class="leccion-meta">Aprenderás a ver cómo el signo de la carga decide el sentido del campo.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>La fórmula vectorial <span class="tex">\vec E = kq\hat r/r^2</span> ya incluye el sentido: si q &gt; 0, E tiene el mismo sentido que <span class="tex">\hat{r}</span> (alejándose); si q &lt; 0, el sentido opuesto (hacia la carga).</p>
+<figure class="diagrama"><svg viewBox="0 0 600 250" role="img" aria-label="Campo de una carga positiva (sale) y de una negativa (entra)" class="svg-diagrama"><defs>
+  <marker id="fc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E8590C"/></marker>
+  <marker id="ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2B8A3E"/></marker>
+  <marker id="fv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#613D90"/></marker>
+  <marker id="fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8E8496"/></marker>
+</defs><rect width="600" height="250" rx="12" fill="#FBF8FA"/><circle cx="150" cy="120" r="20" fill="#C8385E"/><text x="150" y="127.6" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">+</text><line x1="184.0" y1="120.0" x2="245.0" y2="120.0" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="179.44486372867092" y1="137.0" x2="232.2724133595217" y2="167.5" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="167.0" y1="149.44486372867092" x2="197.5" y2="202.27241335952166" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="150.0" y1="154.0" x2="150.0" y2="215.0" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="133.0" y1="149.44486372867092" x2="102.50000000000003" y2="202.2724133595217" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="120.55513627132908" y1="137.0" x2="67.72758664047832" y2="167.5" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="116.0" y1="120.0" x2="55.0" y2="120.00000000000001" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="120.55513627132908" y1="103.00000000000001" x2="67.72758664047831" y2="72.50000000000003" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="133.0" y1="90.5551362713291" x2="102.49999999999996" y2="37.72758664047835" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="150.0" y1="86.0" x2="149.99999999999997" y2="25.0" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="167.0" y1="90.55513627132909" x2="197.5" y2="37.727586640478336" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="179.4448637286709" y1="102.99999999999999" x2="232.27241335952164" y2="72.49999999999996" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><text x="150" y="236" text-anchor="middle" class="d-txt">Carga positiva: E sale</text><circle cx="450" cy="120" r="20" fill="#3E6FC4"/><text x="450" y="127.6" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">−</text><line x1="545.0" y1="120.0" x2="484.0" y2="120.0" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="532.2724133595217" y1="167.5" x2="479.4448637286709" y2="137.0" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="497.5" y1="202.27241335952166" x2="467.0" y2="149.44486372867092" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="450.0" y1="215.0" x2="450.0" y2="154.0" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="402.5" y1="202.2724133595217" x2="433.0" y2="149.44486372867092" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="367.7275866404783" y1="167.5" x2="420.5551362713291" y2="137.0" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="355.0" y1="120.00000000000001" x2="416.0" y2="120.0" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="367.7275866404783" y1="72.50000000000003" x2="420.5551362713291" y2="103.00000000000001" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="402.49999999999994" y1="37.72758664047835" x2="433.0" y2="90.5551362713291" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="450.0" y1="25.0" x2="450.0" y2="86.0" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="497.5" y1="37.727586640478336" x2="467.0" y2="90.55513627132909" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="532.2724133595217" y1="72.49999999999996" x2="479.4448637286709" y2="102.99999999999999" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><text x="450" y="236" text-anchor="middle" class="d-txt">Carga negativa: E entra</text></svg><figcaption>Mismo tamaño de carga, signo distinto: la magnitud es igual en cada punto, el sentido se invierte.</figcaption></figure>
+<h3>Tres propiedades que vas a observar</h3>
+<ol><li>El campo tiene <b>simetría esférica</b>: depende solo de la distancia, no de la dirección.</li>
+<li>Disminuye rápidamente: a doble distancia, la cuarta parte.</li>
+<li>Cambiar el signo de q invierte todos los vectores sin cambiar su tamaño.</li></ol>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="carga-positiva,carga-negativa" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Compara las dos pestañas: "Campo de una carga positiva" y "Campo de una carga negativa". Mira las flechas de fondo (más opacas = campo más intenso) y las líneas de campo. Arrastra el punto P alrededor de la carga.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l4" data-titulo="Campo eléctrico de varias cargas" data-etiqueta="Lección 4 de 8" data-partes="CF">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 4 de 8</p>
+    <h2>Campo eléctrico de varias cargas</h2>
+    <p class="leccion-meta">Aprenderás a analizar el campo de un dipolo.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Con dos o más cargas, cada una crea su campo y en cada punto los vectores se suman. El caso más famoso es el <b>dipolo eléctrico</b>: una carga positiva y una negativa del mismo valor, separadas una pequeña distancia. Muchas moléculas (como el agua) se comportan como dipolos.</p>
+<figure class="diagrama"><svg viewBox="0 0 600 265" role="img" aria-label="Líneas de campo de un dipolo" class="svg-diagrama"><defs>
+  <marker id="fc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E8590C"/></marker>
+  <marker id="ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2B8A3E"/></marker>
+  <marker id="fv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#613D90"/></marker>
+  <marker id="fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8E8496"/></marker>
+</defs><rect width="600" height="265" rx="12" fill="#FBF8FA"/><g fill="none" stroke="#B177B0" stroke-width="1.8"><path d="M190 130 C 250 3.500000000000014, 350 3.500000000000014, 410 130"/><path d="M190 130 C 250 49.5, 350 49.5, 410 130"/><path d="M190 130 C 250 89.75, 350 89.75, 410 130"/><path d="M190 130 C 250 130.0, 350 130.0, 410 130"/><path d="M190 130 C 250 170.25, 350 170.25, 410 130"/><path d="M190 130 C 250 210.5, 350 210.5, 410 130"/><path d="M190 130 C 250 256.5, 350 256.5, 410 130"/><line x1="190" y1="130" x2="60.0961894323342" y2="205.0"/><line x1="410" y1="130" x2="539.9038105676658" y2="205.0"/><line x1="190" y1="130" x2="40.0" y2="130.00000000000003"/><line x1="410" y1="130" x2="560.0" y2="130.00000000000003"/><line x1="190" y1="130" x2="60.0961894323342" y2="54.999999999999986"/><line x1="410" y1="130" x2="539.9038105676658" y2="54.999999999999986"/></g><path d="M296 63.625 L310 69.625 L296 75.625" fill="#613D90"/><path d="M296 124.0 L310 130.0 L296 136.0" fill="#613D90"/><path d="M296 184.375 L310 190.375 L296 196.375" fill="#613D90"/><circle cx="190" cy="130" r="20" fill="#C8385E"/><text x="190" y="137.6" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">+</text><circle cx="410" cy="130" r="20" fill="#3E6FC4"/><text x="410" y="137.6" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">−</text><text x="300" y="252" text-anchor="middle" class="d-txt">Las líneas salen de la carga positiva y llegan a la negativa; nunca se cruzan.</text></svg><figcaption>Líneas de campo de un dipolo.</figcaption></figure>
+<aside class="caja caja-idea"><p class="caja-titulo">El método en tres pasos</p><ol><li>Calcula la magnitud del campo de cada carga en el punto: E = k|q|/r².</li><li>Dibuja su dirección: alejándose de las positivas, hacia las negativas.</li><li>Suma los vectores (por componentes, lección 6).</li></ol></aside>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="dos-cargas" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Ahora hay dos cargas. En el punto P verás en gris el campo de cada carga y en naranja el campo total. Mueve P por la mediatriz, por el punto medio y por fuera del par para ver cuándo los campos se refuerzan y cuándo se cancelan.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l5" data-titulo="Principio de superposición" data-etiqueta="Lección 5 de 8" data-partes="CDF">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 5 de 8</p>
+    <h2>Principio de superposición</h2>
+    <p class="leccion-meta">Aprenderás a usar la superposición con muchas cargas.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>El principio de superposición dice que el campo de un conjunto de cargas es la suma vectorial de los campos de cada carga, calculados <b>como si estuviera sola</b>:</p>
+
+<section class="ficha-formula" id="formula-superposicion">
+  <h3>Superposición del campo eléctrico</h3>
+  <div class="tex-bloque">\vec{E}_P = \sum_{i=1}^{N} k\,\dfrac{q_i}{r_i^{2}}\,\hat{r}_i</div>
+  <p>El campo total en el punto P producido por N cargas puntuales.</p>
+  <table class="tabla-variables"><thead><tr><th>Símbolo</th><th>Significado</th><th>Unidad</th></tr></thead><tbody><tr><td><span class="tex">q_i</span></td><td>Carga i (con su signo)</td><td>C</td></tr><tr><td><span class="tex">r_i</span></td><td>Distancia de la carga i al punto P</td><td>m</td></tr><tr><td><span class="tex">\hat r_i</span></td><td>Unitario de la carga i hacia P</td><td>—</td></tr><tr><td><span class="tex">\vec E_P</span></td><td>Campo total en P</td><td>N/C</td></tr></tbody></table>
+  <details class="profundizar"><summary>Cuándo se usa, unidades y un ejemplo</summary><div class="profundizar-cuerpo">
+    <p><b>Cuándo se utiliza:</b> Siempre que haya más de una carga fuente puntual. (Si la carga está repartida de forma continua, la suma se convierte en integral: tema 2.2.)</p>
+    <p><b>Unidades del resultado:</b> N/C, como vector (componentes Eₓ, Eᵧ).</p>
+    <p><b>Ejemplo:</b> si q₁ produce en P un campo (300, 0) N/C y q₂ produce (−100, 200) N/C, el total es (200, 200) N/C, de magnitud 283 N/C a 45°.</p>
+  </div></details>
+</section>
+<aside class="caja caja-cuidado"><p class="caja-titulo">Error frecuente</p><p>No sumes las <b>magnitudes</b> E₁ + E₂ si los vectores apuntan en direcciones distintas. Suma sus componentes x por un lado y sus componentes y por otro.</p></aside>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="superposicion" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">En este simulador puedes <b>agregar, eliminar y mover</b> cargas. Los vectores grises son los aportes individuales y el naranja es la suma. Comprueba que cada nueva carga solo agrega un término a la suma.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l6" data-titulo="Componentes vectoriales del campo" data-etiqueta="Lección 6 de 8" data-partes="CD">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 6 de 8</p>
+    <h2>Componentes vectoriales del campo</h2>
+    <p class="leccion-meta">Aprenderás a trabajar el campo por componentes.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Para sumar vectores con precisión, se descompone cada uno en sus componentes x e y.</p>
+<figure class="diagrama"><svg viewBox="0 0 520 270" role="img" aria-label="Descomposición de un vector de campo en componentes x e y" class="svg-diagrama"><defs>
+  <marker id="fc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E8590C"/></marker>
+  <marker id="ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2B8A3E"/></marker>
+  <marker id="fv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#613D90"/></marker>
+  <marker id="fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8E8496"/></marker>
+</defs><rect width="520" height="270" rx="12" fill="#FBF8FA"/><line x1="80" y1="200" x2="420" y2="200" stroke="#8E8496"/><line x1="100" y1="230" x2="100" y2="30" stroke="#8E8496"/><text x="425" y="205" text-anchor="start" class="d-txt">x</text><text x="100" y="24" text-anchor="middle" class="d-txt">y</text><line x1="100" y1="200" x2="330" y2="70" stroke="#E8590C" stroke-width="3.5" marker-end="url(#fc)"/><text x="205.0" y="123.0" text-anchor="middle" class="d-txt" fill="#E8590C">E</text><line x1="100" y1="200" x2="330" y2="200" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)" stroke-dasharray="6 4"/><text x="215.0" y="222.0" text-anchor="middle" class="d-txt" fill="#E8590C">Eₓ = E cos θ</text><line x1="330" y1="200" x2="330" y2="70" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)" stroke-dasharray="6 4"/><text x="400.0" y="135.0" text-anchor="middle" class="d-txt" fill="#E8590C">Eᵧ = E sen θ</text><path d="M160 200 A60 60 0 0 0 152 170" fill="none" stroke="#613D90" stroke-width="2"/><text x="172" y="186" text-anchor="start" class="d-txt" fill="#613D90">θ</text><text x="250" y="255" text-anchor="middle" class="d-txt">|E| = √(Eₓ² + Eᵧ²)   ·   θ = tan⁻¹(Eᵧ/Eₓ)</text></svg><figcaption>Un vector E y sus componentes. θ se mide desde el eje +x.</figcaption></figure>
+<h3>Componentes del campo de una carga puntual</h3>
+<p>Si la carga está en (x_q, y_q) y el punto en (x, y), el vector de la carga al punto es <span class="tex">\vec r = (x-x_q,\ y-y_q)</span> y su longitud <span class="tex">r = \sqrt{(x-x_q)^2+(y-y_q)^2}</span>. Entonces:</p>
+<div class="tex-bloque">E_x = k\,\dfrac{q\,(x-x_q)}{r^3},\qquad E_y = k\,\dfrac{q\,(y-y_q)}{r^3}</div>
+<details class="profundizar"><summary>Profundizar: ¿Por qué r³?</summary><div class="profundizar-cuerpo"><p>Porque <span class="tex">\hat{r}</span> = <span class="tex">\vec{r}</span>/r. Así, kq·<span class="tex">\hat{r}</span>/r² = kq·<span class="tex">\vec{r}</span>/r³: una r viene de la fórmula (r²) y la otra de convertir <span class="tex">\vec{r}</span> en unitario.</p></div></details>
+<h3>De componentes a magnitud y ángulo</h3>
+<div class="tex-bloque">|\vec E| = \sqrt{E_x^2 + E_y^2},\qquad \theta = \tan^{-1}\!\left(\dfrac{E_y}{E_x}\right)\ \ (\text{revisa el cuadrante})</div>
+<aside class="caja caja-ejemplo"><p class="caja-titulo">Aplicación rápida</p><p>Carga +2 μC en el origen; punto P = (0.6, 0.4) m. r = √0.52 = 0.7211 m; E = k(2 × 10⁻⁶)/0.52 = 3.458 × 10⁴ N/C. Eₓ = E·(0.6/r) = 2.88 × 10⁴ N/C y Eᵧ = E·(0.4/r) = 1.92 × 10⁴ N/C; θ = 33.7°.</p></aside>
+
+  </div>
+</section>
+<section class="leccion" id="l7" data-titulo="Ejercicios resueltos" data-etiqueta="Lección 7 de 8" data-partes="E">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 7 de 8</p>
+    <h2>Ejercicios resueltos</h2>
+    <p class="leccion-meta">Aprenderás a resolver ejercicios completos de cargas puntuales.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+
+<section class="ejercicio-resuelto">
+  <h3>Ejercicio 1 · Campo de una carga puntual</h3>
+  <p class="origen-ejercicio">Ejercicio de ejemplo · Este procedimiento lo genera el mismo motor de cálculo que usa el simulador, con los valores originales del ejercicio.</p>
+  <div class="ejercicio-vivo" data-ejercicio="carga-positiva"><p class="cargando">Cargando el procedimiento…</p></div>
+</section>
+
+<section class="ejercicio-resuelto">
+  <h3>Ejercicio 2 · Campo de un dipolo en su mediatriz</h3>
+  <p class="origen-ejercicio">Ejercicio de práctica (intermedio)</p>
+  <ol class="ejercicio-10"><li class="parte parte-enunciado"><h4>1. Enunciado</h4><p>Una carga q₁ = +2 μC está en (−0.5, 0) m y otra q₂ = −2 μC en (0.5, 0) m. Calcula el campo eléctrico en P = (0, 0.5) m.</p></li><li class="parte parte-datos"><h4>2. Datos conocidos</h4><p><span class="tex">q_1 = +2\ \mu\text{C}\ \text{en}\ (-0.5,\,0)</span>, <span class="tex">q_2 = -2\ \mu\text{C}\ \text{en}\ (0.5,\,0)</span>, <span class="tex">P = (0,\,0.5)\ \text{m}</span></p></li><li class="parte parte-incognita"><h4>3. Incógnita</h4><p>El vector campo total en P: componentes, magnitud y dirección.</p></li><li class="parte parte-formula"><h4>4. Fórmula</h4><div class="tex-bloque">\vec E_P = \vec E_1 + \vec E_2,\qquad E_x = k\dfrac{q(x-x_q)}{r^3},\ \ E_y = k\dfrac{q(y-y_q)}{r^3}</div></li><li class="parte parte-justificacion"><h4>5. Justificación de la fórmula</h4><p>Dos cargas puntuales → superposición. Como los campos tienen direcciones distintas, se suman por componentes.</p></li><li class="parte parte-conversion"><h4>6. Conversión de unidades</h4><div class="tex-bloque">q_1 = 2\times10^{-6}\,\text{C},\qquad q_2 = -2\times10^{-6}\,\text{C}</div></li><li class="parte parte-sustitucion"><h4>7. Sustitución</h4><p>Vectores de cada carga a P: <span class="tex">\vec r_1 = (0.5,\ 0.5)</span> y <span class="tex">\vec r_2 = (-0.5,\ 0.5)</span>, ambos de longitud <span class="tex">r = \sqrt{0.5} = 0.7071\ \text{m}</span>.</p><div class="tex-bloque">\vec E_1 = \dfrac{(8.99\times10^{9})(2\times10^{-6})}{(0.7071)^3}(0.5,\ 0.5),\qquad \vec E_2 = \dfrac{(8.99\times10^{9})(-2\times10^{-6})}{(0.7071)^3}(-0.5,\ 0.5)</div></li><li class="parte parte-operaciones"><h4>8. Operaciones matemáticas</h4><div class="tex-bloque">\dfrac{k|q|}{r^3} = \dfrac{1.798\times10^{4}}{0.3536} = 5.085\times10^{4}\ \text{N/(C}\cdot\text{m)}</div><div class="tex-bloque">\vec E_1 = (2.543\times10^{4},\ 2.543\times10^{4})\ \text{N/C},\qquad \vec E_2 = (2.543\times10^{4},\ -2.543\times10^{4})\ \text{N/C}</div></li><li class="parte parte-resultado"><h4>9. Resultado</h4><div class="tex-bloque">\boxed{\vec E_P = (5.086\times10^{4},\ 0)\ \text{N/C}}</div><p>Magnitud 5.09 × 10⁴ N/C, horizontal hacia +x (de la carga positiva hacia la negativa).</p></li><li class="parte parte-interpretacion"><h4>10. Interpretación física</h4><p>Las componentes verticales se cancelan (una sube, la otra baja) y las horizontales se suman: ambas apuntan hacia la carga negativa. Puedes comprobarlo en el simulador "Campo de dos cargas puntuales" de la lección 4.</p></li></ol>
+</section>
+
+<section class="ejercicio-resuelto">
+  <h3>Ejercicio 3 · Campo y fuerza sobre una carga de prueba</h3>
+  <p class="origen-ejercicio">Ejercicio de ejemplo</p>
+  <div class="ejercicio-vivo" data-ejercicio="carga-prueba"><p class="cargando">Cargando el procedimiento…</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l8" data-titulo="Simulaciones y actividades" data-etiqueta="Lección 8 de 8" data-partes="GH">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 8 de 8</p>
+    <h2>Simulaciones y actividades</h2>
+    <p class="leccion-meta">Aprenderás a experimentar libremente y comprobar tu aprendizaje.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+
+<section class="bloque-simulacion">
+  <h3>Laboratorio de experimentación libre</h3>
+  <div class="simulador" data-ejercicios="carga-positiva,carga-negativa,dos-cargas,superposicion,carga-prueba" data-modo="libre" data-procedimiento="cerrado"><p class="sim-mensaje">Aquí están juntas todas las simulaciones del tema 2.1, sin instrucciones: elige una pestaña y cambia lo que quieras. Puedes agregar y eliminar cargas en "Superposición", mover cualquier elemento con borde punteado y activar o desactivar vectores, líneas y etiquetas.</p></div>
+</section>
+<h3>Retos</h3>
+<ol class="retos">
+<li>En "Superposición", coloca dos cargas positivas iguales y encuentra el punto donde el campo se anula. <details><summary>Ver respuesta</summary><p>Justo en el punto medio entre ellas.</p></details></li>
+<li>Con +2 μC y +8 μC separadas 0.9 m, ¿dónde se anula el campo? <details><summary>Ver respuesta</summary><p>Entre ellas, más cerca de la menor: a 0.3 m de la de 2 μC (porque 2/x² = 8/(0.9 − x)² → x = 0.3 m).</p></details></li>
+</ol>
+
+<section class="quiz" data-quiz="cap2-1-final">
+  <h3>Autoevaluación del tema 2.1</h3>
+  
+  <div class="pregunta" data-correcta="1" data-razon="E = k|q|/r². Con r/2, el denominador es r²/4, así que E se multiplica por 4.">
+    <p class="enunciado"><span class="nivel">Pregunta 1 de 5 · básico</span>La distancia a una carga puntual se reduce a la mitad. El campo…</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Sería así si E ∝ 1/r.">se duplica</button><button type="button" data-i="1" data-porque="">se cuadruplica</button><button type="button" data-i="2" data-porque="Más cerca, más intenso.">se reduce a la mitad</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="El campo indica la fuerza sobre una carga de prueba positiva, que es atraída por la carga negativa: apunta hacia ella.">
+    <p class="enunciado"><span class="nivel">Pregunta 2 de 5 · básico</span>¿Hacia dónde apunta el campo de una carga negativa en un punto a su derecha?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Eso pasa con cargas positivas.">Hacia la derecha</button><button type="button" data-i="1" data-porque="">Hacia la izquierda (hacia la carga)</button><button type="button" data-i="2" data-porque="Para una carga puntual el campo está sobre la recta carga–punto.">Hacia arriba</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="Cada una empuja hacia afuera con la misma magnitud (misma carga, misma distancia) y en sentidos opuestos: se cancelan por superposición.">
+    <p class="enunciado"><span class="nivel">Pregunta 3 de 5 · básico</span>Dos cargas iguales y positivas. En el punto medio, el campo es…</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Los vectores apuntan en sentidos opuestos.">el doble del de una</button><button type="button" data-i="1" data-porque="">cero</button><button type="button" data-i="2" data-porque="En el punto medio exacto los dos vectores son colineales y opuestos.">perpendicular a la línea que las une</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="|E| = √(300² + 400²) = √250000 = 500 N/C (el signo no afecta al cuadrado).">
+    <p class="enunciado"><span class="nivel">Pregunta 4 de 5 · intermedio</span>Un campo tiene Eₓ = 300 N/C y Eᵧ = −400 N/C. ¿Cuál es su magnitud?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="No se restan las componentes.">100 N/C</button><button type="button" data-i="1" data-porque="">500 N/C</button><button type="button" data-i="2" data-porque="No se suman las componentes directamente.">700 N/C</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="F = qE = (2 × 10⁻⁶)(3 × 10⁴) = 0.06 N; como q &lt; 0, la fuerza es opuesta al campo.">
+    <p class="enunciado"><span class="nivel">Pregunta 5 de 5 · intermedio</span>Una carga de prueba de −2 μC está donde E = 3 × 10⁴ N/C hacia +x. ¿Qué fuerza siente?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="La carga es negativa.">0.06 N hacia +x</button><button type="button" data-i="1" data-porque="">0.06 N hacia −x</button><button type="button" data-i="2" data-porque="Se multiplica, no se divide.">1.5 × 10¹⁰ N</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="quiz-pie"><p class="quiz-marcador" aria-live="polite"></p><button type="button" class="boton boton-claro boton-chico quiz-siguiente" hidden>Siguiente pregunta →</button><button type="button" class="boton boton-claro boton-chico quiz-reintentar" hidden>Reintentar</button></div>
+</section>
+
+<section class="lab-extra">
+  <details class="profundizar">
+    <summary>Opcional: laboratorio interactivo "Cargas y campos"</summary>
+    <div class="profundizar-cuerpo">
+      <div class="lab-libre" data-lab="cargas-campos" role="application" aria-label="Laboratorio interactivo: Cargas y campos"></div>
+      <div class="simulacion-botones">
+        <button type="button" class="boton boton-claro boton-chico" data-pantalla-completa>Pantalla completa</button>
+      </div>
+      <div class="guia"><h3>Qué hacer en el laboratorio</h3><p>Arrastra cargas de +1 nC y −1 nC desde la bandeja, activa "Campo eléctrico" y coloca sensores para medir E en varios puntos. Compara con tus cálculos: a 1 m de una carga de 1 nC, E = kq/r² ≈ 9 N/C (usa la cinta métrica para medir r).</p></div>
+    </div>
+  </details>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="resumen" data-titulo="Resumen del tema 2.1" data-etiqueta="Resumen" data-partes="I">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Resumen</p>
+    <h2>Resumen del tema 2.1</h2>
+    
+  </header>
+  <div class="leccion-cuerpo">
+
+<div class="resumen-capitulo">
+<ul>
+<li>Una carga es <b>puntual</b> si su tamaño es despreciable frente a la distancia de interés.</li>
+<li>Campo de una carga puntual: <span class="tex">E = k|q|/r^2</span>; vectorialmente <span class="tex">\vec E = kq\hat r/r^2</span>. Se aleja de las positivas y apunta hacia las negativas.</li>
+<li>La fuerza sobre una carga de prueba es <span class="tex">\vec F = q_0\vec E</span>; el campo no depende de q₀.</li>
+<li><b>Superposición:</b> <span class="tex">\vec E_P = \sum_i kq_i\hat r_i/r_i^2</span>, sumando por componentes.</li>
+<li>Componentes: <span class="tex">E_x = kq(x-x_q)/r^3,\ E_y = kq(y-y_q)/r^3</span>; magnitud <span class="tex">\sqrt{E_x^2+E_y^2}</span>.</li>
+</ul>
+<p>Continúa con <a href="capitulo-2-2.html"><b>2.2 Cargas continuas</b></a>: ¿qué pasa cuando hay tantas cargas que la suma se convierte en integral?</p>
+</div>
+
+  </div>
+</section>
+        <nav class="leccion-nav" aria-label="Navegación entre lecciones"></nav>
+      </main>
+    </div>
+  </div>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <span>© 2026 BeyondPhysics · Proyecto de Física II — PUCMM</span>
+    </div>
+  </footer>
+
+  <script src="../lib/katex/katex.min.js"></script>
+  <script src="../js/libro/almacen.js"></script>
+  <script src="../js/fisica/nucleo.js"></script>
+  <script src="../js/fisica/fuentes.js"></script>
+  <script src="../js/fisica/simulacion-base.js"></script>
+  <script src="../js/fisica/sim-puntuales.js"></script>
+  <script src="../js/fisica/sim-continuas.js"></script>
+  <script src="../js/fisica/sim-gauss.js"></script>
+  <script src="../js/fisica/sim-potencial.js"></script>
+  <script src="../js/fisica/sim-capacitor.js"></script>
+  <script src="../js/fisica/registro.js"></script>
+  <script src="../js/config/ejercicios.js"></script>
+  <script src="../js/config/guias.js"></script>
+  <script src="../js/vista/lienzo.js"></script>
+  <script src="../js/vista/grafica.js"></script>
+  <script src="../js/vista/paneles.js"></script>
+  <script src="../js/app/tutorial.js"></script>
+  <script src="../js/app/practica-guiada.js"></script>
+  <script src="../js/app/simulador.js"></script>
+  <script src="../js/vista/laboratorios.js"></script>
+  <script src="../js/libro/libro.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

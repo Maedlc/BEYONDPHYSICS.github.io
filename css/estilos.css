@@ -1,0 +1,630 @@
+/* =========================================================
+   BEYOND PHYSICS — Hoja de estilos
+   Proyecto de Física II (Electricidad y Magnetismo)
+   Organización:
+     1. Variables y base       5. Páginas de tema
+     2. Barra de navegación    6. Simulación y guía
+     3. Botones y tarjetas     7. Pie de página
+     4. Portada (index)        8. Responsive (tablet y celular)
+   ========================================================= */
+
+/* ---------- 1. VARIABLES Y BASE ---------- */
+:root {
+  /* Paleta del proyecto */
+  --rosa: #D9BCC6;
+  --malva: #C98FB1;
+  --orquidea: #B177B0;
+  --ciruela: #92599C;
+  --violeta: #613D90;
+  /* Colores de apoyo */
+  --texto: #1E1530;
+  --texto-suave: #6A6070;
+  --fondo: #F7F2F5;
+  --blanco: #FFFFFF;
+  --borde: #E6DCE4;
+  --radio: 14px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Manrope", Arial, sans-serif;
+  color: var(--texto);
+  background: var(--fondo);
+  line-height: 1.6;
+}
+
+a { color: var(--ciruela); }
+img { max-width: 100%; }
+h1, h2, h3 { line-height: 1.2; margin-top: 0; }
+
+/* Contenedor centrado que usan todas las secciones */
+.contenedor {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Etiqueta pequeña sobre los títulos (ej.: "TEMA 1 DE 6") */
+.etiqueta {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--ciruela);
+  margin-bottom: 10px;
+}
+
+/* Fórmulas y valores numéricos en letra monoespaciada */
+code, .formula {
+  font-family: "DM Mono", "Courier New", monospace;
+}
+
+/* ---------- 2. BARRA DE NAVEGACIÓN ---------- */
+.barra {
+  background: var(--blanco);
+  border-bottom: 1px solid var(--borde);
+  position: sticky;           /* queda fija arriba al bajar */
+  top: 0;
+  z-index: 10;
+}
+
+.barra .contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--texto);
+  text-decoration: none;
+}
+
+.logo span { color: var(--violeta); }
+.logo .logo-icono { color: var(--blanco); } /* el ícono va en blanco sobre fondo violeta */
+
+.logo-icono {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--violeta);
+  color: var(--blanco);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.menu {
+  display: flex;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--texto-suave);
+  text-decoration: none;
+}
+
+.menu a:hover,
+.menu a.activo {
+  background: var(--fondo);
+  color: var(--violeta);
+}
+
+/* Botón de menú: solo visible en celulares */
+.boton-menu {
+  display: none;
+  background: none;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 20px;
+  cursor: pointer;
+  color: var(--violeta);
+}
+
+/* ---------- 3. BOTONES Y TARJETAS ---------- */
+.boton {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: 1px solid var(--ciruela);
+  background: var(--ciruela);
+  color: var(--blanco);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.boton:hover { background: var(--violeta); }
+
+.boton-claro {
+  background: var(--blanco);
+  color: var(--violeta);
+}
+
+.boton-claro:hover { background: var(--fondo); }
+
+.tarjeta {
+  background: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 24px;
+}
+
+/* ---------- 4. PORTADA (index.html) ---------- */
+.portada {
+  padding: 70px 0;
+}
+
+.portada .contenedor {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.portada-texto { flex: 1.2; }
+.portada-figura { flex: 1; }
+
+.portada h1 {
+  font-size: 52px;
+  letter-spacing: -1.5px;
+  margin-bottom: 18px;
+}
+
+.portada h1 em {
+  font-style: normal;
+  color: var(--ciruela);
+}
+
+.portada p {
+  font-size: 17px;
+  color: var(--texto-suave);
+  max-width: 520px;
+}
+
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+/* Dibujo de la portada (SVG con dos cargas y líneas de campo) */
+.portada-figura .tarjeta { padding: 16px; }
+.portada-figura svg { width: 100%; height: auto; display: block; }
+.portada-figura p { font-size: 13px; text-align: center; margin: 8px 0 0; }
+
+.seccion { padding: 60px 0; }
+.seccion-titulo { margin-bottom: 28px; }
+.seccion-titulo h2 { font-size: 32px; margin-bottom: 6px; }
+.seccion-titulo p { color: var(--texto-suave); margin: 0; }
+
+/* Cuadrícula de los 6 temas */
+.temas-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.tema-tarjeta {
+  display: block;
+  text-decoration: none;
+  color: var(--texto);
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.tema-tarjeta:hover {
+  border-color: var(--malva);
+  transform: translateY(-3px);
+}
+
+.tema-numero {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: #EEE2EB;
+  color: var(--violeta);
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.tema-tarjeta h3 { font-size: 18px; margin-bottom: 6px; }
+.tema-tarjeta p { font-size: 14px; color: var(--texto-suave); margin: 0 0 12px; }
+.tema-tarjeta small { font-size: 12px; font-weight: 700; color: var(--ciruela); }
+
+/* Marca de tema estudiado (la agrega main.js) */
+.tema-tarjeta.estudiado { border-color: #9FD3B0; }
+.tema-tarjeta.estudiado small::after { content: "  ✓ Estudiado"; color: #2F7548; }
+
+/* Franja morada de "Cómo estudiar" */
+.franja {
+  background: var(--violeta);
+  color: var(--blanco);
+}
+
+.franja .etiqueta { color: var(--rosa); }
+.franja .seccion-titulo p { color: #DCD0E6; }
+
+.pasos {
+  display: flex;
+  gap: 16px;
+}
+
+.paso {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--radio);
+  padding: 22px;
+}
+
+.paso b { display: block; font-size: 28px; color: var(--rosa); }
+.paso h3 { font-size: 17px; margin: 8px 0; }
+.paso p { font-size: 14px; color: #DCD0E6; margin: 0; }
+
+/* Sección "Nuestra historia" */
+.historia {
+  display: flex;
+  gap: 40px;
+}
+
+.historia-texto { flex: 1.3; }
+.historia-texto p { color: #4F4559; }
+.historia-lado { flex: 1; }
+
+.equipo {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 30px 0 0;
+}
+
+.equipo li {
+  background: var(--blanco);
+  border: 1px dashed var(--borde);
+  border-radius: 12px;
+  padding: 14px 8px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--texto-suave);
+}
+
+/* Bloque del canal de YouTube */
+.youtube {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: var(--blanco);
+  border: 1px solid var(--borde);
+  border-left: 5px solid #FF0000;
+  border-radius: var(--radio);
+  padding: 20px 22px;
+}
+
+.youtube div { flex: 1; }
+.youtube h3 { margin-bottom: 4px; font-size: 17px; }
+.youtube p { margin: 0; font-size: 14px; color: var(--texto-suave); }
+/* En la portada el bloque de YouTube va en columna (hay menos espacio) */
+.historia-lado .youtube { flex-direction: column; align-items: flex-start; }
+
+.boton-youtube { background: #FF0000; border-color: #FF0000; white-space: nowrap; }
+.boton-youtube:hover { background: #CC0000; }
+
+/* ---------- 5. PÁGINAS DE TEMA ---------- */
+.tema-cabecera {
+  background: var(--violeta);
+  color: var(--blanco);
+  padding: 40px 0;
+}
+
+.tema-cabecera .etiqueta { color: var(--rosa); }
+.tema-cabecera h1 { font-size: 40px; margin-bottom: 14px; }
+.tema-cabecera p { color: #E4D9EC; max-width: 780px; margin: 0 0 10px; }
+
+.migas { font-size: 13px; margin-bottom: 16px; color: #DCD0E6; }
+.migas a { color: var(--blanco); }
+
+/* Diseño de dos columnas: índice a la izquierda, contenido a la derecha */
+.tema-cuerpo {
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+  padding-top: 30px;
+  padding-bottom: 60px;
+}
+
+.indice {
+  width: 220px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 90px;
+}
+
+.indice ul { list-style: none; padding: 0; margin: 0; }
+.indice a {
+  display: block;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--texto-suave);
+  text-decoration: none;
+}
+.indice a:hover { background: var(--blanco); color: var(--violeta); }
+
+.contenido { flex: 1; min-width: 0; }
+
+.contenido > section {
+  background: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 28px;
+  margin-bottom: 20px;
+  scroll-margin-top: 90px;   /* para que el título no quede debajo de la barra */
+}
+
+.contenido h2 { font-size: 24px; margin-bottom: 14px; }
+.contenido h3 { font-size: 17px; margin: 20px 0 6px; }
+.contenido p, .contenido li { color: #3D3447; }
+
+.contenido code {
+  background: #F1E8EF;
+  color: var(--violeta);
+  padding: 2px 6px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* Resumen del tema (texto del documento del equipo) */
+.resumen { border-left: 5px solid var(--orquidea) !important; }
+.resumen dt { font-weight: 800; color: var(--violeta); margin-top: 14px; }
+.resumen dt:first-child { margin-top: 0; }
+.resumen dd { margin: 4px 0 0; color: #3D3447; }
+.resumen dd ul { padding-left: 20px; margin: 4px 0 0; }
+
+/* Tabla de fórmulas */
+.formula-caja {
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  margin-top: 16px;
+  overflow: hidden;
+}
+
+.formula-caja h3 {
+  margin: 0;
+  padding: 12px 16px;
+  background: var(--fondo);
+  font-size: 15px;
+}
+
+.formula {
+  display: block;
+  font-size: 20px;
+  text-align: center;
+  color: var(--violeta);
+  padding: 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th, td {
+  text-align: left;
+  padding: 8px 16px;
+  border-top: 1px solid var(--borde);
+}
+
+th { background: var(--fondo); font-size: 12px; color: var(--texto-suave); }
+td:first-child { font-family: "DM Mono", monospace; color: var(--ciruela); width: 90px; }
+
+/* Ejemplos y preguntas desplegables (<details>) */
+details {
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  margin-top: 12px;
+}
+
+summary {
+  cursor: pointer;
+  padding: 14px 16px;
+  font-weight: 700;
+}
+
+details[open] summary { border-bottom: 1px solid var(--borde); }
+.detalle { padding: 6px 18px 16px; }
+.detalle ol { padding-left: 20px; }
+.detalle li { margin-bottom: 6px; }
+
+.enunciado {
+  background: var(--fondo);
+  border-left: 4px solid var(--orquidea);
+  padding: 10px 14px;
+  border-radius: 0 8px 8px 0;
+}
+
+.resultado {
+  background: #E5F2E9;
+  color: #24613D;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.nota {
+  background: #FBF1DC;
+  color: #6E5010;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* Botones de "tema anterior / siguiente" */
+.navegacion-temas {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+/* ---------- 6. SIMULACIÓN Y GUÍA ---------- */
+.simulacion {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--fondo);
+}
+
+.simulacion iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+/* Espacio reservado para una simulación que se agregará después */
+.simulacion-vacia {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px dashed var(--malva);
+  text-align: center;
+  color: var(--texto-suave);
+}
+
+.simulacion-botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.credito { font-size: 12px; color: var(--texto-suave); }
+
+.guia h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.guia h3 span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  background: #EEE2EB;
+  color: var(--violeta);
+  font-size: 13px;
+}
+
+.actividad {
+  border-left: 3px solid var(--orquidea);
+  background: var(--fondo);
+  padding: 10px 14px;
+  border-radius: 0 8px 8px 0;
+  margin-bottom: 10px;
+}
+
+.actividad p { margin: 4px 0 0; }
+
+/* Botón para marcar el tema como estudiado */
+.fin-tema {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.fin-tema p { margin: 0; }
+.boton.hecho { background: #2F7548; border-color: #2F7548; }
+
+/* ---------- 7. PIE DE PÁGINA ---------- */
+.pie {
+  background: var(--violeta);
+  color: #DCD0E6;
+  padding: 30px 0;
+  font-size: 13px;
+}
+
+.pie .contenedor {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pie a { color: var(--blanco); }
+
+/* ---------- 8. RESPONSIVE ---------- */
+/* Tablet */
+@media (max-width: 900px) {
+  .portada .contenedor,
+  .historia,
+  .pasos { flex-direction: column; }
+
+  .temas-grid { grid-template-columns: repeat(2, 1fr); }
+  .equipo { grid-template-columns: repeat(4, 1fr); }
+
+  .tema-cuerpo { flex-direction: column; }
+  .indice { position: static; width: 100%; }
+  .indice ul { display: flex; flex-wrap: wrap; gap: 4px; }
+
+  /* El menú se oculta y aparece al tocar el botón ☰ */
+  .boton-menu { display: block; }
+  .menu {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    background: var(--blanco);
+    border-bottom: 1px solid var(--borde);
+    padding: 10px 20px;
+  }
+  .menu.abierto { display: flex; }
+}
+
+/* Celular */
+@media (max-width: 600px) {
+  .portada { padding: 40px 0; }
+  .portada h1 { font-size: 38px; }
+  .temas-grid { grid-template-columns: 1fr; }
+  .equipo { grid-template-columns: repeat(2, 1fr); }
+  .tema-cabecera h1 { font-size: 30px; }
+  .contenido > section { padding: 20px 16px; }
+  .simulacion { aspect-ratio: 3 / 4; }   /* más alta en celular */
+  .youtube { flex-direction: column; align-items: flex-start; }
+  td, th { padding: 8px 10px; }
+}

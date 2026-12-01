@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beyond Physics | Electricidad y Magnetismo</title>
+  <meta name="description" content="Libro interactivo de Electricidad y Magnetismo: 5 capítulos de electrostática con lecciones desde cero, ejercicios resueltos, simuladores guiados y autoevaluaciones.">
+
+  <!-- Fuentes de Google: Manrope (texto) y DM Mono (fórmulas) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Nuestra hoja de estilos (una sola para todo el sitio) -->
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/libro.css">
+</head>
+<body>
+
+  <!-- ===== BARRA DE NAVEGACIÓN ===== -->
+  <header class="barra">
+    <nav class="contenedor">
+      <a href="index.html" class="logo">
+        <span class="logo-icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="12" rx="9" ry="3.7"/><ellipse cx="12" cy="12" rx="9" ry="3.7" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.7" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg></span>
+        Beyond <span>Physics</span>
+      </a>
+
+      <!-- Botón ☰ que solo aparece en celulares (lo controla main.js) -->
+      <button class="boton-menu" aria-label="Abrir menú">☰</button>
+
+      <ul class="menu">
+        <li><a href="#indice">Índice</a></li>
+        <li><a href="capitulos/capitulo-1.html">1. Coulomb</a></li>
+        <li><a href="capitulos/capitulo-2.html">2. Campo</a></li>
+        <li><a href="capitulos/capitulo-3.html">3. Gauss</a></li>
+        <li><a href="capitulos/capitulo-4.html">4. Potencial</a></li>
+        <li><a href="capitulos/capitulo-5.html">5. Capacitancia</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== 2. ÍNDICE DEL LIBRO =====
+         La lista de capítulos y lecciones la escribe herramientas/libro/generar.py
+         (entre las marcas INDICE). main.js solo añade el progreso guardado. -->
+    <section class="seccion" id="indice">
+      <div class="contenedor">
+        <div class="seccion-titulo">
+          <span class="etiqueta">ÍNDICE DEL LIBRO</span>
+          <h2>Cinco capítulos de electrostática</h2>
+          <p id="avance">Estudia en orden o entra directamente a cualquier lección: ningún capítulo está bloqueado.</p>
+        </div>
+        <div class="continuar" hidden>
+          <p>Continúa donde lo dejaste: <b class="continuar-titulo"></b></p>
+          <a class="boton continuar-enlace" href="#">Continuar →</a>
+        </div>
+<!-- INDICE:INICIO -->
+<div class="indice-libro">
+<details class="capitulo-indice" data-cap="cap1">
+  <summary><span class="cap-num">1</span><div><h3>Ley de Coulomb</h3><p>Qué es la carga eléctrica, por qué los cuerpos cargados se atraen o se repelen y cómo calcular exactamente esa fuerza.</p></div>
+    <div class="cap-progreso"><span>10 lecciones</span><div class="barra-progreso"><i></i></div></div></summary>
+  <ol><li data-leccion="l1"><a href="capitulos/capitulo-1.html#l1">1. Introducción a las cargas eléctricas</a></li><li data-leccion="l2"><a href="capitulos/capitulo-1.html#l2">2. Cargas positivas y negativas</a></li><li data-leccion="l3"><a href="capitulos/capitulo-1.html#l3">3. Atracción y repulsión eléctrica</a></li><li data-leccion="l4"><a href="capitulos/capitulo-1.html#l4">4. Concepto de fuerza electrostática</a></li><li data-leccion="l5"><a href="capitulos/capitulo-1.html#l5">5. Ley de Coulomb</a></li><li data-leccion="l6"><a href="capitulos/capitulo-1.html#l6">6. Explicación de la fórmula y sus variables</a></li><li data-leccion="l7"><a href="capitulos/capitulo-1.html#l7">7. Ejercicios resueltos</a></li><li data-leccion="l8"><a href="capitulos/capitulo-1.html#l8">8. Simulación interactiva de la ley de Coulomb</a></li><li data-leccion="l9"><a href="capitulos/capitulo-1.html#l9">9. Actividades de práctica y autoevaluación</a></li><li data-leccion="resumen"><a href="capitulos/capitulo-1.html#resumen">Resumen del capítulo</a></li></ol>
+  <p class="abrir"><a class="boton boton-chico" href="capitulos/capitulo-1.html">Abrir el capítulo 1 →</a></p>
+</details>
+<details class="capitulo-indice" data-cap="cap2">
+  <summary><span class="cap-num">2</span><div><h3>Campo eléctrico</h3><p>El campo eléctrico es la &quot;huella&quot; que una carga deja en el espacio a su alrededor. Este capítulo se divide en dos temas: 2.1 Cargas puntuales y 2.2 Cargas continuas.</p></div>
+    <div class="cap-progreso"><span>7 lecciones</span><div class="barra-progreso"><i></i></div></div></summary>
+  <ol><li data-leccion="l1"><a href="capitulos/capitulo-2.html#l1">1. ¿Qué es el campo eléctrico y cómo se genera?</a></li><li data-leccion="l2"><a href="capitulos/capitulo-2.html#l2">2. Diferencia entre fuerza y campo eléctrico</a></li><li data-leccion="l3"><a href="capitulos/capitulo-2.html#l3">3. Dirección, sentido y vectores de campo</a></li><li data-leccion="l4"><a href="capitulos/capitulo-2.html#l4">4. Líneas de campo</a></li><li data-leccion="l5"><a href="capitulos/capitulo-2.html#l5">5. Principio de superposición</a></li><li data-leccion="l6"><a href="capitulos/capitulo-2.html#l6">6. Autoevaluación de la introducción</a></li><li data-leccion="resumen"><a href="capitulos/capitulo-2.html#resumen">Resumen de la introducción</a></li></ol>
+  <p class="abrir"><a class="boton boton-chico" href="capitulos/capitulo-2.html">Abrir el capítulo 2 →</a></p>
+</details>
+<details class="capitulo-indice sub" data-cap="cap2-1">
+  <summary><span class="cap-num">2.1</span><div><h3>Campo eléctrico de cargas puntuales</h3><p>Cómo calcular el campo de una carga puntual, de dos cargas y de varias cargas usando vectores y el principio de superposición.</p></div>
+    <div class="cap-progreso"><span>9 lecciones</span><div class="barra-progreso"><i></i></div></div></summary>
+  <ol><li data-leccion="l1"><a href="capitulos/capitulo-2-1.html#l1">1. Concepto de carga puntual</a></li><li data-leccion="l2"><a href="capitulos/capitulo-2-1.html#l2">2. Campo eléctrico de una carga puntual</a></li><li data-leccion="l3"><a href="capitulos/capitulo-2-1.html#l3">3. Campo de cargas positivas y negativas</a></li><li data-leccion="l4"><a href="capitulos/capitulo-2-1.html#l4">4. Campo eléctrico de varias cargas</a></li><li data-leccion="l5"><a href="capitulos/capitulo-2-1.html#l5">5. Principio de superposición</a></li><li data-leccion="l6"><a href="capitulos/capitulo-2-1.html#l6">6. Componentes vectoriales del campo</a></li><li data-leccion="l7"><a href="capitulos/capitulo-2-1.html#l7">7. Ejercicios resueltos</a></li><li data-leccion="l8"><a href="capitulos/capitulo-2-1.html#l8">8. Simulaciones y actividades</a></li><li data-leccion="resumen"><a href="capitulos/capitulo-2-1.html#resumen">Resumen del tema 2.1</a></li></ol>
+  <p class="abrir"><a class="boton boton-chico" href="capitulos/capitulo-2-1.html">Abrir el capítulo 2.1 →</a></p>
+</details>
+<details class="capitulo-indice sub" data-cap="cap2-2">
+  <summary><span class="cap-num">2.2</span><div><h3>Campo eléctrico de distribuciones continuas</h3><p>Cuando la carga está repartida en una barra, un anillo o una placa, se divide en trozos dq y se suman sus campos con una integral.</p></div>
+    <div class="cap-progreso"><span>14 lecciones</span><div class="barra-progreso"><i></i></div></div></summary>
+  <ol><li data-leccion="l1"><a href="capitulos/capitulo-2-2.html#l1">1. Qué es una distribución continua de carga</a></li><li data-leccion="l2"><a href="capitulos/capitulo-2-2.html#l2">2. Diferencia entre cargas puntuales y continuas</a></li><li data-leccion="l3"><a href="capitulos/capitulo-2-2.html#l3">3. Densidad lineal de carga (λ)</a></li><li data-leccion="l4"><a href="capitulos/capitulo-2-2.html#l4">4. Densidad superficial de carga (σ)</a></li><li data-leccion="l5"><a href="capitulos/capitulo-2-2.html#l5">5. Densidad volumétrica de carga (ρ)</a></li><li data-leccion="l6"><a href="capitulos/capitulo-2-2.html#l6">6. Concepto de elemento diferencial dq</a></li><li data-leccion="l7"><a href="capitulos/capitulo-2-2.html#l7">7. Uso de integrales en el campo eléctrico</a></li><li data-leccion="l8"><a href="capitulos/capitulo-2-2.html#l8">8. Aplicaciones a barras, anillos y otras geometrías</a></li><li data-leccion="l8-1"><a href="capitulos/capitulo-2-2.html#l8-1">8.1. 8.1 Dos barras horizontales colineales</a></li><li data-leccion="l8-2"><a href="capitulos/capitulo-2-2.html#l8-2">8.2. 8.2 Dos barras verticales paralelas</a></li><li data-leccion="l8-3"><a href="capitulos/capitulo-2-2.html#l8-3">8.3. 8.3 Dos barras perpendiculares</a></li><li data-leccion="l8-4"><a href="capitulos/capitulo-2-2.html#l8-4">8.4. 8.4 Anillo uniformemente cargado</a></li><li data-leccion="l9"><a href="capitulos/capitulo-2-2.html#l9">9. Ejercicios resueltos y simulaciones</a></li><li data-leccion="resumen"><a href="capitulos/capitulo-2-2.html#resumen">Resumen del capítulo 2</a></li></ol>
+  <p class="abrir"><a class="boton boton-chico" href="capitulos/capitulo-2-2.html">Abrir el capítulo 2.2 →</a></p>
+</details>
+<details class="capitulo-indice" data-cap="cap3">
+  <summary><span class="cap-num">3</span><div><h3>Ley de Gauss</h3><p>Una forma distinta y muy poderosa de calcular el campo eléctrico: contar cuánto campo &quot;sale&quot; de una superficie cerrada.</p></div>
+    <div class="cap-progreso"><span>11 lecciones</span><div class="barra-progreso"><i></i></div></div></summary>
+  <ol><li data-leccion="l1"><a href="capitulos/capitulo-3.html#l1">1. Introducción al flujo eléctrico</a></li><li data-leccion="l2"><a href="capitulos/capitulo-3.html#l2">2. Concepto de superficie cerrada</a></li><li data-leccion="l3"><a href="capitulos/capitulo-3.html#l3">3. Superficies gaussianas</a></li><li data-leccion="l4"><a href="capitulos/capitulo-3.html#l4">4. Ley de Gauss</a></li><li data-leccion="l5"><a href="capitulos/capitulo-3.html#l5">5. Carga encerrada</a></li><li data-leccion="l6"><a href="capitulos/capitulo-3.html#l6">6. Simetría esférica</a></li><li data-leccion="l7"><a href="capitulos/capitulo-3.html#l7">7. Simetría cilíndrica</a></li><li data-leccion="l8"><a href="capitulos/capitulo-3.html#l8">8. Simetría plana</a></li><li data-leccion="l9"><a href="capitulos/capitulo-3.html#l9">9. Ejercicios resueltos y cuándo usar Gauss</a></li><li data-leccion="l10"><a href="capitulos/capitulo-3.html#l10">10. Simulaciones interactivas</a></li><li data-leccion="resumen"><a href="capitulos/capitulo-3.html#resumen">Resumen del capítulo</a></li></ol>
+  <p class="abrir"><a class="boton boton-chico" href="capitulos/capitulo-3.html">Abrir el capítulo 3 →</a></p>
+</details>
+<details class="capitulo-indice" data-cap="cap4">
+  <summary><span class="cap-num">4</span><div><h3>Potencial eléctrico</h3><p>La energía de las cargas: energía potencial, potencial, voltaje, equipotenciales y su relación con el campo eléctrico.</p></div>
+    <div class="cap-progreso"><span>10 lecciones</span><div class="barra-progreso"><i></i></div></div></summary>
+  <ol><li data-leccion="l1"><a href="capitulos/capitulo-4.html#l1">1. Qué es el potencial eléctrico</a></li><li data-leccion="l2"><a href="capitulos/capitulo-4.html#l2">2. Energía potencial eléctrica</a></li><li data-leccion="l3"><a href="capitulos/capitulo-4.html#l3">3. Diferencia de potencial</a></li><li data-leccion="l4"><a href="capitulos/capitulo-4.html#l4">4. Voltaje</a></li><li data-leccion="l5"><a href="capitulos/capitulo-4.html#l5">5. Potencial generado por cargas puntuales</a></li><li data-leccion="l6"><a href="capitulos/capitulo-4.html#l6">6. Principio de superposición del potencial</a></li><li data-leccion="l7"><a href="capitulos/capitulo-4.html#l7">7. Relación entre campo y potencial</a></li><li data-leccion="l8"><a href="capitulos/capitulo-4.html#l8">8. Superficies equipotenciales</a></li><li data-leccion="l9"><a href="capitulos/capitulo-4.html#l9">9. Ejercicios y aplicaciones</a></li><li data-leccion="resumen"><a href="capitulos/capitulo-4.html#resumen">Resumen del capítulo</a></li></ol>
+  <p class="abrir"><a class="boton boton-chico" href="capitulos/capitulo-4.html">Abrir el capítulo 4 →</a></p>
+</details>
+<details class="capitulo-indice" data-cap="cap5">
+  <summary><span class="cap-num">5</span><div><h3>Capacitancia y dieléctricos</h3><p>Cómo se almacenan carga y energía en un capacitor, de qué depende su capacitancia y qué hace un dieléctrico.</p></div>
+    <div class="cap-progreso"><span>9 lecciones</span><div class="barra-progreso"><i></i></div></div></summary>
+  <ol><li data-leccion="l1"><a href="capitulos/capitulo-5.html#l1">1. Qué es un capacitor</a></li><li data-leccion="l2"><a href="capitulos/capitulo-5.html#l2">2. Concepto de capacitancia</a></li><li data-leccion="l3"><a href="capitulos/capitulo-5.html#l3">3. Capacitores de placas paralelas</a></li><li data-leccion="l4"><a href="capitulos/capitulo-5.html#l4">4. Relación entre carga, voltaje y capacitancia</a></li><li data-leccion="l5"><a href="capitulos/capitulo-5.html#l5">5. Materiales dieléctricos</a></li><li data-leccion="l6"><a href="capitulos/capitulo-5.html#l6">6. Efecto de introducir un dieléctrico</a></li><li data-leccion="l7"><a href="capitulos/capitulo-5.html#l7">7. Energía almacenada</a></li><li data-leccion="l8"><a href="capitulos/capitulo-5.html#l8">8. Ejercicios y aplicaciones</a></li><li data-leccion="resumen"><a href="capitulos/capitulo-5.html#resumen">Resumen del capítulo y del libro</a></li></ol>
+  <p class="abrir"><a class="boton boton-chico" href="capitulos/capitulo-5.html">Abrir el capítulo 5 →</a></p>
+</details>
+</div>
+<!-- INDICE:FIN -->
+        <p><button type="button" class="reiniciar-progreso">Borrar mi progreso de lectura</button></p>
+      </div>
+    </section>
+
+    <!-- ===== 3. CÓMO ESTUDIAR ===== -->
+    <section class="seccion franja">
+      <div class="contenedor">
+        <div class="seccion-titulo">
+          <span class="etiqueta">CÓMO ESTÁ ORGANIZADO CADA CAPÍTULO</span>
+          <h2>Comprender, observar, practicar y experimentar</h2>
+          <p>Todos los capítulos siguen la misma estructura: introducción, teoría, fórmulas explicadas, ejercicios resueltos, simulación guiada, experimentación libre, autoevaluación y resumen.</p>
+        </div>
+        <div class="pasos">
+          <div class="paso"><b>01</b><h3>Comprende</h3><p>Lecciones cortas con lenguaje sencillo, ejemplos cotidianos, diagramas y fórmulas explicadas variable por variable.</p></div>
+          <div class="paso"><b>02</b><h3>Observa</h3><p>Ejercicios resueltos en 10 partes y simuladores que aparecen justo en la lección donde los necesitas, con un tutorial interactivo.</p></div>
+          <div class="paso"><b>03</b><h3>Practica</h3><p>Modo "Aprendizaje guiado": retos con predicción y una explicación del resultado, como en una práctica con tu profesor.</p></div>
+          <div class="paso"><b>04</b><h3>Experimenta</h3><p>Modo "Experimentación libre" y autoevaluaciones que explican la razón física de cada respuesta.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. CANAL DEL PROFESOR ===== -->
+    <section class="seccion" id="profesor">
+      <div class="contenedor">
+        <div class="youtube">
+          <div>
+            <h3>▶ Aprende con tu profesor</h3>
+            <p>¿Quieres comprender mejor los temas de Física? Te invitamos a visitar el canal de YouTube de nuestro profesor, donde encontrarás explicaciones y recursos que complementan lo aprendido en esta plataforma.</p>
+          </div>
+          <!-- El enlace real lo coloca main.js (constante CANAL_YOUTUBE) -->
+          <a class="boton boton-youtube enlace-youtube" href="https://www.youtube.com/@metodoresuelverapido" target="_blank" rel="noopener">Visitar canal de YouTube</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== PIE DE PÁGINA ===== -->
+  <footer class="pie">
+    <div class="contenedor">
+      <span>© 2026 BeyondPhysics · Proyecto de Física II — PUCMM</span>
+    </div>
+  </footer>
+
+  <script src="js/libro/almacen.js"></script>
+  <script src="js/libro/estructura.js"></script>
+  <script src="js/libro/libro.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

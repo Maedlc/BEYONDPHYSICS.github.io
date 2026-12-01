@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Capítulo 3: Ley de Gauss | Beyond Physics</title>
+  <meta name="description" content="Una forma distinta y muy poderosa de calcular el campo eléctrico: contar cuánto campo &quot;sale&quot; de una superficie cerrada.">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="stylesheet" href="../lib/katex/katex.min.css">
+  <link rel="stylesheet" href="../css/simulador.css">
+  <link rel="stylesheet" href="../css/libro.css">
+</head>
+<!-- Página GENERADA por herramientas/libro/generar.py — edita el contenido allí y vuelve a generar. -->
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="barra">
+    <nav class="contenedor">
+      <a href="../index.html" class="logo"><span class="logo-icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="12" rx="9" ry="3.7"/><ellipse cx="12" cy="12" rx="9" ry="3.7" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.7" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg></span> Beyond <span>Physics</span></a>
+      <button class="boton-menu" aria-label="Abrir menú">☰</button>
+      <ul class="menu"><li><a href="../index.html#indice">Índice</a></li><li><a href="capitulo-1.html">1. Coulomb</a></li><li><a href="capitulo-2.html">2. Campo</a></li><li><a href="capitulo-3.html" class="activo">3. Gauss</a></li><li><a href="capitulo-4.html">4. Potencial</a></li><li><a href="capitulo-5.html">5. Capacitancia</a></li></ul>
+    </nav>
+  </header>
+
+  <div class="libro-cuerpo" data-libro data-capitulo="cap3" data-titulo-capitulo="Ley de Gauss" data-anterior-url="capitulo-2-2.html" data-anterior-titulo="Capítulo 2.2: Campo eléctrico de distribuciones continuas" data-siguiente-url="capitulo-4.html" data-siguiente-titulo="Capítulo 4: Potencial eléctrico">
+    <aside class="libro-lateral">
+      <nav class="libro-indice" aria-label="Lecciones del capítulo" hidden>
+        <p class="libro-indice-titulo">Capítulo 3</p>
+        <a href="#portada" data-leccion="portada"><span class="num">·</span><span class="tit">Portada</span></a>
+        <ol><li><a href="#l1" data-leccion="l1"><span class="num">1</span><span class="tit">Introducción al flujo eléctrico</span></a></li><li><a href="#l2" data-leccion="l2"><span class="num">2</span><span class="tit">Concepto de superficie cerrada</span></a></li><li><a href="#l3" data-leccion="l3"><span class="num">3</span><span class="tit">Superficies gaussianas</span></a></li><li><a href="#l4" data-leccion="l4"><span class="num">4</span><span class="tit">Ley de Gauss</span></a></li><li><a href="#l5" data-leccion="l5"><span class="num">5</span><span class="tit">Carga encerrada</span></a></li><li><a href="#l6" data-leccion="l6"><span class="num">6</span><span class="tit">Simetría esférica</span></a></li><li><a href="#l7" data-leccion="l7"><span class="num">7</span><span class="tit">Simetría cilíndrica</span></a></li><li><a href="#l8" data-leccion="l8"><span class="num">8</span><span class="tit">Simetría plana</span></a></li><li><a href="#l9" data-leccion="l9"><span class="num">9</span><span class="tit">Ejercicios resueltos y cuándo usar Gauss</span></a></li><li><a href="#l10" data-leccion="l10"><span class="num">10</span><span class="tit">Simulaciones interactivas</span></a></li><li><a href="#resumen" data-leccion="resumen"><span class="num">·</span><span class="tit">Resumen del capítulo</span></a></li></ol>
+        <p class="libro-indice-pie"><span class="texto-progreso"></span></p>
+      </nav>
+    </aside>
+    <div class="libro-principal">
+      <div class="libro-ubicacion">
+        <p class="libro-capitulo">Capítulo 3: Ley de Gauss</p>
+        <button type="button" class="boton-indice-lecciones" aria-expanded="false">Lecciones <span class="contador-lecciones"></span></button>
+        <div class="libro-progreso" aria-label="Progreso de lectura del capítulo"><div class="barra-progreso"><i></i></div></div>
+        
+      </div>
+      <main class="libro-contenido" id="contenido">
+
+<section class="leccion" id="portada" data-titulo="Portada del capítulo" data-partes="A">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Capítulo 3</p>
+    <h2>Ley de Gauss</h2>
+    <p class="leccion-meta">Una forma distinta y muy poderosa de calcular el campo eléctrico: contar cuánto campo "sale" de una superficie cerrada.</p>
+  </header>
+  <div class="leccion-cuerpo">
+    <p class="portada-previo"><b>Antes de empezar.</b> Necesitas el campo eléctrico (capítulo 2), en especial las densidades λ, σ y ρ del tema 2.2, y el producto punto de vectores (A·B = AB cos θ).</p>
+  </div>
+</section>
+<section class="leccion" id="l1" data-titulo="Introducción al flujo eléctrico" data-etiqueta="Lección 1 de 10" data-partes="BCDF">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 1 de 10</p>
+    <h2>Introducción al flujo eléctrico</h2>
+    <p class="leccion-meta">Aprenderás qué es el flujo eléctrico y cómo depende del ángulo.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<div class="nota-conexion"><span>Lo que ya sabes.</span> <p>En el capítulo 2 calculamos el campo sumando o integrando los aportes de cada carga. Funciona siempre, pero las integrales pueden ser largas. La ley de Gauss es un <b>atajo</b> que se basa en una nueva idea: el <b>flujo</b>.</p></div>
+<p>Imagina que sostienes un aro bajo la lluvia. La cantidad de agua que pasa por el aro depende de tres cosas: cuánto llueve, el tamaño del aro y cómo lo inclinas. Si lo pones horizontal, pasa mucha agua; si lo pones vertical (de canto), casi nada.</p>
+<p>El <b>flujo eléctrico</b> Φ mide lo mismo para el campo eléctrico: "cuánto campo atraviesa" una superficie. Visualmente, es proporcional al <b>número de líneas de campo</b> que la cruzan.</p>
+<figure class="diagrama"><svg viewBox="0 0 620 260" role="img" aria-label="Flujo eléctrico de un campo uniforme a través de una superficie inclinada" class="svg-diagrama"><defs>
+  <marker id="fc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E8590C"/></marker>
+  <marker id="ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2B8A3E"/></marker>
+  <marker id="fv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#613D90"/></marker>
+  <marker id="fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8E8496"/></marker>
+</defs><rect width="620" height="260" rx="12" fill="#FBF8FA"/><line x1="30" y1="40" x2="600" y2="40" stroke="#E8590C" stroke-width="1.6" marker-end="url(#fc)"/><line x1="30" y1="65" x2="600" y2="65" stroke="#E8590C" stroke-width="1.6" marker-end="url(#fc)"/><line x1="30" y1="90" x2="600" y2="90" stroke="#E8590C" stroke-width="1.6" marker-end="url(#fc)"/><line x1="30" y1="115" x2="600" y2="115" stroke="#E8590C" stroke-width="1.6" marker-end="url(#fc)"/><line x1="30" y1="140" x2="600" y2="140" stroke="#E8590C" stroke-width="1.6" marker-end="url(#fc)"/><line x1="30" y1="165" x2="600" y2="165" stroke="#E8590C" stroke-width="1.6" marker-end="url(#fc)"/><line x1="30" y1="190" x2="600" y2="190" stroke="#E8590C" stroke-width="1.6" marker-end="url(#fc)"/><line x1="30" y1="215" x2="600" y2="215" stroke="#E8590C" stroke-width="1.6" marker-end="url(#fc)"/><line x1="30" y1="240" x2="600" y2="240" stroke="#E8590C" stroke-width="1.6" marker-end="url(#fc)"/><line x1="270" y1="70" x2="330" y2="210" stroke="#5E5568" stroke-width="10" stroke-linecap="round"/><line x1="300" y1="140" x2="370" y2="110" stroke="#613D90" stroke-width="3" marker-end="url(#fv)"/><text x="365.0" y="117.0" text-anchor="middle" class="d-txt" fill="#613D90">normal n</text><path d="M345 140 A45 45 0 0 0 340 121" fill="none" stroke="#613D90" stroke-width="2"/><text x="356" y="136" text-anchor="start" class="d-txt" fill="#613D90">θ</text><rect x="440" y="88" width="150" height="40" rx="8" fill="#fff" stroke="#E6DCE4"/><text x="515" y="113" text-anchor="middle" class="d-txt">Φ = E A cos θ</text></svg><figcaption>Campo uniforme atravesando una superficie inclinada. <span class="tex">\hat{n}</span> es el vector normal (perpendicular a la superficie).</figcaption></figure>
+
+<section class="ficha-formula" id="formula-flujo">
+  <h3>Flujo de un campo uniforme a través de una superficie plana</h3>
+  <div class="tex-bloque">\Phi_E = \vec E\cdot\vec A = E\,A\cos\theta</div>
+  <p>Cuánto campo atraviesa la superficie. A cos θ es el área "de frente" al campo.</p>
+  <table class="tabla-variables"><thead><tr><th>Símbolo</th><th>Significado</th><th>Unidad</th></tr></thead><tbody><tr><td><span class="tex">\Phi_E</span></td><td>Flujo eléctrico</td><td>N·m²/C</td></tr><tr><td><span class="tex">E</span></td><td>Magnitud del campo</td><td>N/C</td></tr><tr><td><span class="tex">A</span></td><td>Área de la superficie</td><td>m²</td></tr><tr><td><span class="tex">\theta</span></td><td>Ángulo entre E y la normal <span class="tex">\hat{n}</span></td><td>° o rad</td></tr></tbody></table>
+  <details class="profundizar"><summary>Cuándo se usa, unidades y un ejemplo</summary><div class="profundizar-cuerpo">
+    <p><b>Cuándo se utiliza:</b> Cuando el campo es uniforme y la superficie es plana. En general se suma sobre trozos pequeños: Φ = ∫ E·dA.</p>
+    <p><b>Unidades del resultado:</b> N·m²/C.</p>
+    <p><b>Ejemplo:</b> E = 500 N/C, A = 2 m², θ = 30°: Φ = (500)(2)cos 30° = 866 N·m²/C.</p>
+  </div></details>
+</section>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="flujo-plano" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Vas a inclinar una superficie dentro de un campo uniforme y contar cuántas líneas la atraviesan. Observa cuándo el flujo es máximo, cuándo es cero y cuándo se vuelve negativo.</p></div>
+</section>
+
+<h3>¿Para qué sirve en la vida real?</h3>
+<ul class="aplicaciones"><li><b>Jaula de Faraday: un carro durante una tormenta.</b> La carrocería metálica es un conductor: la ley de Gauss muestra que el campo dentro de un conductor en equilibrio es cero, así que si cae un rayo la corriente viaja por el exterior y los pasajeros quedan protegidos.</li><li><b>Por qué el celular pierde señal en un ascensor.</b> Las paredes metálicas del ascensor actúan como jaula de Faraday y bloquean en gran parte las ondas electromagnéticas.</li><li><b>Puerta del horno de microondas.</b> Tiene una malla metálica con agujeros más pequeños que la onda: funciona como jaula de Faraday y mantiene el campo dentro del horno, pero deja pasar la luz para que veas la comida.</li><li><b>Esferas en equipos de alta tensión.</b> Fuera de una esfera cargada E = kQ/R²: con un radio grande el campo en la superficie es menor y no salta chispa. Por eso los generadores Van de Graaff y algunos terminales de subestaciones tienen forma de esfera grande y lisa.</li></ul>
+  </div>
+</section>
+<section class="leccion" id="l2" data-titulo="Concepto de superficie cerrada" data-etiqueta="Lección 2 de 10" data-partes="C">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 2 de 10</p>
+    <h2>Concepto de superficie cerrada</h2>
+    <p class="leccion-meta">Aprenderás qué es una superficie cerrada y el signo del flujo.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Una <b>superficie cerrada</b> encierra completamente un volumen: tiene un "adentro" y un "afuera". Una esfera, un cubo o una lata cerrada lo son; una hoja o un cilindro sin tapas, no.</p>
+<p>En una superficie cerrada, la normal <span class="tex">\hat{n}</span> se elige siempre <b>hacia afuera</b>. Así:</p>
+<ul><li>Donde el campo <b>sale</b>, el flujo es positivo.</li><li>Donde el campo <b>entra</b>, el flujo es negativo.</li>
+<li>El <b>flujo neto</b> es la suma de todo: <span class="tex">\Phi_E = \oint \vec E\cdot d\vec A</span> (el círculo en la integral indica superficie cerrada).</li></ul>
+<figure class="diagrama"><svg viewBox="0 0 640 268" role="img" aria-label="Superficie cerrada con una carga dentro y con una carga fuera" class="svg-diagrama"><defs>
+  <marker id="fc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E8590C"/></marker>
+  <marker id="ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2B8A3E"/></marker>
+  <marker id="fv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#613D90"/></marker>
+  <marker id="fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8E8496"/></marker>
+</defs><rect width="640" height="268" rx="12" fill="#FBF8FA"/><path d="M80 130 C 80 40, 260 30, 270 120 C 280 210, 90 230, 80 130Z" fill="#2B8A3E" fill-opacity="0.07" stroke="#2B8A3E" stroke-width="2" stroke-dasharray="7 5"/><circle cx="175" cy="128" r="14" fill="#C8385E"/><text x="175" y="133.32" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">+</text><line x1="195.0" y1="128.0" x2="289.0" y2="128.0" stroke="#E8590C" stroke-width="1.8" marker-end="url(#fc)"/><line x1="189.14213562373095" y1="142.14213562373095" x2="255.61017305526642" y2="202.24621202458746" stroke="#E8590C" stroke-width="1.8" marker-end="url(#fc)"/><line x1="175.0" y1="148.0" x2="175.0" y2="233.0" stroke="#E8590C" stroke-width="1.8" marker-end="url(#fc)"/><line x1="160.85786437626905" y1="142.14213562373095" x2="94.3898269447336" y2="202.2462120245875" stroke="#E8590C" stroke-width="1.8" marker-end="url(#fc)"/><line x1="155.0" y1="128.0" x2="61.0" y2="128.0" stroke="#E8590C" stroke-width="1.8" marker-end="url(#fc)"/><line x1="160.85786437626905" y1="113.85786437626905" x2="94.38982694473357" y2="53.75378797541252" stroke="#E8590C" stroke-width="1.8" marker-end="url(#fc)"/><line x1="175.0" y1="108.0" x2="174.99999999999997" y2="23.0" stroke="#E8590C" stroke-width="1.8" marker-end="url(#fc)"/><line x1="189.14213562373095" y1="113.85786437626905" x2="255.6101730552664" y2="53.75378797541249" stroke="#E8590C" stroke-width="1.8" marker-end="url(#fc)"/><text x="175" y="252" text-anchor="middle" class="d-txt">Carga dentro: el flujo neto sale (Φ > 0)</text><circle cx="470" cy="128" r="80" fill="#2B8A3E" fill-opacity="0.07" stroke="#2B8A3E" stroke-width="2" stroke-dasharray="7 5"/><circle cx="330" cy="128" r="12" fill="#C8385E"/><text x="330" y="132.56" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">+</text><line x1="350" y1="118.1" x2="600" y2="95" stroke="#E8590C" stroke-width="1.8" marker-end="url(#fc)"/><line x1="350" y1="128.0" x2="600" y2="128" stroke="#E8590C" stroke-width="1.8" marker-end="url(#fc)"/><line x1="350" y1="137.9" x2="600" y2="161" stroke="#E8590C" stroke-width="1.8" marker-end="url(#fc)"/><text x="470" y="252" text-anchor="middle" class="d-txt">Carga fuera: lo que entra, sale (Φ neto = 0)</text></svg><figcaption>Izquierda: la carga está dentro y todas las líneas salen. Derecha: la carga está fuera; las líneas que entran también salen.</figcaption></figure>
+<aside class="caja caja-ejemplo"><p class="caja-titulo">Ejemplo</p><p>Piensa en una habitación con gente: si nadie entra ni sale, el "flujo neto" de personas es cero aunque mucha gente pase por la puerta de entrada y de salida. Solo hay flujo neto si dentro hay una "fuente" (alguien que llega por otra vía) o un "sumidero".</p></aside>
+
+  </div>
+</section>
+<section class="leccion" id="l3" data-titulo="Superficies gaussianas" data-etiqueta="Lección 3 de 10" data-partes="C">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 3 de 10</p>
+    <h2>Superficies gaussianas</h2>
+    <p class="leccion-meta">Aprenderás a elegir la superficie gaussiana adecuada.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Una <b>superficie gaussiana</b> es una superficie cerrada <b>imaginaria</b> que elegimos nosotros para aplicar la ley de Gauss. No es un objeto real: es una herramienta de cálculo.</p>
+<figure class="diagrama"><svg viewBox="0 0 660 260" role="img" aria-label="Tres superficies gaussianas: esfera, cilindro y caja" class="svg-diagrama"><defs>
+  <marker id="fc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E8590C"/></marker>
+  <marker id="ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2B8A3E"/></marker>
+  <marker id="fv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#613D90"/></marker>
+  <marker id="fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8E8496"/></marker>
+</defs><rect width="660" height="260" rx="12" fill="#FBF8FA"/><circle cx="110" cy="120" r="70" fill="#2B8A3E" fill-opacity="0.07" stroke="#2B8A3E" stroke-width="2" stroke-dasharray="7 5"/><ellipse cx="110" cy="120" rx="70" ry="18" fill="none" stroke="#2B8A3E" stroke-opacity="0.5" stroke-dasharray="4 4"/><circle cx="110" cy="120" r="10" fill="#C8385E"/><text x="110" y="123.8" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">+</text><text x="110" y="225" text-anchor="middle" class="d-txt">Esfera</text><text x="110" y="243" text-anchor="middle" class="d-txt">carga puntual, esfera cargada</text><line x1="250" y1="120" x2="420" y2="120" stroke="#C8385E" stroke-width="6"/><rect x="285" y="70" width="100" height="100" fill="#2B8A3E" fill-opacity="0.07" stroke="#2B8A3E" stroke-width="2" stroke-dasharray="7 5"/><ellipse cx="285" cy="120" rx="14" ry="50" fill="none" stroke="#2B8A3E" stroke-width="2"/><ellipse cx="385" cy="120" rx="14" ry="50" fill="none" stroke="#2B8A3E" stroke-width="2" stroke-dasharray="4 4"/><text x="335" y="225" text-anchor="middle" class="d-txt">Cilindro coaxial</text><text x="335" y="243" text-anchor="middle" class="d-txt">línea infinita, cilindro</text><polygon points="520,40 600,20 600,200 520,220" fill="#C8385E" fill-opacity="0.3" stroke="#C8385E"/><rect x="505" y="95" width="110" height="50" fill="#2B8A3E" fill-opacity="0.07" stroke="#2B8A3E" stroke-width="2" stroke-dasharray="7 5"/><text x="560" y="245" text-anchor="middle" class="d-txt">Caja que atraviesa la lámina</text></svg><figcaption>Las tres superficies gaussianas más usadas, cada una adaptada a una simetría.</figcaption></figure>
+<aside class="caja caja-idea"><p class="caja-titulo">Cómo elegirla</p><p>La elegimos para que, en cada parte de la superficie, se cumpla una de estas dos condiciones:</p><ol><li>E es <b>perpendicular</b> a la superficie y tiene el <b>mismo valor</b> en toda esa parte → el flujo es simplemente E·A.</li><li>E es <b>paralelo</b> a la superficie → no hay flujo por esa parte (cos 90° = 0).</li></ol></aside>
+<p>Así la integral <span class="tex">\oint\vec E\cdot d\vec A</span> se convierte en una multiplicación y podemos <b>despejar E</b>.</p>
+
+  </div>
+</section>
+<section class="leccion" id="l4" data-titulo="Ley de Gauss" data-etiqueta="Lección 4 de 10" data-partes="CDF">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 4 de 10</p>
+    <h2>Ley de Gauss</h2>
+    <p class="leccion-meta">Aprenderás la ley de Gauss y por qué funciona.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Para una carga puntual q en el centro de una esfera de radio r, el campo es perpendicular a la esfera y vale lo mismo en toda ella (<span class="tex">E = kq/r^2</span>). El flujo es:</p>
+<div class="tex-bloque">\Phi_E = E\cdot(4\pi r^2) = \dfrac{kq}{r^2}\,4\pi r^2 = 4\pi k\,q = \dfrac{q}{\varepsilon_0}</div>
+<p>¡El radio desapareció! El flujo no depende del tamaño de la esfera. Y se puede demostrar que tampoco depende de su forma ni de dónde esté la carga, mientras esté dentro. Este es el contenido de la ley de Gauss:</p>
+
+<section class="ficha-formula" id="formula-gauss">
+  <h3>Ley de Gauss</h3>
+  <div class="tex-bloque">\Phi_E = \oint \vec{E}\cdot d\vec{A} = \dfrac{Q_{\text{enc}}}{\varepsilon_0}</div>
+  <p>El flujo eléctrico neto a través de CUALQUIER superficie cerrada es igual a la carga neta encerrada dividida entre ε₀.</p>
+  <table class="tabla-variables"><thead><tr><th>Símbolo</th><th>Significado</th><th>Unidad</th></tr></thead><tbody><tr><td><span class="tex">\oint\vec E\cdot d\vec A</span></td><td>Flujo neto a través de la superficie cerrada</td><td>N·m²/C</td></tr><tr><td><span class="tex">Q_{\text{enc}}</span></td><td>Carga neta dentro de la superficie (con signo)</td><td>C</td></tr><tr><td><span class="tex">\varepsilon_0</span></td><td>Permitividad del vacío = 8.854 × 10⁻¹²</td><td>C²/(N·m²)</td></tr></tbody></table>
+  <details class="profundizar"><summary>Cuándo se usa, unidades y un ejemplo</summary><div class="profundizar-cuerpo">
+    <p><b>Cuándo se utiliza:</b> Siempre es válida. Para despejar E es útil solo cuando hay mucha simetría (esférica, cilíndrica o plana).</p>
+    <p><b>Unidades del resultado:</b> N·m²/C.</p>
+    <p><b>Ejemplo:</b> una carga de 5 nC dentro de cualquier superficie cerrada produce Φ = 5 × 10⁻⁹ / 8.854 × 10⁻¹² = 565 N·m²/C.</p>
+  </div></details>
+</section>
+<details class="profundizar"><summary>Profundizar: ¿Por qué el flujo no depende del radio?</summary><div class="profundizar-cuerpo"><p>Al agrandar la esfera, el campo disminuye como 1/r² pero el área crece como r². Un efecto compensa exactamente al otro. Por eso la ley de Gauss y la ley de Coulomb (1/r²) son dos caras de la misma física.</p></div></details>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="gauss-puntual" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Vas a comprobar que el flujo no cambia al agrandar la superficie ni al mover la carga dentro de ella. El simulador calcula el flujo de dos formas: con la ley de Gauss y sumando E·dA sobre la superficie.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l5" data-titulo="Carga encerrada" data-etiqueta="Lección 5 de 10" data-partes="CF">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 5 de 10</p>
+    <h2>Carga encerrada</h2>
+    <p class="leccion-meta">Aprenderás qué cuenta como carga encerrada y qué no.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>En la ley de Gauss solo cuenta la carga <b>dentro</b> de la superficie: <span class="tex">Q_{\text{enc}}</span>. Las cargas de afuera producen campo en la superficie, pero su flujo neto es cero: todo lo que entra, sale.</p>
+<h3>Cómo calcular la carga encerrada</h3>
+<ul><li>Cargas puntuales: suma (con signo) solo las que están dentro.</li>
+<li>Distribución continua: <span class="tex">Q_{\text{enc}} = \lambda\,\ell</span> (línea), <span class="tex">\sigma A</span> (superficie) o <span class="tex">\rho\,V_{\text{enc}}</span> (volumen).</li></ul>
+<aside class="caja caja-cuidado"><p class="caja-titulo">Error frecuente</p><p>Flujo neto cero <b>no</b> significa que el campo sea cero en la superficie. Significa que entra tanto campo como sale.</p></aside>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="gauss-carga-fuera" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Ahora la carga empieza fuera de la superficie. Comprueba que el flujo neto es cero y observa qué pasa exactamente cuando la carga cruza la superficie.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l6" data-titulo="Simetría esférica" data-etiqueta="Lección 6 de 10" data-partes="CDF">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 6 de 10</p>
+    <h2>Simetría esférica</h2>
+    <p class="leccion-meta">Aprenderás el campo de una esfera cargada, dentro y fuera.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Una esfera aislante de radio R tiene una carga Q repartida uniformemente en su volumen. Por simetría, el campo es <b>radial</b> y depende solo de la distancia r al centro. Usamos una esfera gaussiana de radio r:</p>
+<div class="tex-bloque">\oint\vec E\cdot d\vec A = E\,(4\pi r^2)</div>
+<div class="dos-columnas">
+<div class="tarjeta-concepto"><h4>Fuera (r ≥ R)</h4><p>Se encierra toda la carga: <span class="tex">Q_{\text{enc}} = Q</span></p><div class="tex-bloque">E = \dfrac{Q}{4\pi\varepsilon_0 r^2} = \dfrac{kQ}{r^2}</div><p>¡Igual que una carga puntual en el centro!</p></div>
+<div class="tarjeta-concepto"><h4>Dentro (r &lt; R)</h4><p>Solo se encierra la fracción del volumen: <span class="tex">Q_{\text{enc}} = Q\,(r/R)^3</span></p><div class="tex-bloque">E = \dfrac{kQ\,r}{R^3}</div><p>Crece linealmente con r.</p></div>
+</div>
+<details class="profundizar"><summary>Profundizar: Esfera conductora</summary><div class="profundizar-cuerpo"><p>En un conductor en equilibrio la carga se va a la superficie y <b>E = 0 dentro</b>. Fuera, el campo es igual: kQ/r².</p></div></details>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="gauss-esfera" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Arrastra el radio de la superficie gaussiana dentro y fuera de la esfera cargada. Observa la gráfica E(r): sube en línea recta dentro y baja como 1/r² fuera.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l7" data-titulo="Simetría cilíndrica" data-etiqueta="Lección 7 de 10" data-partes="CDF">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 7 de 10</p>
+    <h2>Simetría cilíndrica</h2>
+    <p class="leccion-meta">Aprenderás el campo de una línea infinita con Gauss.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Una línea muy larga con densidad λ. Por simetría, E apunta alejándose de la línea (radialmente) y depende solo de la distancia r. Usamos un <b>cilindro coaxial</b> de radio r y largo ℓ:</p>
+<ul><li>Tapas: E es paralelo a ellas → flujo 0.</li><li>Superficie lateral (área 2πrℓ): E perpendicular y constante → flujo E·2πrℓ.</li><li>Carga encerrada: λℓ.</li></ul>
+<div class="tex-bloque">E\,(2\pi r\ell) = \dfrac{\lambda\ell}{\varepsilon_0}\quad\Rightarrow\quad E = \dfrac{\lambda}{2\pi\varepsilon_0 r} = \dfrac{2k\lambda}{r}</div>
+<div class="nota-conexion"><span>Lo que ya sabes.</span> <p>Es el mismo resultado de la "barra muy larga" del tema 2.2, pero ¡sin integrar! El largo ℓ del cilindro se cancela.</p></div>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="gauss-linea" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Cambia el radio y el largo del cilindro gaussiano. Comprueba que el campo no depende del largo y que disminuye como 1/r.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l8" data-titulo="Simetría plana" data-etiqueta="Lección 8 de 10" data-partes="CDF">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 8 de 10</p>
+    <h2>Simetría plana</h2>
+    <p class="leccion-meta">Aprenderás el campo de un plano infinito con Gauss.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Una lámina muy grande con densidad σ. El campo es perpendicular a la lámina, apunta hacia afuera a ambos lados y tiene el mismo valor a la misma distancia. Usamos una <b>caja (o cilindro) que atraviesa la lámina</b> con tapas de área A:</p>
+<ul><li>Lados: E paralelo → flujo 0.</li><li>Dos tapas: flujo E·A cada una → 2EA.</li><li>Carga encerrada: σA.</li></ul>
+<div class="tex-bloque">2EA = \dfrac{\sigma A}{\varepsilon_0}\quad\Rightarrow\quad E = \dfrac{\sigma}{2\varepsilon_0}</div>
+<aside class="caja caja-idea"><p class="caja-titulo">Un resultado sorprendente</p><p>El campo de un plano infinito <b>no depende de la distancia</b>. Es uniforme. Dos placas con cargas opuestas producen E = σ/ε₀ entre ellas y casi cero afuera: es el <b>capacitor de placas paralelas</b> del capítulo 5.</p></aside>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="gauss-lamina" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Aleja el punto P de la lámina y observa que el campo no cambia. Cambia la densidad σ y el área de las tapas.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l9" data-titulo="Ejercicios resueltos y cuándo usar Gauss" data-etiqueta="Lección 9 de 10" data-partes="E">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 9 de 10</p>
+    <h2>Ejercicios resueltos y cuándo usar Gauss</h2>
+    <p class="leccion-meta">Aprenderás a resolver problemas con Gauss y a decidir cuándo usarla.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<h3>¿Gauss o integración directa?</h3>
+<table class="tabla-simple"><thead><tr><th>Usa la ley de Gauss cuando…</th><th>Integra directamente cuando…</th></tr></thead><tbody>
+<tr><td>Hay simetría esférica, cilíndrica (línea infinita) o plana (plano infinito).</td><td>El objeto es finito y sin esa simetría: barra finita, anillo, disco, varias barras.</td></tr>
+<tr><td>Puedes encontrar una superficie donde E sea constante y perpendicular (o paralelo).</td><td>E cambia de dirección o de magnitud sobre cualquier superficie que elijas.</td></tr>
+<tr><td>Ejemplos: esfera, cascarón, cilindro largo, plano grande, conductores.</td><td>Ejemplos: los ejercicios de barras y anillo del tema 2.2.</td></tr></tbody></table>
+<aside class="caja caja-cuidado"><p class="caja-titulo">Error frecuente</p><p>La ley de Gauss <b>siempre</b> es cierta, pero solo permite <b>despejar E</b> cuando hay simetría. Una barra finita no tiene simetría cilíndrica completa (sus extremos la rompen): por eso en el tema 2.2 hubo que integrar.</p></aside>
+
+<section class="ejercicio-resuelto">
+  <h3>Ejercicio 1 · Esfera aislante: campo fuera</h3>
+  <p class="origen-ejercicio">Ejercicio de ejemplo</p>
+  <div class="ejercicio-vivo" data-ejercicio="gauss-esfera"><p class="cargando">Cargando el procedimiento…</p></div>
+</section>
+
+<section class="ejercicio-resuelto">
+  <h3>Ejercicio 2 · Esfera aislante: campo dentro</h3>
+  <p class="origen-ejercicio">Ejercicio de práctica</p>
+  <ol class="ejercicio-10"><li class="parte parte-enunciado"><h4>1. Enunciado</h4><p>La misma esfera aislante (R = 1 m, Q = +5 μC uniforme). Calcula el campo a r = 0.5 m del centro.</p></li><li class="parte parte-datos"><h4>2. Datos conocidos</h4><p><span class="tex">R = 1\ \text{m},\ Q = 5\ \mu\text{C},\ r = 0.5\ \text{m}\ (r&lt;R)</span></p></li><li class="parte parte-incognita"><h4>3. Incógnita</h4><p>El campo E a 0.5 m del centro (dentro de la esfera).</p></li><li class="parte parte-formula"><h4>4. Fórmula</h4><div class="tex-bloque">\oint\vec E\cdot d\vec A = \dfrac{Q_{\text{enc}}}{\varepsilon_0},\qquad Q_{\text{enc}} = Q\left(\dfrac{r}{R}\right)^3</div></li><li class="parte parte-justificacion"><h4>5. Justificación de la fórmula</h4><p>Simetría esférica: con una esfera gaussiana de radio r, E es radial y constante sobre ella. Como r &lt; R, solo se encierra la carga del volumen interior (proporcional a r³).</p></li><li class="parte parte-conversion"><h4>6. Conversión de unidades</h4><div class="tex-bloque">Q = 5\times10^{-6}\ \text{C}</div></li><li class="parte parte-sustitucion"><h4>7. Sustitución</h4><div class="tex-bloque">E\,(4\pi r^2) = \dfrac{Q\,(r/R)^3}{\varepsilon_0}\ \Rightarrow\ E = \dfrac{kQr}{R^3} = \dfrac{(8.99\times10^{9})(5\times10^{-6})(0.5)}{(1)^3}</div></li><li class="parte parte-operaciones"><h4>8. Operaciones matemáticas</h4><div class="tex-bloque">Q_{\text{enc}} = (5\times10^{-6})(0.5)^3 = 6.25\times10^{-7}\ \text{C};\qquad kQr = 2.2475\times10^{4}</div></li><li class="parte parte-resultado"><h4>9. Resultado</h4><div class="tex-bloque">\boxed{E \approx 2.25\times10^{4}\ \text{N/C}}</div><p>Radial, hacia afuera.</p></li><li class="parte parte-interpretacion"><h4>10. Interpretación física</h4><p>Es la mitad del campo en la superficie (kQ/R² = 4.50 × 10⁴ N/C), porque dentro E crece linealmente con r. La carga de afuera de la esfera gaussiana no contribuye al flujo.</p></li></ol>
+</section>
+
+<section class="ejercicio-resuelto">
+  <h3>Ejercicio 3 · Línea infinita</h3>
+  <p class="origen-ejercicio">Ejercicio de ejemplo</p>
+  <div class="ejercicio-vivo" data-ejercicio="gauss-linea"><p class="cargando">Cargando el procedimiento…</p></div>
+</section>
+
+<section class="ejercicio-resuelto">
+  <h3>Ejercicio 4 · Lámina infinita</h3>
+  <p class="origen-ejercicio">Ejercicio de práctica</p>
+  <ol class="ejercicio-10"><li class="parte parte-enunciado"><h4>1. Enunciado</h4><p>Una lámina muy grande tiene σ = +3 μC/m². Calcula el campo a 0.6 m y a 2 m de ella.</p></li><li class="parte parte-datos"><h4>2. Datos conocidos</h4><p><span class="tex">\sigma = 3\ \mu\text{C/m}^2,\ h_1 = 0.6\ \text{m},\ h_2 = 2\ \text{m}</span></p></li><li class="parte parte-incognita"><h4>3. Incógnita</h4><p>El campo E a ambas distancias.</p></li><li class="parte parte-formula"><h4>4. Fórmula</h4><div class="tex-bloque">E = \dfrac{\sigma}{2\varepsilon_0}</div></li><li class="parte parte-justificacion"><h4>5. Justificación de la fórmula</h4><p>Simetría plana: la caja gaussiana solo tiene flujo por las dos tapas (2EA) y encierra σA. El resultado no depende de h.</p></li><li class="parte parte-conversion"><h4>6. Conversión de unidades</h4><div class="tex-bloque">\sigma = 3\times10^{-6}\ \text{C/m}^2</div></li><li class="parte parte-sustitucion"><h4>7. Sustitución</h4><div class="tex-bloque">E = \dfrac{3\times10^{-6}}{2\,(8.854\times10^{-12})}</div></li><li class="parte parte-operaciones"><h4>8. Operaciones matemáticas</h4><div class="tex-bloque">E = \dfrac{3\times10^{-6}}{1.7708\times10^{-11}}</div></li><li class="parte parte-resultado"><h4>9. Resultado</h4><div class="tex-bloque">\boxed{E \approx 1.69\times10^{5}\ \text{N/C}\ \text{en ambos puntos}}</div></li><li class="parte parte-interpretacion"><h4>10. Interpretación física</h4><p>El campo es el mismo a 0.6 m y a 2 m: una lámina infinita produce un campo uniforme. En la realidad, esto vale mientras la distancia sea pequeña comparada con el tamaño de la lámina.</p></li></ol>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l10" data-titulo="Simulaciones interactivas" data-etiqueta="Lección 10 de 10" data-partes="GH">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 10 de 10</p>
+    <h2>Simulaciones interactivas</h2>
+    <p class="leccion-meta">Aprenderás a experimentar libremente y evaluar tu comprensión.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+
+<section class="bloque-simulacion">
+  <h3>Laboratorio de experimentación libre</h3>
+  <div class="simulador" data-ejercicios="flujo-plano,gauss-puntual,gauss-carga-fuera,gauss-esfera,gauss-linea,gauss-lamina" data-modo="libre" data-procedimiento="cerrado"><p class="sim-mensaje">Laboratorio libre del capítulo 3. Todas las simulaciones de flujo y de las tres simetrías.</p></div>
+</section>
+
+<section class="quiz" data-quiz="cap3-final">
+  <h3>Autoevaluación del capítulo 3</h3>
+  
+  <div class="pregunta" data-correcta="1" data-razon="Con simetría se puede elegir una superficie gaussiana donde E es constante y perpendicular (o paralelo), y la integral se convierte en E·A. Sin simetría, hay que integrar directamente.">
+    <p class="enunciado"><span class="nivel">Pregunta 1 de 5 · básico</span>¿Cuándo conviene utilizar la ley de Gauss para calcular E?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Siempre es válida, pero solo sirve para despejar E con simetría.">Siempre, es más fácil que integrar</button><button type="button" data-i="1" data-porque="">Cuando la distribución tiene simetría esférica, cilíndrica o plana</button><button type="button" data-i="2" data-porque="Funciona con cualquier distribución simétrica, no solo puntuales.">Solo con cargas puntuales</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="Φ = Q_enc/ε₀ depende solo de la carga encerrada, que sigue siendo 2 nC.">
+    <p class="enunciado"><span class="nivel">Pregunta 2 de 5 · básico</span>Una carga de 2 nC está dentro de un cubo. Si duplicas el tamaño del cubo, el flujo…</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="El flujo no depende del tamaño de la superficie.">se duplica</button><button type="button" data-i="1" data-porque="">no cambia</button><button type="button" data-i="2" data-porque="Eso le pasaría al campo en un punto, no al flujo total.">se reduce a la cuarta parte</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="Q_enc = 0, así que Φ = 0. Las líneas de las cargas externas entran por un lado y salen por otro.">
+    <p class="enunciado"><span class="nivel">Pregunta 3 de 5 · básico</span>Una superficie cerrada no encierra carga pero hay cargas afuera. ¿Qué es cierto?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Las cargas externas sí producen campo en la superficie.">E = 0 en toda la superficie</button><button type="button" data-i="1" data-porque="">El flujo neto es cero</button><button type="button" data-i="2" data-porque="Entra tanto como sale.">El flujo neto es negativo</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="E = λ/(2πε₀r): el área lateral del cilindro gaussiano crece como r (no r²), así que E ∝ 1/r.">
+    <p class="enunciado"><span class="nivel">Pregunta 4 de 5 · intermedio</span>¿Cómo varía el campo de una línea infinita con la distancia?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Eso es para cargas puntuales o esferas.">1/r²</button><button type="button" data-i="1" data-porque="">1/r</button><button type="button" data-i="2" data-porque="Eso es para un plano infinito.">No varía</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="En un conductor la carga se va a la superficie. Una esfera gaussiana interior no encierra carga, así que E = 0 dentro.">
+    <p class="enunciado"><span class="nivel">Pregunta 5 de 5 · intermedio</span>Dentro de una esfera conductora cargada en equilibrio, el campo es…</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Esa expresión vale fuera.">kQ/r²</button><button type="button" data-i="1" data-porque="">cero</button><button type="button" data-i="2" data-porque="Eso vale para una esfera AISLANTE con carga en volumen.">kQr/R³</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="quiz-pie"><p class="quiz-marcador" aria-live="polite"></p><button type="button" class="boton boton-claro boton-chico quiz-siguiente" hidden>Siguiente pregunta →</button><button type="button" class="boton boton-claro boton-chico quiz-reintentar" hidden>Reintentar</button></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="resumen" data-titulo="Resumen del capítulo" data-etiqueta="Resumen" data-partes="I">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Resumen</p>
+    <h2>Resumen del capítulo</h2>
+    
+  </header>
+  <div class="leccion-cuerpo">
+
+<div class="resumen-capitulo">
+<ul>
+<li><b>Flujo:</b> <span class="tex">\Phi_E = \oint\vec E\cdot d\vec A</span>; para campo uniforme y superficie plana <span class="tex">\Phi = EA\cos\theta</span>. Unidad: N·m²/C.</li>
+<li><b>Ley de Gauss:</b> <span class="tex">\oint\vec E\cdot d\vec A = Q_{\text{enc}}/\varepsilon_0</span>. Siempre válida; sirve para despejar E solo con simetría.</li>
+<li>Esfera: fuera <span class="tex">E = kQ/r^2</span>; dentro (aislante uniforme) <span class="tex">E = kQr/R^3</span>; dentro de un conductor E = 0.</li>
+<li>Línea infinita: <span class="tex">E = \lambda/(2\pi\varepsilon_0 r)</span>. Plano infinito: <span class="tex">E = \sigma/(2\varepsilon_0)</span> (uniforme).</li>
+<li>Sin simetría (barras finitas, anillos) → integración directa (capítulo 2.2).</li>
+</ul>
+<p>En el capítulo 4 cambiaremos de los vectores a los escalares: el <b>potencial eléctrico</b>, que relaciona el campo con la energía.</p>
+</div>
+
+  </div>
+</section>
+        <nav class="leccion-nav" aria-label="Navegación entre lecciones"></nav>
+      </main>
+    </div>
+  </div>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <span>© 2026 BeyondPhysics · Proyecto de Física II — PUCMM</span>
+    </div>
+  </footer>
+
+  <script src="../lib/katex/katex.min.js"></script>
+  <script src="../js/libro/almacen.js"></script>
+  <script src="../js/fisica/nucleo.js"></script>
+  <script src="../js/fisica/fuentes.js"></script>
+  <script src="../js/fisica/simulacion-base.js"></script>
+  <script src="../js/fisica/sim-puntuales.js"></script>
+  <script src="../js/fisica/sim-continuas.js"></script>
+  <script src="../js/fisica/sim-gauss.js"></script>
+  <script src="../js/fisica/sim-potencial.js"></script>
+  <script src="../js/fisica/sim-capacitor.js"></script>
+  <script src="../js/fisica/registro.js"></script>
+  <script src="../js/config/ejercicios.js"></script>
+  <script src="../js/config/guias.js"></script>
+  <script src="../js/vista/lienzo.js"></script>
+  <script src="../js/vista/grafica.js"></script>
+  <script src="../js/vista/paneles.js"></script>
+  <script src="../js/app/tutorial.js"></script>
+  <script src="../js/app/practica-guiada.js"></script>
+  <script src="../js/app/simulador.js"></script>
+  <script src="../js/vista/laboratorios.js"></script>
+  <script src="../js/libro/libro.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

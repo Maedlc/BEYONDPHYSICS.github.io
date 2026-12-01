@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Capítulo 4: Potencial eléctrico | Beyond Physics</title>
+  <meta name="description" content="La energía de las cargas: energía potencial, potencial, voltaje, equipotenciales y su relación con el campo eléctrico.">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="stylesheet" href="../lib/katex/katex.min.css">
+  <link rel="stylesheet" href="../css/simulador.css">
+  <link rel="stylesheet" href="../css/libro.css">
+</head>
+<!-- Página GENERADA por herramientas/libro/generar.py — edita el contenido allí y vuelve a generar. -->
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="barra">
+    <nav class="contenedor">
+      <a href="../index.html" class="logo"><span class="logo-icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="12" rx="9" ry="3.7"/><ellipse cx="12" cy="12" rx="9" ry="3.7" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.7" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg></span> Beyond <span>Physics</span></a>
+      <button class="boton-menu" aria-label="Abrir menú">☰</button>
+      <ul class="menu"><li><a href="../index.html#indice">Índice</a></li><li><a href="capitulo-1.html">1. Coulomb</a></li><li><a href="capitulo-2.html">2. Campo</a></li><li><a href="capitulo-3.html">3. Gauss</a></li><li><a href="capitulo-4.html" class="activo">4. Potencial</a></li><li><a href="capitulo-5.html">5. Capacitancia</a></li></ul>
+    </nav>
+  </header>
+
+  <div class="libro-cuerpo" data-libro data-capitulo="cap4" data-titulo-capitulo="Potencial eléctrico" data-anterior-url="capitulo-3.html" data-anterior-titulo="Capítulo 3: Ley de Gauss" data-siguiente-url="capitulo-5.html" data-siguiente-titulo="Capítulo 5: Capacitancia y dieléctricos">
+    <aside class="libro-lateral">
+      <nav class="libro-indice" aria-label="Lecciones del capítulo" hidden>
+        <p class="libro-indice-titulo">Capítulo 4</p>
+        <a href="#portada" data-leccion="portada"><span class="num">·</span><span class="tit">Portada</span></a>
+        <ol><li><a href="#l1" data-leccion="l1"><span class="num">1</span><span class="tit">Qué es el potencial eléctrico</span></a></li><li><a href="#l2" data-leccion="l2"><span class="num">2</span><span class="tit">Energía potencial eléctrica</span></a></li><li><a href="#l3" data-leccion="l3"><span class="num">3</span><span class="tit">Diferencia de potencial</span></a></li><li><a href="#l4" data-leccion="l4"><span class="num">4</span><span class="tit">Voltaje</span></a></li><li><a href="#l5" data-leccion="l5"><span class="num">5</span><span class="tit">Potencial generado por cargas puntuales</span></a></li><li><a href="#l6" data-leccion="l6"><span class="num">6</span><span class="tit">Principio de superposición del potencial</span></a></li><li><a href="#l7" data-leccion="l7"><span class="num">7</span><span class="tit">Relación entre campo y potencial</span></a></li><li><a href="#l8" data-leccion="l8"><span class="num">8</span><span class="tit">Superficies equipotenciales</span></a></li><li><a href="#l9" data-leccion="l9"><span class="num">9</span><span class="tit">Ejercicios y aplicaciones</span></a></li><li><a href="#resumen" data-leccion="resumen"><span class="num">·</span><span class="tit">Resumen del capítulo</span></a></li></ol>
+        <p class="libro-indice-pie"><span class="texto-progreso"></span></p>
+      </nav>
+    </aside>
+    <div class="libro-principal">
+      <div class="libro-ubicacion">
+        <p class="libro-capitulo">Capítulo 4: Potencial eléctrico</p>
+        <button type="button" class="boton-indice-lecciones" aria-expanded="false">Lecciones <span class="contador-lecciones"></span></button>
+        <div class="libro-progreso" aria-label="Progreso de lectura del capítulo"><div class="barra-progreso"><i></i></div></div>
+        
+      </div>
+      <main class="libro-contenido" id="contenido">
+
+<section class="leccion" id="portada" data-titulo="Portada del capítulo" data-partes="A">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Capítulo 4</p>
+    <h2>Potencial eléctrico</h2>
+    <p class="leccion-meta">La energía de las cargas: energía potencial, potencial, voltaje, equipotenciales y su relación con el campo eléctrico.</p>
+  </header>
+  <div class="leccion-cuerpo">
+    <p class="portada-previo"><b>Antes de empezar.</b> Necesitas el campo eléctrico (capítulo 2) y, de Física I, las ideas de trabajo, energía cinética, energía potencial y conservación de la energía.</p>
+  </div>
+</section>
+<section class="leccion" id="l1" data-titulo="Qué es el potencial eléctrico" data-etiqueta="Lección 1 de 9" data-partes="BC">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 1 de 9</p>
+    <h2>Qué es el potencial eléctrico</h2>
+    <p class="leccion-meta">Aprenderás qué es el potencial y por qué es útil.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<div class="nota-conexion"><span>Lo que ya sabes.</span> <p>Hasta ahora describimos las cargas con <b>vectores</b> (fuerza y campo). En este capítulo usaremos <b>energía</b>, que es un número sin dirección. Muchos problemas se vuelven más fáciles.</p></div>
+<p>Recuerda la gravedad: una pelota en lo alto de una colina tiene energía potencial y, si la sueltas, rueda hacia abajo. La <b>altura</b> de cada punto nos dice cuánta energía tendría <b>cada kilogramo</b> allí.</p>
+<figure class="diagrama"><svg viewBox="0 0 700 260" role="img" aria-label="Analogía de la colina: el potencial es como la altura" class="svg-diagrama"><defs>
+  <marker id="fc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E8590C"/></marker>
+  <marker id="ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2B8A3E"/></marker>
+  <marker id="fv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#613D90"/></marker>
+  <marker id="fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8E8496"/></marker>
+</defs><rect width="700" height="260" rx="12" fill="#FBF8FA"/><path d="M30 220 C 150 220, 180 60, 240 60 C 300 60, 330 220, 450 220" fill="#C8385E" fill-opacity="0.15" stroke="#C8385E" stroke-width="2.5"/><circle cx="190" cy="104" r="11" fill="#2B8A3E"/><line x1="198" y1="112" x2="238" y2="158" stroke="#2B8A3E" stroke-width="2.5" marker-end="url(#ff)"/><text x="240" y="40" text-anchor="middle" class="d-txt">Potencial alto (cerca de una carga +)</text><text x="240" y="245" text-anchor="middle" class="d-txt">Potencial bajo (lejos)</text><text x="470" y="100" text-anchor="start" class="d-txt">Una carga + "rueda cuesta abajo":</text><text x="470" y="122" text-anchor="start" class="d-txt">va de mayor a menor V</text><text x="470" y="150" text-anchor="start" class="d-txt">Como una pelota en una colina:</text><text x="470" y="172" text-anchor="start" class="d-txt">pierde U y gana K</text></svg><figcaption>El potencial eléctrico es como la altura de una colina: una carga positiva "rueda" de potencial alto a potencial bajo.</figcaption></figure>
+<aside class="caja caja-idea"><p class="caja-titulo">Definición</p><p>El <b>potencial eléctrico</b> V en un punto es la energía potencial eléctrica <b>por unidad de carga</b> que tendría una carga de prueba en ese punto:</p><div class="tex-bloque">V = \dfrac{U}{q_0}</div><p>Su unidad es el <b>voltio</b>: 1 V = 1 J/C.</p></aside>
+<ul><li>El potencial es un <b>escalar</b>: tiene valor y signo, pero no dirección. ¡No hay componentes!</li>
+<li>Como el campo, es una propiedad del <b>lugar</b>: depende de las cargas fuente, no de la carga de prueba.</li>
+<li>Las cargas positivas se mueven espontáneamente hacia potenciales <b>menores</b>; las negativas, hacia potenciales <b>mayores</b>.</li></ul>
+
+<h3>¿Para qué sirve en la vida real?</h3>
+<ul class="aplicaciones"><li><b>Baterías y pilas.</b> Una pila AA mantiene 1.5 V entre sus terminales y la batería de un celular unos 3.7 V: cada coulomb que circula recibe 1.5 J o 3.7 J de energía.</li><li><b>Instalación eléctrica de la casa.</b> En República Dominicana los tomacorrientes entregan unos 110–120 V; el voltaje indica cuánta energía entrega cada coulomb a un abanico, una nevera o un cargador.</li><li><b>Pájaros sobre cables de alta tensión.</b> El pájaro toca un solo cable: sus dos patas están prácticamente al mismo potencial (ΔV ≈ 0), así que por su cuerpo casi no circula corriente. El peligro aparece si toca a la vez dos cables, o un cable y el poste.</li><li><b>Rayos X en el dentista.</b> El tubo acelera electrones con unos 60 000–70 000 V; cada electrón gana una energía qΔV de unos 60–70 keV, que se convierte en rayos X al chocar contra un metal.</li></ul>
+  </div>
+</section>
+<section class="leccion" id="l2" data-titulo="Energía potencial eléctrica" data-etiqueta="Lección 2 de 9" data-partes="CD">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 2 de 9</p>
+    <h2>Energía potencial eléctrica</h2>
+    <p class="leccion-meta">Aprenderás a calcular la energía de un par de cargas.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Cuando la fuerza eléctrica mueve una carga, hace <b>trabajo</b>. Ese trabajo sale de una reserva de energía: la <b>energía potencial eléctrica</b> U. Como la fuerza eléctrica es <b>conservativa</b> (como la gravedad), se cumple:</p>
+<div class="tex-bloque">W_{\text{eléctrico}} = -\Delta U,\qquad K + U = \text{constante}</div>
+
+<section class="ficha-formula" id="formula-energia">
+  <h3>Energía potencial de dos cargas puntuales</h3>
+  <div class="tex-bloque">U = k\,\dfrac{q_1\,q_2}{r}</div>
+  <p>La energía almacenada en la interacción de dos cargas separadas r (tomando U = 0 cuando están infinitamente lejos).</p>
+  <table class="tabla-variables"><thead><tr><th>Símbolo</th><th>Significado</th><th>Unidad</th></tr></thead><tbody><tr><td><span class="tex">U</span></td><td>Energía potencial eléctrica (con signo)</td><td>J</td></tr><tr><td><span class="tex">q_1,\ q_2</span></td><td>Cargas, CON su signo</td><td>C</td></tr><tr><td><span class="tex">r</span></td><td>Distancia entre ellas</td><td>m</td></tr></tbody></table>
+  <details class="profundizar"><summary>Cuándo se usa, unidades y un ejemplo</summary><div class="profundizar-cuerpo">
+    <p><b>Cuándo se utiliza:</b> Para pares de cargas puntuales. Con varias cargas, se suma U de cada par.</p>
+    <p><b>Unidades del resultado:</b> J (joules).</p>
+    <p><b>Ejemplo:</b> las cargas del capítulo 1 (+4 μC y −2 μC a 0.30 m) tienen U = (8.99 × 10⁹)(4 × 10⁻⁶)(−2 × 10⁻⁶)/0.30 = −0.24 J.</p>
+  </div></details>
+</section>
+<aside class="caja caja-idea"><p class="caja-titulo">¿Qué significa el signo de U?</p><ul><li><b>U &gt; 0</b> (cargas del mismo signo): hubo que hacer trabajo para acercarlas; si las sueltas, se separan y ganan energía cinética.</li><li><b>U &lt; 0</b> (signos opuestos): están "ligadas"; habría que hacer trabajo para separarlas.</li></ul></aside>
+<aside class="caja caja-cuidado"><p class="caja-titulo">Error frecuente</p><p>Aquí <b>no</b> se usa valor absoluto: el signo de las cargas es esencial. Y la distancia va a la primera potencia (1/r), no al cuadrado.</p></aside>
+
+  </div>
+</section>
+<section class="leccion" id="l3" data-titulo="Diferencia de potencial" data-etiqueta="Lección 3 de 9" data-partes="CD">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 3 de 9</p>
+    <h2>Diferencia de potencial</h2>
+    <p class="leccion-meta">Aprenderás a relacionar diferencia de potencial, trabajo y energía.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>En la práctica nos interesa la <b>diferencia</b> de potencial entre dos puntos (igual que en una montaña importa cuánto subes, no la altura absoluta):</p>
+
+<section class="ficha-formula" id="formula-diferencia">
+  <h3>Diferencia de potencial y trabajo</h3>
+  <div class="tex-bloque">\Delta V = V_B - V_A = \dfrac{\Delta U}{q_0},\qquad W_{A\to B} = -q_0\,\Delta V</div>
+  <p>Cuánto cambia la energía de cada coulomb al ir de A a B, y el trabajo que hace el campo sobre la carga en ese recorrido.</p>
+  <table class="tabla-variables"><thead><tr><th>Símbolo</th><th>Significado</th><th>Unidad</th></tr></thead><tbody><tr><td><span class="tex">\Delta V</span></td><td>Diferencia de potencial</td><td>V</td></tr><tr><td><span class="tex">q_0</span></td><td>Carga que se mueve (con signo)</td><td>C</td></tr><tr><td><span class="tex">W</span></td><td>Trabajo hecho por el campo</td><td>J</td></tr></tbody></table>
+  <details class="profundizar"><summary>Cuándo se usa, unidades y un ejemplo</summary><div class="profundizar-cuerpo">
+    <p><b>Cuándo se utiliza:</b> Para calcular trabajo, energía ganada o perdida, y velocidades de cargas aceleradas.</p>
+    <p><b>Unidades del resultado:</b> V (voltios) para ΔV; J para el trabajo.</p>
+    <p><b>Ejemplo:</b> un electrón (q = −1.602 × 10⁻¹⁹ C) va de un punto a 0 V a otro a +100 V: W = −qΔV = +1.602 × 10⁻¹⁷ J. El campo le da esa energía cinética.</p>
+  </div></details>
+</section>
+<details class="profundizar"><summary>Profundizar: Campo uniforme</summary><div class="profundizar-cuerpo"><p>Si el campo es uniforme (por ejemplo, entre las placas de un capacitor) y te mueves una distancia d en la dirección del campo:</p><div class="tex-bloque">\Delta V = -E\,d</div><p>El potencial <b>disminuye</b> en el sentido del campo.</p></div></details>
+
+  </div>
+</section>
+<section class="leccion" id="l4" data-titulo="Voltaje" data-etiqueta="Lección 4 de 9" data-partes="C">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 4 de 9</p>
+    <h2>Voltaje</h2>
+    <p class="leccion-meta">Aprenderás qué significa el voltaje en la vida diaria.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>"Voltaje" es el nombre cotidiano de la <b>diferencia de potencial</b>. Cuando decimos que una pila es de 1.5 V, significa que entre sus terminales hay ΔV = 1.5 V: cada coulomb que pasa por ella gana 1.5 J.</p>
+<table class="tabla-simple"><thead><tr><th>Situación</th><th>Voltaje aproximado</th></tr></thead><tbody>
+<tr><td>Pila AA</td><td>1.5 V</td></tr><tr><td>Batería de celular</td><td>3.7 V</td></tr><tr><td>Batería de carro</td><td>12 V</td></tr>
+<tr><td>Tomacorriente doméstico</td><td>110–120 V (alterna)</td></tr><tr><td>Rayo</td><td>cientos de millones de V</td></tr></tbody></table>
+<aside class="caja caja-idea"><p class="caja-titulo">El electronvoltio (eV)</p><p>Es la energía que gana un electrón al atravesar 1 V: 1 eV = 1.602 × 10⁻¹⁹ J. Es la unidad natural en física atómica.</p></aside>
+<aside class="caja caja-ejemplo"><p class="caja-titulo">Ejemplo</p><p>Una batería no "contiene electrones" para gastar: funciona como una <b>bomba</b> que sube las cargas a un potencial mayor. Luego, al recorrer el circuito, las cargas "bajan" y entregan energía a la lámpara o al motor.</p></aside>
+
+  </div>
+</section>
+<section class="leccion" id="l5" data-titulo="Potencial generado por cargas puntuales" data-etiqueta="Lección 5 de 9" data-partes="CDF">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 5 de 9</p>
+    <h2>Potencial generado por cargas puntuales</h2>
+    <p class="leccion-meta">Aprenderás a calcular el potencial de una carga puntual.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Dividiendo la energía de dos cargas <span class="tex">U = kqq_0/r</span> entre la carga de prueba q₀ obtenemos el potencial de una carga puntual:</p>
+
+<section class="ficha-formula" id="formula-potencial-puntual">
+  <h3>Potencial de una carga puntual</h3>
+  <div class="tex-bloque">V = k\,\dfrac{q}{r}</div>
+  <p>El potencial a una distancia r de una carga puntual q (con V = 0 en el infinito).</p>
+  <table class="tabla-variables"><thead><tr><th>Símbolo</th><th>Significado</th><th>Unidad</th></tr></thead><tbody><tr><td><span class="tex">V</span></td><td>Potencial (con signo)</td><td>V</td></tr><tr><td><span class="tex">q</span></td><td>Carga fuente, CON su signo</td><td>C</td></tr><tr><td><span class="tex">r</span></td><td>Distancia de la carga al punto</td><td>m</td></tr></tbody></table>
+  <details class="profundizar"><summary>Cuándo se usa, unidades y un ejemplo</summary><div class="profundizar-cuerpo">
+    <p><b>Cuándo se utiliza:</b> Para cargas puntuales o fuera de esferas con carga uniforme.</p>
+    <p><b>Unidades del resultado:</b> V (voltios).</p>
+    <p><b>Ejemplo:</b> una carga de +5 nC produce a 1 m un potencial V = (8.99 × 10⁹)(5 × 10⁻⁹)/1 = 44.95 V; a 2 m, la mitad.</p>
+  </div></details>
+</section>
+<table class="tabla-simple"><thead><tr><th></th><th>Campo</th><th>Potencial</th></tr></thead><tbody>
+<tr><td>Fórmula</td><td><span class="tex">E = k|q|/r^2</span></td><td><span class="tex">V = kq/r</span></td></tr><tr><td>Tipo</td><td>Vector</td><td>Escalar (con signo)</td></tr>
+<tr><td>Disminuye como</td><td>1/r²</td><td>1/r</td></tr><tr><td>Unidad</td><td>N/C = V/m</td><td>V = J/C</td></tr></tbody></table>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="potencial-puntual" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">El fondo de color es un "mapa de alturas" del potencial: rojo = positivo, azul = negativo. Mueve el punto P y compara cómo cambian V y |E| al alejarte de la carga.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l6" data-titulo="Principio de superposición del potencial" data-etiqueta="Lección 6 de 9" data-partes="CDF">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 6 de 9</p>
+    <h2>Principio de superposición del potencial</h2>
+    <p class="leccion-meta">Aprenderás a sumar potenciales de varias cargas.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>El potencial de varias cargas es la suma de los potenciales de cada una. Pero, a diferencia del campo, ¡es una suma de <b>números</b>, no de vectores!</p>
+<div class="tex-bloque">V_P = \sum_i k\,\dfrac{q_i}{r_i} = k\left(\dfrac{q_1}{r_1} + \dfrac{q_2}{r_2} + \dots\right)</div>
+<aside class="caja caja-idea"><p class="caja-titulo">La gran ventaja</p><p>No hay que descomponer en x e y ni preocuparse por direcciones: solo distancias y signos. Por eso muchas veces conviene calcular V primero y luego obtener E a partir de V (lección 7).</p></aside>
+<aside class="caja caja-ejemplo"><p class="caja-titulo">Un ejemplo rápido</p><p>q₁ = +3 nC en (0, 0) y q₂ = −2 nC en (0.4, 0) m. En P = (0.4, 0.3) m: r₁ = 0.5 m y r₂ = 0.3 m. V = 53.94 V + (−59.93 V) = −5.99 V.</p></aside>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="potencial-cargas" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Dos cargas de signos opuestos. La línea oscura es la equipotencial V = 0. Mueve P y comprueba que el potencial total es la suma (con signo) de los dos aportes.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l7" data-titulo="Relación entre campo y potencial" data-etiqueta="Lección 7 de 9" data-partes="CDF">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 7 de 9</p>
+    <h2>Relación entre campo y potencial</h2>
+    <p class="leccion-meta">Aprenderás cómo se relacionan el campo y el potencial.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Si el potencial es la "altura", el campo es la "pendiente": apunta hacia donde el potencial <b>baja más rápido</b>, y es más intenso donde el potencial cambia más rápido.</p>
+
+<section class="ficha-formula" id="formula-gradiente">
+  <h3>Campo a partir del potencial</h3>
+  <div class="tex-bloque">E_x = -\dfrac{\partial V}{\partial x},\quad E_y = -\dfrac{\partial V}{\partial y}\qquad\Longleftrightarrow\qquad \vec E = -\nabla V</div>
+  <p>El campo es menos la "pendiente" (gradiente) del potencial.</p>
+  <table class="tabla-variables"><thead><tr><th>Símbolo</th><th>Significado</th><th>Unidad</th></tr></thead><tbody><tr><td><span class="tex">\vec E</span></td><td>Campo eléctrico</td><td>N/C = V/m</td></tr><tr><td><span class="tex">V</span></td><td>Potencial</td><td>V</td></tr><tr><td><span class="tex">\nabla V</span></td><td>Gradiente: cuánto y hacia dónde aumenta V</td><td>V/m</td></tr></tbody></table>
+  <details class="profundizar"><summary>Cuándo se usa, unidades y un ejemplo</summary><div class="profundizar-cuerpo">
+    <p><b>Cuándo se utiliza:</b> Para obtener E cuando conoces V(x, y). En un campo uniforme se reduce a E = ΔV/d.</p>
+    <p><b>Unidades del resultado:</b> V/m, que es lo mismo que N/C.</p>
+    <p><b>Ejemplo:</b> entre dos placas separadas 2 mm con 12 V, el campo es E = 12/0.002 = 6000 V/m, apuntando de la placa de mayor potencial a la de menor.</p>
+  </div></details>
+</section>
+<details class="profundizar"><summary>Profundizar: Y al revés</summary><div class="profundizar-cuerpo"><p>Si conoces E, el potencial se obtiene integrando: <span class="tex">\Delta V = -\int_A^B \vec E\cdot d\vec s</span>. Para una carga puntual esta integral da exactamente V = kq/r.</p></div></details>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="campo-potencial" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Los vectores de campo aparecen sobre el mapa de potencial. Comprueba que siempre apuntan "cuesta abajo" (de rojo a azul) y que el simulador obtiene el mismo E con Coulomb y con −∇V.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l8" data-titulo="Superficies equipotenciales" data-etiqueta="Lección 8 de 9" data-partes="CF">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 8 de 9</p>
+    <h2>Superficies equipotenciales</h2>
+    <p class="leccion-meta">Aprenderás qué son las equipotenciales y sus propiedades.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Una <b>superficie equipotencial</b> está formada por todos los puntos que tienen el mismo potencial. En un dibujo plano se ven como curvas (como las curvas de nivel de un mapa topográfico).</p>
+<figure class="diagrama"><svg viewBox="0 0 600 285" role="img" aria-label="Equipotenciales circulares y líneas de campo radiales de una carga puntual" class="svg-diagrama"><defs>
+  <marker id="fc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E8590C"/></marker>
+  <marker id="ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2B8A3E"/></marker>
+  <marker id="fv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#613D90"/></marker>
+  <marker id="fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8E8496"/></marker>
+</defs><rect width="600" height="285" rx="12" fill="#FBF8FA"/><circle cx="170" cy="140" r="40" fill="none" stroke="#C8385E" stroke-opacity="0.6" stroke-width="1.6"/><circle cx="170" cy="140" r="65" fill="none" stroke="#C8385E" stroke-opacity="0.6" stroke-width="1.6"/><circle cx="170" cy="140" r="95" fill="none" stroke="#C8385E" stroke-opacity="0.6" stroke-width="1.6"/><circle cx="170" cy="140" r="130" fill="none" stroke="#C8385E" stroke-opacity="0.6" stroke-width="1.6"/><line x1="194.0" y1="140.0" x2="305.0" y2="140.0" stroke="#B177B0" stroke-width="1.4"/><line x1="186.97056274847714" y1="156.97056274847714" x2="265.4594154601839" y2="235.4594154601839" stroke="#B177B0" stroke-width="1.4"/><line x1="170.0" y1="164.0" x2="170.0" y2="275.0" stroke="#B177B0" stroke-width="1.4"/><line x1="153.02943725152286" y1="156.97056274847714" x2="74.5405845398161" y2="235.45941546018392" stroke="#B177B0" stroke-width="1.4"/><line x1="146.0" y1="140.0" x2="35.0" y2="140.00000000000003" stroke="#B177B0" stroke-width="1.4"/><line x1="153.02943725152286" y1="123.02943725152286" x2="74.54058453981607" y2="44.540584539816095" stroke="#B177B0" stroke-width="1.4"/><line x1="170.0" y1="116.0" x2="169.99999999999997" y2="5.0" stroke="#B177B0" stroke-width="1.4"/><line x1="186.97056274847714" y1="123.02943725152286" x2="265.4594154601839" y2="44.54058453981607" stroke="#B177B0" stroke-width="1.4"/><circle cx="170" cy="140" r="18" fill="#C8385E"/><text x="170" y="146.84" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">+</text><text x="420" y="90" text-anchor="middle" class="d-txt">Círculos rojos: equipotenciales (V = kq/r</text><text x="420" y="110" text-anchor="middle" class="d-txt">constante en cada uno)</text><text x="420" y="150" text-anchor="middle" class="d-txt">Líneas moradas: líneas de campo</text><text x="420" y="190" text-anchor="middle" class="d-txt">Se cortan siempre en ángulo recto (90°)</text></svg><figcaption>Equipotenciales (rojo) y líneas de campo (morado) de una carga puntual.</figcaption></figure>
+<h3>Propiedades</h3>
+<ol><li>El campo es <b>perpendicular</b> a las equipotenciales en cada punto.</li>
+<li>Mover una carga sobre una equipotencial <b>no requiere trabajo</b> (ΔV = 0 → W = 0).</li>
+<li>Donde las equipotenciales están <b>más juntas</b>, el campo es <b>más intenso</b>.</li>
+<li>Dos equipotenciales distintas nunca se cruzan.</li>
+<li>La superficie de un conductor en equilibrio es una equipotencial.</li></ol>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="equipotenciales" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Dos cargas iguales. Observa la forma de las equipotenciales y cómo las líneas de campo las cortan en ángulo recto. Busca el punto donde E = 0 pero V ≠ 0.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l9" data-titulo="Ejercicios y aplicaciones" data-etiqueta="Lección 9 de 9" data-partes="EFGH">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 9 de 9</p>
+    <h2>Ejercicios y aplicaciones</h2>
+    <p class="leccion-meta">Aprenderás a resolver problemas de potencial y energía.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+
+<section class="ejercicio-resuelto">
+  <h3>Ejercicio 1 · Potencial de una carga puntual</h3>
+  <p class="origen-ejercicio">Ejercicio de ejemplo</p>
+  <div class="ejercicio-vivo" data-ejercicio="potencial-puntual"><p class="cargando">Cargando el procedimiento…</p></div>
+</section>
+
+<section class="ejercicio-resuelto">
+  <h3>Ejercicio 2 · Protón acelerado por un voltaje</h3>
+  <p class="origen-ejercicio">Ejercicio de práctica (intermedio)</p>
+  <ol class="ejercicio-10"><li class="parte parte-enunciado"><h4>1. Enunciado</h4><p>Un protón parte del reposo y atraviesa una diferencia de potencial de 1000 V (de mayor a menor potencial). ¿Qué rapidez adquiere?</p></li><li class="parte parte-datos"><h4>2. Datos conocidos</h4><p><span class="tex">q = +1.602\times10^{-19}\ \text{C},\ m = 1.673\times10^{-27}\ \text{kg},\ |\Delta V| = 1000\ \text{V},\ v_0 = 0</span></p></li><li class="parte parte-incognita"><h4>3. Incógnita</h4><p>La rapidez final v del protón.</p></li><li class="parte parte-formula"><h4>4. Fórmula</h4><div class="tex-bloque">K_f - K_i = -q\,\Delta V\quad\Rightarrow\quad \tfrac12 m v^2 = q\,|\Delta V|</div></li><li class="parte parte-justificacion"><h4>5. Justificación de la fórmula</h4><p>La fuerza eléctrica es conservativa: la energía potencial que pierde el protón (q|ΔV|) se convierte en energía cinética. No necesitamos conocer el campo ni la trayectoria.</p></li><li class="parte parte-conversion"><h4>6. Conversión de unidades</h4><p>Todos los datos ya están en el SI.</p></li><li class="parte parte-sustitucion"><h4>7. Sustitución</h4><div class="tex-bloque">v = \sqrt{\dfrac{2q|\Delta V|}{m}} = \sqrt{\dfrac{2(1.602\times10^{-19})(1000)}{1.673\times10^{-27}}}</div></li><li class="parte parte-operaciones"><h4>8. Operaciones matemáticas</h4><div class="tex-bloque">\dfrac{3.204\times10^{-16}}{1.673\times10^{-27}} = 1.915\times10^{11}\ \text{m}^2/\text{s}^2</div></li><li class="parte parte-resultado"><h4>9. Resultado</h4><div class="tex-bloque">\boxed{v \approx 4.38\times10^{5}\ \text{m/s}}</div></li><li class="parte parte-interpretacion"><h4>10. Interpretación física</h4><p>Unos 440 km/s con solo 1000 V: las partículas cargadas se aceleran con facilidad porque su masa es diminuta. Así funcionan los aceleradores y los antiguos televisores de tubo.</p></li></ol>
+</section>
+
+<section class="bloque-simulacion">
+  <h3>Aplicación: movimiento y conservación de la energía</h3>
+  <div class="simulador" data-ejercicios="movimiento" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Aplicación: una carga de prueba suelta cerca de dos cargas fijas. Pulsa ▶ para ver su movimiento y comprueba que la energía K + U se mantiene constante (el método numérico es de Verlet; la variación que verás es el pequeño error de cálculo).</p></div>
+</section>
+
+<section class="bloque-simulacion">
+  <h3>Laboratorio de experimentación libre</h3>
+  <div class="simulador" data-ejercicios="potencial-puntual,potencial-cargas,campo-potencial,equipotenciales,movimiento" data-modo="libre" data-procedimiento="cerrado"><p class="sim-mensaje">Todos los simuladores del capítulo en modo libre.</p></div>
+</section>
+
+<section class="quiz" data-quiz="cap4-final">
+  <h3>Autoevaluación del capítulo 4</h3>
+  
+  <div class="pregunta" data-correcta="1" data-razon="V = U/q₀ es energía por unidad de carga (escalar, en voltios); E = F/q₀ es fuerza por unidad de carga (vector, en N/C).">
+    <p class="enunciado"><span class="nivel">Pregunta 1 de 5 · básico</span>¿En qué se diferencian el potencial V y el campo E?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Es al revés.">V es un vector y E un escalar</button><button type="button" data-i="1" data-porque="">V es un escalar (energía por carga) y E un vector (fuerza por carga)</button><button type="button" data-i="2" data-porque="Están relacionados (E = −∇V), pero no son lo mismo.">Son lo mismo con distinta unidad</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="0" data-razon="V = kq/r depende de 1/r: al duplicar r, V se divide entre 2.">
+    <p class="enunciado"><span class="nivel">Pregunta 2 de 5 · básico</span>Si te alejas al doble de distancia de una carga puntual, el potencial…</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="">se reduce a la mitad</button><button type="button" data-i="1" data-porque="Eso le pasa al campo (1/r²).">se reduce a la cuarta parte</button><button type="button" data-i="2" data-porque="Sí cambia: V = kq/r.">no cambia</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="Los potenciales kq/r y −kq/r se cancelan (escalares), pero los campos apuntan ambos hacia la carga negativa y se suman (vectores).">
+    <p class="enunciado"><span class="nivel">Pregunta 3 de 5 · intermedio</span>En el punto medio entre +q y −q (iguales), ¿cuánto valen V y E?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Los campos apuntan en el mismo sentido y se suman.">V = 0 y E = 0</button><button type="button" data-i="1" data-porque="">V = 0 y E ≠ 0</button><button type="button" data-i="2" data-porque="Eso pasa entre dos cargas IGUALES del mismo signo.">V ≠ 0 y E = 0</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="W = −qΔV y en una equipotencial ΔV = 0. Por eso el campo siempre es perpendicular a las equipotenciales.">
+    <p class="enunciado"><span class="nivel">Pregunta 4 de 5 · básico</span>¿Qué trabajo hace el campo al mover una carga a lo largo de una equipotencial?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="No cambia la energía potencial.">Positivo</button><button type="button" data-i="1" data-porque="">Cero</button><button type="button" data-i="2" data-porque="Con ΔV = 0, W = −qΔV = 0 para cualquier q.">Depende de la carga</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="U = qV; con q &lt; 0, U disminuye cuando V aumenta. La carga se mueve espontáneamente hacia donde su energía potencial baja: potenciales mayores.">
+    <p class="enunciado"><span class="nivel">Pregunta 5 de 5 · intermedio</span>Un electrón se suelta en reposo en una región con potencial variable. ¿Hacia dónde se moverá?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Eso hacen las cargas positivas.">Hacia potenciales menores</button><button type="button" data-i="1" data-porque="">Hacia potenciales mayores</button><button type="button" data-i="2" data-porque="Si hay campo, hay fuerza.">No se mueve</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="quiz-pie"><p class="quiz-marcador" aria-live="polite"></p><button type="button" class="boton boton-claro boton-chico quiz-siguiente" hidden>Siguiente pregunta →</button><button type="button" class="boton boton-claro boton-chico quiz-reintentar" hidden>Reintentar</button></div>
+</section>
+
+<section class="lab-extra">
+  <details class="profundizar">
+    <summary>Opcional: laboratorio interactivo "Cargas y campos"</summary>
+    <div class="profundizar-cuerpo">
+      <div class="lab-libre" data-lab="cargas-campos" role="application" aria-label="Laboratorio interactivo: Cargas y campos"></div>
+      <div class="simulacion-botones">
+        <button type="button" class="boton boton-claro boton-chico" data-pantalla-completa>Pantalla completa</button>
+      </div>
+      <div class="guia"><h3>Qué hacer en el laboratorio</h3><p>Coloca algunas cargas, activa "Voltaje" y "Medidor de voltaje", mueve el medidor y pulsa "Trazar equipotencial". Comprueba que las equipotenciales son perpendiculares al campo.</p></div>
+    </div>
+  </details>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="resumen" data-titulo="Resumen del capítulo" data-etiqueta="Resumen" data-partes="I">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Resumen</p>
+    <h2>Resumen del capítulo</h2>
+    
+  </header>
+  <div class="leccion-cuerpo">
+
+<div class="resumen-capitulo">
+<ul>
+<li><span class="tex">U = kq_1q_2/r</span> (J, con signo). La fuerza eléctrica es conservativa: <span class="tex">K+U</span> constante.</li>
+<li><span class="tex">V = U/q_0</span> (V = J/C); de una carga puntual <span class="tex">V = kq/r</span>; de varias, <span class="tex">V = \sum kq_i/r_i</span> (suma de escalares).</li>
+<li>Voltaje = diferencia de potencial; trabajo del campo <span class="tex">W = -q\Delta V</span>; en campo uniforme <span class="tex">\Delta V = -Ed</span>.</li>
+<li><span class="tex">\vec E = -\nabla V</span>: el campo apunta hacia donde V disminuye y es perpendicular a las equipotenciales.</li>
+<li>Las cargas + van hacia V menor; las − hacia V mayor.</li>
+</ul>
+<p>En el capítulo 5 usaremos todo esto para entender cómo se <b>almacena</b> carga y energía: el <b>capacitor</b>.</p>
+</div>
+
+  </div>
+</section>
+        <nav class="leccion-nav" aria-label="Navegación entre lecciones"></nav>
+      </main>
+    </div>
+  </div>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <span>© 2026 BeyondPhysics · Proyecto de Física II — PUCMM</span>
+    </div>
+  </footer>
+
+  <script src="../lib/katex/katex.min.js"></script>
+  <script src="../js/libro/almacen.js"></script>
+  <script src="../js/fisica/nucleo.js"></script>
+  <script src="../js/fisica/fuentes.js"></script>
+  <script src="../js/fisica/simulacion-base.js"></script>
+  <script src="../js/fisica/sim-puntuales.js"></script>
+  <script src="../js/fisica/sim-continuas.js"></script>
+  <script src="../js/fisica/sim-gauss.js"></script>
+  <script src="../js/fisica/sim-potencial.js"></script>
+  <script src="../js/fisica/sim-capacitor.js"></script>
+  <script src="../js/fisica/registro.js"></script>
+  <script src="../js/config/ejercicios.js"></script>
+  <script src="../js/config/guias.js"></script>
+  <script src="../js/vista/lienzo.js"></script>
+  <script src="../js/vista/grafica.js"></script>
+  <script src="../js/vista/paneles.js"></script>
+  <script src="../js/app/tutorial.js"></script>
+  <script src="../js/app/practica-guiada.js"></script>
+  <script src="../js/app/simulador.js"></script>
+  <script src="../js/vista/laboratorios.js"></script>
+  <script src="../js/libro/libro.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

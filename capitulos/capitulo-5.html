@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Capítulo 5: Capacitancia y dieléctricos | Beyond Physics</title>
+  <meta name="description" content="Cómo se almacenan carga y energía en un capacitor, de qué depende su capacitancia y qué hace un dieléctrico.">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="stylesheet" href="../lib/katex/katex.min.css">
+  <link rel="stylesheet" href="../css/simulador.css">
+  <link rel="stylesheet" href="../css/libro.css">
+</head>
+<!-- Página GENERADA por herramientas/libro/generar.py — edita el contenido allí y vuelve a generar. -->
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="barra">
+    <nav class="contenedor">
+      <a href="../index.html" class="logo"><span class="logo-icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="12" rx="9" ry="3.7"/><ellipse cx="12" cy="12" rx="9" ry="3.7" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.7" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg></span> Beyond <span>Physics</span></a>
+      <button class="boton-menu" aria-label="Abrir menú">☰</button>
+      <ul class="menu"><li><a href="../index.html#indice">Índice</a></li><li><a href="capitulo-1.html">1. Coulomb</a></li><li><a href="capitulo-2.html">2. Campo</a></li><li><a href="capitulo-3.html">3. Gauss</a></li><li><a href="capitulo-4.html">4. Potencial</a></li><li><a href="capitulo-5.html" class="activo">5. Capacitancia</a></li></ul>
+    </nav>
+  </header>
+
+  <div class="libro-cuerpo" data-libro data-capitulo="cap5" data-titulo-capitulo="Capacitancia y dieléctricos" data-anterior-url="capitulo-4.html" data-anterior-titulo="Capítulo 4: Potencial eléctrico">
+    <aside class="libro-lateral">
+      <nav class="libro-indice" aria-label="Lecciones del capítulo" hidden>
+        <p class="libro-indice-titulo">Capítulo 5</p>
+        <a href="#portada" data-leccion="portada"><span class="num">·</span><span class="tit">Portada</span></a>
+        <ol><li><a href="#l1" data-leccion="l1"><span class="num">1</span><span class="tit">Qué es un capacitor</span></a></li><li><a href="#l2" data-leccion="l2"><span class="num">2</span><span class="tit">Concepto de capacitancia</span></a></li><li><a href="#l3" data-leccion="l3"><span class="num">3</span><span class="tit">Capacitores de placas paralelas</span></a></li><li><a href="#l4" data-leccion="l4"><span class="num">4</span><span class="tit">Relación entre carga, voltaje y capacitancia</span></a></li><li><a href="#l5" data-leccion="l5"><span class="num">5</span><span class="tit">Materiales dieléctricos</span></a></li><li><a href="#l6" data-leccion="l6"><span class="num">6</span><span class="tit">Efecto de introducir un dieléctrico</span></a></li><li><a href="#l7" data-leccion="l7"><span class="num">7</span><span class="tit">Energía almacenada</span></a></li><li><a href="#l8" data-leccion="l8"><span class="num">8</span><span class="tit">Ejercicios y aplicaciones</span></a></li><li><a href="#resumen" data-leccion="resumen"><span class="num">·</span><span class="tit">Resumen del capítulo y del libro</span></a></li></ol>
+        <p class="libro-indice-pie"><span class="texto-progreso"></span></p>
+      </nav>
+    </aside>
+    <div class="libro-principal">
+      <div class="libro-ubicacion">
+        <p class="libro-capitulo">Capítulo 5: Capacitancia y dieléctricos</p>
+        <button type="button" class="boton-indice-lecciones" aria-expanded="false">Lecciones <span class="contador-lecciones"></span></button>
+        <div class="libro-progreso" aria-label="Progreso de lectura del capítulo"><div class="barra-progreso"><i></i></div></div>
+        
+      </div>
+      <main class="libro-contenido" id="contenido">
+
+<section class="leccion" id="portada" data-titulo="Portada del capítulo" data-partes="A">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Capítulo 5</p>
+    <h2>Capacitancia y dieléctricos</h2>
+    <p class="leccion-meta">Cómo se almacenan carga y energía en un capacitor, de qué depende su capacitancia y qué hace un dieléctrico.</p>
+  </header>
+  <div class="leccion-cuerpo">
+    <p class="portada-previo"><b>Antes de empezar.</b> Necesitas el campo de un plano infinito (capítulo 3: E = σ/2ε₀) y la relación entre campo y potencial en un campo uniforme (capítulo 4: ΔV = Ed).</p>
+  </div>
+</section>
+<section class="leccion" id="l1" data-titulo="Qué es un capacitor" data-etiqueta="Lección 1 de 8" data-partes="BC">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 1 de 8</p>
+    <h2>Qué es un capacitor</h2>
+    <p class="leccion-meta">Aprenderás qué es un capacitor y dónde se usa.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<div class="nota-conexion"><span>Lo que ya sabes.</span> <p>En el capítulo 3 viste que un plano cargado produce un campo uniforme, y en el 4 que un campo uniforme implica una diferencia de potencial ΔV = Ed. Si juntamos dos placas con cargas opuestas obtenemos el dispositivo más usado de la electrónica después del resistor: el <b>capacitor</b>.</p></div>
+<p>Un <b>capacitor</b> (o condensador) son dos conductores separados por un aislante (aire, vacío, plástico, cerámica). Cuando se conecta a una batería, la batería pasa electrones de una placa a la otra: una queda con carga +Q y la otra con −Q. Entre ellas aparece un campo eléctrico que <b>almacena energía</b>.</p>
+<figure class="diagrama"><svg viewBox="0 0 580 270" role="img" aria-label="Capacitor de placas paralelas" class="svg-diagrama"><defs>
+  <marker id="fc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E8590C"/></marker>
+  <marker id="ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2B8A3E"/></marker>
+  <marker id="fv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#613D90"/></marker>
+  <marker id="fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8E8496"/></marker>
+</defs><rect width="580" height="270" rx="12" fill="#FBF8FA"/><rect x="150" y="40" width="12" height="180" fill="#5E5568"/><rect x="338" y="40" width="12" height="180" fill="#5E5568"/><text x="138" y="60" font-size="16" font-weight="700" fill="#C8385E">+</text><text x="354" y="60" font-size="16" font-weight="700" fill="#3E6FC4">−</text><line x1="170" y1="55" x2="330" y2="55" stroke="#E8590C" stroke-width="1.8" marker-end="url(#fc)"/><text x="138" y="90" font-size="16" font-weight="700" fill="#C8385E">+</text><text x="354" y="90" font-size="16" font-weight="700" fill="#3E6FC4">−</text><line x1="170" y1="85" x2="330" y2="85" stroke="#E8590C" stroke-width="1.8" marker-end="url(#fc)"/><text x="138" y="120" font-size="16" font-weight="700" fill="#C8385E">+</text><text x="354" y="120" font-size="16" font-weight="700" fill="#3E6FC4">−</text><line x1="170" y1="115" x2="330" y2="115" stroke="#E8590C" stroke-width="1.8" marker-end="url(#fc)"/><text x="138" y="150" font-size="16" font-weight="700" fill="#C8385E">+</text><text x="354" y="150" font-size="16" font-weight="700" fill="#3E6FC4">−</text><line x1="170" y1="145" x2="330" y2="145" stroke="#E8590C" stroke-width="1.8" marker-end="url(#fc)"/><text x="138" y="180" font-size="16" font-weight="700" fill="#C8385E">+</text><text x="354" y="180" font-size="16" font-weight="700" fill="#3E6FC4">−</text><line x1="170" y1="175" x2="330" y2="175" stroke="#E8590C" stroke-width="1.8" marker-end="url(#fc)"/><text x="138" y="210" font-size="16" font-weight="700" fill="#C8385E">+</text><text x="354" y="210" font-size="16" font-weight="700" fill="#3E6FC4">−</text><line x1="170" y1="205" x2="330" y2="205" stroke="#E8590C" stroke-width="1.8" marker-end="url(#fc)"/><path d="M156 40 V18 H230" fill="none" stroke="#1E1530" stroke-width="2"/><path d="M344 40 V18 H270" fill="none" stroke="#1E1530" stroke-width="2"/><line x1="232" y1="6" x2="232" y2="30" stroke="#1E1530" stroke-width="3"/><line x1="245" y1="11" x2="245" y2="25" stroke="#1E1530" stroke-width="3"/><text x="239" y="50" text-anchor="middle" class="d-txt">batería V</text><line x1="156" y1="240" x2="344" y2="240" stroke="#8E8496" marker-start="url(#fg)" marker-end="url(#fg)"/><text x="250" y="258" text-anchor="middle" class="d-txt">separación d</text><text x="450" y="100" text-anchor="middle" class="d-txt">Área de cada placa: A</text><text x="450" y="130" text-anchor="middle" class="d-txt">E uniforme entre las placas</text><text x="450" y="155" text-anchor="middle" class="d-txt">C = ε₀A/d</text></svg><figcaption>Capacitor de placas paralelas conectado a una batería.</figcaption></figure>
+
+<h3>¿Para qué sirve en la vida real?</h3>
+<ul class="aplicaciones"><li><b>Flash de la cámara.</b> La batería carga lentamente un capacitor durante unos segundos; al tomar la foto, el capacitor entrega su energía (U = ½CV²) en una milésima de segundo para encender la lámpara.</li><li><b>Desfibrilador.</b> Almacena en un capacitor unos 150–200 J y los descarga a través del pecho del paciente en pocos milisegundos para reiniciar el ritmo del corazón.</li><li><b>Memoria RAM de las computadoras.</b> Cada bit es un capacitor diminuto: cargado vale 1 y descargado vale 0. Como pierde carga poco a poco, la memoria lo vuelve a cargar miles de veces por segundo.</li><li><b>Teclas y pantallas táctiles.</b> Al acercar el dedo o presionar una tecla cambia la separación o el material entre dos placas; el circuito detecta el cambio de capacitancia.</li><li><b>Micrófono de condensador.</b> El sonido mueve una membrana que es una de las placas; al cambiar la separación d cambia C = ε₀A/d y con ella el voltaje, que reproduce la forma de la onda sonora.</li></ul>
+  </div>
+</section>
+<section class="leccion" id="l2" data-titulo="Concepto de capacitancia" data-etiqueta="Lección 2 de 8" data-partes="CD">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 2 de 8</p>
+    <h2>Concepto de capacitancia</h2>
+    <p class="leccion-meta">Aprenderás qué mide la capacitancia y sus unidades.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Si duplicas el voltaje de la batería, el capacitor almacena el doble de carga: Q es proporcional a V. La constante de proporcionalidad es la <b>capacitancia</b>:</p>
+
+<section class="ficha-formula" id="formula-capacitancia">
+  <h3>Definición de capacitancia</h3>
+  <div class="tex-bloque">C = \dfrac{Q}{V}\qquad\Longleftrightarrow\qquad Q = C\,V</div>
+  <p>Cuánta carga almacena el capacitor por cada voltio de diferencia de potencial entre sus placas.</p>
+  <table class="tabla-variables"><thead><tr><th>Símbolo</th><th>Significado</th><th>Unidad</th></tr></thead><tbody><tr><td><span class="tex">C</span></td><td>Capacitancia</td><td>F (faradio) = C/V</td></tr><tr><td><span class="tex">Q</span></td><td>Carga de la placa positiva</td><td>C</td></tr><tr><td><span class="tex">V</span></td><td>Diferencia de potencial entre las placas</td><td>V</td></tr></tbody></table>
+  <details class="profundizar"><summary>Cuándo se usa, unidades y un ejemplo</summary><div class="profundizar-cuerpo">
+    <p><b>Cuándo se utiliza:</b> Para cualquier capacitor. Q es la carga de UNA placa (la otra tiene −Q) y V la diferencia de potencial entre ellas.</p>
+    <p><b>Unidades del resultado:</b> F (faradio). Como 1 F es enorme, se usan pF (10⁻¹²), nF (10⁻⁹) y μF (10⁻⁶).</p>
+    <p><b>Ejemplo:</b> un capacitor de 47 μF conectado a 9 V almacena Q = (47 × 10⁻⁶)(9) = 4.23 × 10⁻⁴ C.</p>
+  </div></details>
+</section>
+<aside class="caja caja-ejemplo"><p class="caja-titulo">Ejemplo</p><p>Piensa en recipientes de agua: la capacitancia es como el <b>ancho</b> del recipiente y el voltaje como la <b>altura</b> del agua. Un recipiente ancho guarda más agua con la misma altura.</p></aside>
+<aside class="caja caja-cuidado"><p class="caja-titulo">Error frecuente</p><p>C <b>no depende</b> de Q ni de V: depende solo de la forma, el tamaño y el material del capacitor. Si duplicas V, Q se duplica y C queda igual.</p></aside>
+
+  </div>
+</section>
+<section class="leccion" id="l3" data-titulo="Capacitores de placas paralelas" data-etiqueta="Lección 3 de 8" data-partes="CDF">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 3 de 8</p>
+    <h2>Capacitores de placas paralelas</h2>
+    <p class="leccion-meta">Aprenderás a calcular la capacitancia de placas paralelas.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Dos placas de área A separadas una distancia d pequeña. Usamos lo que ya sabemos:</p>
+<ol class="pasos-texto">
+<li><b>Campo</b> (Gauss, dos planos con cargas opuestas): entre las placas los campos de ambas se suman → <span class="tex">E = \sigma/\varepsilon_0 = Q/(\varepsilon_0 A)</span>. Afuera se cancelan.</li>
+<li><b>Voltaje</b> (campo uniforme): <span class="tex">V = E\,d = Qd/(\varepsilon_0 A)</span>.</li>
+<li><b>Capacitancia:</b> <span class="tex">C = Q/V</span>.</li>
+</ol>
+
+<section class="ficha-formula" id="formula-placas">
+  <h3>Capacitancia de placas paralelas (vacío)</h3>
+  <div class="tex-bloque">C_0 = \dfrac{\varepsilon_0\,A}{d}</div>
+  <p>La capacitancia de dos placas paralelas grandes y cercanas, con vacío (o aire) entre ellas.</p>
+  <table class="tabla-variables"><thead><tr><th>Símbolo</th><th>Significado</th><th>Unidad</th></tr></thead><tbody><tr><td><span class="tex">C_0</span></td><td>Capacitancia en el vacío</td><td>F</td></tr><tr><td><span class="tex">\varepsilon_0</span></td><td>Permitividad del vacío = 8.854 × 10⁻¹²</td><td>F/m</td></tr><tr><td><span class="tex">A</span></td><td>Área de UNA placa</td><td>m²</td></tr><tr><td><span class="tex">d</span></td><td>Separación entre placas</td><td>m</td></tr></tbody></table>
+  <details class="profundizar"><summary>Cuándo se usa, unidades y un ejemplo</summary><div class="profundizar-cuerpo">
+    <p><b>Cuándo se utiliza:</b> Cuando la separación d es mucho menor que el tamaño de las placas (así el campo es uniforme).</p>
+    <p><b>Unidades del resultado:</b> F. (Observa que F/m · m²/m = F.)</p>
+    <p><b>Ejemplo:</b> A = 100 cm² = 0.01 m², d = 2 mm = 0.002 m: C₀ = (8.854 × 10⁻¹²)(0.01)/0.002 = 4.427 × 10⁻¹¹ F = 44.27 pF.</p>
+  </div></details>
+</section>
+<aside class="caja caja-idea"><p class="caja-titulo">Para aumentar C</p><ul><li><b>Más área</b> → caben más cargas → C ∝ A.</li><li><b>Menos separación</b> → el mismo voltaje produce más campo y atrae más carga → C ∝ 1/d.</li><li><b>Un dieléctrico</b> → multiplica C por κ (lección 6).</li></ul></aside>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="capacitor-placas" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Vas a cambiar la separación y el área de las placas, con la batería conectada, y observar cómo cambian la capacitancia y la carga.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l4" data-titulo="Relación entre carga, voltaje y capacitancia" data-etiqueta="Lección 4 de 8" data-partes="CDF">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 4 de 8</p>
+    <h2>Relación entre carga, voltaje y capacitancia</h2>
+    <p class="leccion-meta">Aprenderás a relacionar Q, V, E y C, y la diferencia entre V constante y Q constante.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Con <span class="tex">Q = CV</span> y <span class="tex">E = V/d</span> puedes encontrar todo lo demás:</p>
+<table class="tabla-simple"><thead><tr><th>Magnitud</th><th>Fórmula</th><th>Ejemplo (C₀ = 44.27 pF, V = 12 V, d = 2 mm)</th></tr></thead><tbody>
+<tr><td>Carga</td><td><span class="tex">Q = CV</span></td><td>5.312 × 10⁻¹⁰ C = 0.531 nC</td></tr>
+<tr><td>Campo entre placas</td><td><span class="tex">E = V/d</span></td><td>6000 V/m</td></tr>
+<tr><td>Densidad de carga</td><td><span class="tex">\sigma = Q/A = \varepsilon_0 E</span></td><td>5.31 × 10⁻⁸ C/m²</td></tr></tbody></table>
+<h3>¿Qué se mantiene constante?</h3>
+<div class="dos-columnas">
+<div class="tarjeta-concepto"><h4>Batería conectada</h4><p>La batería fija el <b>voltaje</b>. Si cambias el capacitor (d, A o material), la batería entrega o retira la carga que haga falta: <b>V constante, Q cambia</b>.</p></div>
+<div class="tarjeta-concepto"><h4>Batería desconectada</h4><p>El capacitor queda aislado: la carga no tiene por dónde irse. Si cambias el capacitor, <b>Q constante, V cambia</b>.</p></div>
+</div>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="capacitor-voltaje" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Cambia el voltaje de la batería y observa que la carga cambia en proporción mientras la capacitancia no se mueve.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l5" data-titulo="Materiales dieléctricos" data-etiqueta="Lección 5 de 8" data-partes="C">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 5 de 8</p>
+    <h2>Materiales dieléctricos</h2>
+    <p class="leccion-meta">Aprenderás qué es un dieléctrico y por qué se polariza.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Un <b>dieléctrico</b> es un material aislante (plástico, vidrio, papel, cerámica). No tiene cargas libres, pero sus moléculas se <b>polarizan</b>: el campo empuja un poco sus cargas positivas hacia un lado y las negativas hacia el otro.</p>
+<figure class="diagrama"><svg viewBox="0 0 580 270" role="img" aria-label="Capacitor de placas paralelas con dieléctrico" class="svg-diagrama"><defs>
+  <marker id="fc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E8590C"/></marker>
+  <marker id="ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2B8A3E"/></marker>
+  <marker id="fv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#613D90"/></marker>
+  <marker id="fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8E8496"/></marker>
+</defs><rect width="580" height="270" rx="12" fill="#FBF8FA"/><rect x="150" y="40" width="12" height="180" fill="#5E5568"/><rect x="338" y="40" width="12" height="180" fill="#5E5568"/><rect x="175" y="45" width="150" height="170" fill="#D9BCC6" fill-opacity="0.6"/><ellipse cx="210" cy="65" rx="20" ry="9" fill="#fff" stroke="#92599C"/><text x="199" y="69" font-size="11" fill="#3E6FC4">−</text><text x="216" y="69" font-size="11" fill="#C8385E">+</text><ellipse cx="285" cy="65" rx="20" ry="9" fill="#fff" stroke="#92599C"/><text x="274" y="69" font-size="11" fill="#3E6FC4">−</text><text x="291" y="69" font-size="11" fill="#C8385E">+</text><ellipse cx="210" cy="101" rx="20" ry="9" fill="#fff" stroke="#92599C"/><text x="199" y="105" font-size="11" fill="#3E6FC4">−</text><text x="216" y="105" font-size="11" fill="#C8385E">+</text><ellipse cx="285" cy="101" rx="20" ry="9" fill="#fff" stroke="#92599C"/><text x="274" y="105" font-size="11" fill="#3E6FC4">−</text><text x="291" y="105" font-size="11" fill="#C8385E">+</text><ellipse cx="210" cy="137" rx="20" ry="9" fill="#fff" stroke="#92599C"/><text x="199" y="141" font-size="11" fill="#3E6FC4">−</text><text x="216" y="141" font-size="11" fill="#C8385E">+</text><ellipse cx="285" cy="137" rx="20" ry="9" fill="#fff" stroke="#92599C"/><text x="274" y="141" font-size="11" fill="#3E6FC4">−</text><text x="291" y="141" font-size="11" fill="#C8385E">+</text><ellipse cx="210" cy="173" rx="20" ry="9" fill="#fff" stroke="#92599C"/><text x="199" y="177" font-size="11" fill="#3E6FC4">−</text><text x="216" y="177" font-size="11" fill="#C8385E">+</text><ellipse cx="285" cy="173" rx="20" ry="9" fill="#fff" stroke="#92599C"/><text x="274" y="177" font-size="11" fill="#3E6FC4">−</text><text x="291" y="177" font-size="11" fill="#C8385E">+</text><ellipse cx="210" cy="209" rx="20" ry="9" fill="#fff" stroke="#92599C"/><text x="199" y="213" font-size="11" fill="#3E6FC4">−</text><text x="216" y="213" font-size="11" fill="#C8385E">+</text><ellipse cx="285" cy="209" rx="20" ry="9" fill="#fff" stroke="#92599C"/><text x="274" y="213" font-size="11" fill="#3E6FC4">−</text><text x="291" y="213" font-size="11" fill="#C8385E">+</text><text x="138" y="60" font-size="16" font-weight="700" fill="#C8385E">+</text><text x="354" y="60" font-size="16" font-weight="700" fill="#3E6FC4">−</text><text x="138" y="90" font-size="16" font-weight="700" fill="#C8385E">+</text><text x="354" y="90" font-size="16" font-weight="700" fill="#3E6FC4">−</text><text x="138" y="120" font-size="16" font-weight="700" fill="#C8385E">+</text><text x="354" y="120" font-size="16" font-weight="700" fill="#3E6FC4">−</text><text x="138" y="150" font-size="16" font-weight="700" fill="#C8385E">+</text><text x="354" y="150" font-size="16" font-weight="700" fill="#3E6FC4">−</text><text x="138" y="180" font-size="16" font-weight="700" fill="#C8385E">+</text><text x="354" y="180" font-size="16" font-weight="700" fill="#3E6FC4">−</text><text x="138" y="210" font-size="16" font-weight="700" fill="#C8385E">+</text><text x="354" y="210" font-size="16" font-weight="700" fill="#3E6FC4">−</text><path d="M156 40 V18 H230" fill="none" stroke="#1E1530" stroke-width="2"/><path d="M344 40 V18 H270" fill="none" stroke="#1E1530" stroke-width="2"/><line x1="232" y1="6" x2="232" y2="30" stroke="#1E1530" stroke-width="3"/><line x1="245" y1="11" x2="245" y2="25" stroke="#1E1530" stroke-width="3"/><text x="239" y="50" text-anchor="middle" class="d-txt">batería V</text><line x1="156" y1="240" x2="344" y2="240" stroke="#8E8496" marker-start="url(#fg)" marker-end="url(#fg)"/><text x="250" y="258" text-anchor="middle" class="d-txt">separación d</text><text x="450" y="100" text-anchor="middle" class="d-txt">Área de cada placa: A</text><text x="450" y="130" text-anchor="middle" class="d-txt">El dieléctrico se polariza</text><text x="450" y="155" text-anchor="middle" class="d-txt">y debilita el campo: C = κε₀A/d</text></svg><figcaption>Dieléctrico entre las placas: las moléculas se orientan y crean un campo propio que se opone al de las placas.</figcaption></figure>
+<p>Las cargas inducidas en las caras del dieléctrico (cargas "ligadas") producen un campo opuesto al de las placas. Resultado: el campo dentro del dieléctrico es <b>κ veces menor</b>.</p>
+<table class="tabla-simple"><thead><tr><th>Material</th><th>Constante dieléctrica κ</th></tr></thead><tbody>
+<tr><td>Vacío</td><td>1 (exacto)</td></tr><tr><td>Aire</td><td>1.0006</td></tr><tr><td>Papel</td><td>≈ 3.7</td></tr><tr><td>Vidrio</td><td>≈ 5–10</td></tr><tr><td>Agua</td><td>≈ 80</td></tr></tbody></table>
+<details class="profundizar"><summary>Profundizar: Rigidez dieléctrica</summary><div class="profundizar-cuerpo"><p>Si el campo es demasiado intenso, el aislante se "rompe" y deja pasar una chispa. El aire lo hace a unos 3 × 10⁶ V/m (así se producen los rayos). Los dieléctricos sólidos aguantan campos mayores: permiten placas más juntas sin que salte la chispa.</p></div></details>
+
+  </div>
+</section>
+<section class="leccion" id="l6" data-titulo="Efecto de introducir un dieléctrico" data-etiqueta="Lección 6 de 8" data-partes="CDF">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 6 de 8</p>
+    <h2>Efecto de introducir un dieléctrico</h2>
+    <p class="leccion-meta">Aprenderás a predecir qué cambia al insertar un dieléctrico.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+
+<section class="ficha-formula" id="formula-dielectrico">
+  <h3>Capacitancia con dieléctrico</h3>
+  <div class="tex-bloque">C = \kappa\,C_0 = \kappa\,\dfrac{\varepsilon_0 A}{d}</div>
+  <p>La capacitancia cuando el espacio entre las placas está lleno de un dieléctrico de constante κ.</p>
+  <table class="tabla-variables"><thead><tr><th>Símbolo</th><th>Significado</th><th>Unidad</th></tr></thead><tbody><tr><td><span class="tex">\kappa</span></td><td>Constante dieléctrica del material (sin unidades, κ ≥ 1)</td><td>—</td></tr><tr><td><span class="tex">C_0</span></td><td>Capacitancia sin dieléctrico</td><td>F</td></tr><tr><td><span class="tex">C</span></td><td>Capacitancia con dieléctrico</td><td>F</td></tr></tbody></table>
+  <details class="profundizar"><summary>Cuándo se usa, unidades y un ejemplo</summary><div class="profundizar-cuerpo">
+    <p><b>Cuándo se utiliza:</b> Cuando el dieléctrico llena todo el espacio entre las placas.</p>
+    <p><b>Unidades del resultado:</b> F.</p>
+    <p><b>Ejemplo:</b> con κ = 3.5, el capacitor de 44.27 pF pasa a 154.9 pF.</p>
+  </div></details>
+</section>
+<h3>¿Qué le pasa a Q, V, E y U? Depende del caso</h3>
+<table class="tabla-simple tabla-comparar"><thead><tr><th>Al insertar el dieléctrico…</th><th>V constante (batería conectada)</th><th>Q constante (batería desconectada)</th></tr></thead><tbody>
+<tr><td>Capacitancia C</td><td>× κ</td><td>× κ</td></tr>
+<tr><td>Carga Q</td><td><b>× κ</b> (la batería aporta más)</td><td>igual</td></tr>
+<tr><td>Voltaje V</td><td>igual</td><td><b>÷ κ</b></td></tr>
+<tr><td>Campo E = V/d</td><td>igual</td><td>÷ κ</td></tr>
+<tr><td>Energía U</td><td>× κ (½CV²)</td><td>÷ κ (Q²/2C)</td></tr></tbody></table>
+<aside class="caja caja-cuidado"><p class="caja-titulo">Error frecuente</p><p>No basta con saber que "C aumenta κ veces". Siempre pregúntate primero: <b>¿la batería sigue conectada?</b> Eso decide qué se mantiene constante.</p></aside>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="capacitor" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Inserta el dieléctrico en los dos casos (batería conectada y desconectada) y compara qué cambia y qué se mantiene: carga, voltaje, campo y energía.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l7" data-titulo="Energía almacenada" data-etiqueta="Lección 7 de 8" data-partes="CDF">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 7 de 8</p>
+    <h2>Energía almacenada</h2>
+    <p class="leccion-meta">Aprenderás a calcular la energía almacenada en un capacitor.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Cargar un capacitor cuesta trabajo: cada nueva carga debe llevarse contra el voltaje que ya existe (que va creciendo de 0 a V). Sumando ese trabajo se obtiene la energía almacenada:</p>
+
+<section class="ficha-formula" id="formula-energia-capacitor">
+  <h3>Energía almacenada en un capacitor</h3>
+  <div class="tex-bloque">U = \dfrac12 C V^2 = \dfrac12 Q V = \dfrac{Q^2}{2C}</div>
+  <p>La energía guardada en el campo eléctrico del capacitor.</p>
+  <table class="tabla-variables"><thead><tr><th>Símbolo</th><th>Significado</th><th>Unidad</th></tr></thead><tbody><tr><td><span class="tex">U</span></td><td>Energía almacenada</td><td>J</td></tr><tr><td><span class="tex">C</span></td><td>Capacitancia</td><td>F</td></tr><tr><td><span class="tex">V</span></td><td>Voltaje entre placas</td><td>V</td></tr><tr><td><span class="tex">Q</span></td><td>Carga de una placa</td><td>C</td></tr></tbody></table>
+  <details class="profundizar"><summary>Cuándo se usa, unidades y un ejemplo</summary><div class="profundizar-cuerpo">
+    <p><b>Cuándo se utiliza:</b> Siempre. Elige la forma según lo que se mantiene constante: con V fijo usa ½CV²; con Q fija usa Q²/2C.</p>
+    <p><b>Unidades del resultado:</b> J.</p>
+    <p><b>Ejemplo:</b> el capacitor de 44.27 pF a 12 V guarda U = ½(44.27 × 10⁻¹²)(12)² = 3.187 × 10⁻⁹ J ≈ 3.19 nJ.</p>
+  </div></details>
+</section>
+<details class="profundizar"><summary>Profundizar: ¿Por qué ½ y no QV?</summary><div class="profundizar-cuerpo"><p>Porque al principio el voltaje es 0 y al final V: en promedio, cada carga "subió" V/2. Gráficamente, U es el área del triángulo bajo la recta V(Q).</p></div></details>
+<details class="profundizar"><summary>Profundizar: La energía está en el campo</summary><div class="profundizar-cuerpo"><p>Para placas paralelas, U = ½ε₀E²·(Ad). El factor ½ε₀E² es la <b>densidad de energía</b> (J/m³): el campo eléctrico mismo almacena energía.</p></div></details>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="capacitor-energia" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Observa la energía almacenada al cambiar el voltaje y al insertar el dieléctrico con la batería conectada o desconectada.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l8" data-titulo="Ejercicios y aplicaciones" data-etiqueta="Lección 8 de 8" data-partes="EGH">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 8 de 8</p>
+    <h2>Ejercicios y aplicaciones</h2>
+    <p class="leccion-meta">Aprenderás a resolver problemas completos de capacitores.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+
+<section class="ejercicio-resuelto">
+  <h3>Ejercicio 1 · Capacitor de placas paralelas</h3>
+  <p class="origen-ejercicio">Ejercicio de ejemplo</p>
+  <div class="ejercicio-vivo" data-ejercicio="capacitor-placas"><p class="cargando">Cargando el procedimiento…</p></div>
+</section>
+
+<section class="ejercicio-resuelto">
+  <h3>Ejercicio 2 · Dieléctrico con V constante y con Q constante</h3>
+  <p class="origen-ejercicio">Ejercicio de práctica (intermedio)</p>
+  <ol class="ejercicio-10"><li class="parte parte-enunciado"><h4>1. Enunciado</h4><p>Un capacitor de placas paralelas (A = 100 cm², d = 2 mm, vacío) se carga con una batería de 12 V. Luego se llena el espacio con un dieléctrico de κ = 3.5. Calcula C, Q, V y U (a) si la batería sigue conectada y (b) si se desconectó antes de insertar el dieléctrico.</p></li><li class="parte parte-datos"><h4>2. Datos conocidos</h4><p><span class="tex">A = 100\ \text{cm}^2,\ d = 2\ \text{mm},\ V_0 = 12\ \text{V},\ \kappa = 3.5</span></p></li><li class="parte parte-incognita"><h4>3. Incógnita</h4><p>C, Q, V y U después de insertar el dieléctrico, en los dos casos.</p></li><li class="parte parte-formula"><h4>4. Fórmula</h4><div class="tex-bloque">C_0 = \dfrac{\varepsilon_0A}{d},\quad C = \kappa C_0,\quad Q = CV,\quad U = \tfrac12 CV^2 = \dfrac{Q^2}{2C}</div></li><li class="parte parte-justificacion"><h4>5. Justificación de la fórmula</h4><p>La capacitancia depende solo de la geometría y el material, así que en ambos casos C = κC₀. Lo que cambia es la condición: (a) la batería fija V; (b) el capacitor aislado conserva Q.</p></li><li class="parte parte-conversion"><h4>6. Conversión de unidades</h4><div class="tex-bloque">A = 100\ \text{cm}^2 = 100\times10^{-4}\ \text{m}^2 = 0.01\ \text{m}^2,\qquad d = 2\ \text{mm} = 0.002\ \text{m}</div></li><li class="parte parte-sustitucion"><h4>7. Sustitución</h4><div class="tex-bloque">C_0 = \dfrac{(8.854\times10^{-12})(0.01)}{0.002},\qquad C = (3.5)\,C_0</div></li><li class="parte parte-operaciones"><h4>8. Operaciones matemáticas</h4><div class="tex-bloque">C_0 = 4.427\times10^{-11}\ \text{F},\quad C = 1.549\times10^{-10}\ \text{F},\quad Q_0 = C_0V_0 = 5.312\times10^{-10}\ \text{C}</div><p><b>(a) V constante:</b></p><div class="tex-bloque">Q = CV_0 = (1.549\times10^{-10})(12) = 1.859\times10^{-9}\ \text{C},\quad U = \tfrac12 C V_0^2 = 1.116\times10^{-8}\ \text{J}</div><p><b>(b) Q constante:</b></p><div class="tex-bloque">Q = Q_0 = 5.312\times10^{-10}\ \text{C},\quad V = \dfrac{Q_0}{C} = \dfrac{V_0}{\kappa} = 3.43\ \text{V},\quad U = \dfrac{Q_0^2}{2C} = 9.107\times10^{-10}\ \text{J}</div></li><li class="parte parte-resultado"><h4>9. Resultado</h4><table class='tabla-simple'><thead><tr><th></th><th>Antes</th><th>(a) V constante</th><th>(b) Q constante</th></tr></thead><tbody><tr><td>C</td><td>44.27 pF</td><td>154.9 pF</td><td>154.9 pF</td></tr><tr><td>Q</td><td>0.531 nC</td><td>1.859 nC</td><td>0.531 nC</td></tr><tr><td>V</td><td>12 V</td><td>12 V</td><td>3.43 V</td></tr><tr><td>U</td><td>3.187 nJ</td><td>11.16 nJ</td><td>0.911 nJ</td></tr></tbody></table></li><li class="parte parte-interpretacion"><h4>10. Interpretación física</h4><p>Con la batería conectada, el dieléctrico permite guardar κ veces más carga y energía (la batería aporta la energía extra). Con el capacitor aislado, la carga no cambia, el voltaje cae κ veces y la energía también: el campo "jala" al dieléctrico hacia adentro y gasta esa energía en hacerlo. Compruébalo en el simulador de la lección 6.</p></li></ol>
+</section>
+
+<section class="bloque-simulacion">
+  <h3>Laboratorio de experimentación libre</h3>
+  <div class="simulador" data-ejercicios="capacitor-placas,capacitor-voltaje,capacitor,capacitor-energia" data-modo="libre" data-procedimiento="cerrado"><p class="sim-mensaje">Todos los simuladores del capítulo en modo libre.</p></div>
+</section>
+
+<section class="quiz" data-quiz="cap5-final">
+  <h3>Autoevaluación del capítulo 5</h3>
+  
+  <div class="pregunta" data-correcta="1" data-razon="C = ε₀A/d: al duplicar d, C se divide entre 2. Con V fijo, la carga también se reduce a la mitad.">
+    <p class="enunciado"><span class="nivel">Pregunta 1 de 5 · básico</span>Si duplicas la separación entre las placas (batería conectada), la capacitancia…</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="C es inversamente proporcional a d.">se duplica</button><button type="button" data-i="1" data-porque="">se reduce a la mitad</button><button type="button" data-i="2" data-porque="C depende de la geometría, y d es parte de ella.">no cambia</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="C = Q/V es una propiedad del capacitor: al duplicar V, Q se duplica y el cociente no cambia.">
+    <p class="enunciado"><span class="nivel">Pregunta 2 de 5 · básico</span>Duplicas el voltaje aplicado a un capacitor. ¿Qué pasa con C?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Lo que se duplica es Q.">Se duplica</button><button type="button" data-i="1" data-porque="">No cambia</button><button type="button" data-i="2" data-porque="C no depende del voltaje.">Se reduce a la mitad</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="Con el capacitor aislado, la carga no tiene por dónde salir: Q constante. Como C aumenta κ veces, V = Q/C disminuye κ veces.">
+    <p class="enunciado"><span class="nivel">Pregunta 3 de 5 · intermedio</span>Insertas un dieléctrico con la batería DESCONECTADA. ¿Qué se mantiene constante?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Sin batería, nada fija el voltaje.">El voltaje</button><button type="button" data-i="1" data-porque="">La carga</button><button type="button" data-i="2" data-porque="La energía disminuye κ veces.">La energía</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="U = ½CV²: con 2V, U se multiplica por 2² = 4.">
+    <p class="enunciado"><span class="nivel">Pregunta 4 de 5 · básico</span>Si duplicas el voltaje de un capacitor, la energía almacenada…</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="U depende de V².">se duplica</button><button type="button" data-i="1" data-porque="">se cuadruplica</button><button type="button" data-i="2" data-porque="Más voltaje, más energía.">no cambia</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="Las moléculas polarizadas crean un campo opuesto; con menos campo, el voltaje para la misma carga es menor, así que C = Q/V aumenta (κ veces).">
+    <p class="enunciado"><span class="nivel">Pregunta 5 de 5 · intermedio</span>¿Por qué un dieléctrico aumenta la capacitancia?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Un dieléctrico es aislante: no conduce.">Porque conduce la carga entre las placas</button><button type="button" data-i="1" data-porque="">Porque se polariza y reduce el campo entre las placas</button><button type="button" data-i="2" data-porque="El área de las placas no cambia.">Porque aumenta el área</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="quiz-pie"><p class="quiz-marcador" aria-live="polite"></p><button type="button" class="boton boton-claro boton-chico quiz-siguiente" hidden>Siguiente pregunta →</button><button type="button" class="boton boton-claro boton-chico quiz-reintentar" hidden>Reintentar</button></div>
+</section>
+
+<section class="lab-extra">
+  <details class="profundizar">
+    <summary>Opcional: laboratorio interactivo "Laboratorio de capacitores"</summary>
+    <div class="profundizar-cuerpo">
+      <div class="lab-libre" data-lab="capacitor" role="application" aria-label="Laboratorio interactivo: Laboratorio de capacitores"></div>
+      <div class="simulacion-botones">
+        <button type="button" class="boton boton-claro boton-chico" data-pantalla-completa>Pantalla completa</button>
+      </div>
+      <div class="guia"><h3>Qué hacer en el laboratorio</h3><p>Cambia el área y la separación de las placas (también puedes arrastrar la placa superior), conecta y desconecta la batería y observa la carga, el campo y la energía en los medidores.</p></div>
+    </div>
+  </details>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="resumen" data-titulo="Resumen del capítulo y del libro" data-etiqueta="Resumen" data-partes="I">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Resumen</p>
+    <h2>Resumen del capítulo y del libro</h2>
+    
+  </header>
+  <div class="leccion-cuerpo">
+
+<div class="resumen-capitulo">
+<h3>Capítulo 5</h3>
+<ul>
+<li><span class="tex">C = Q/V</span> (F); para placas paralelas <span class="tex">C_0 = \varepsilon_0A/d</span>; con dieléctrico <span class="tex">C = \kappa C_0</span>.</li>
+<li>Entre las placas el campo es uniforme: <span class="tex">E = V/d = \sigma/\varepsilon_0</span>.</li>
+<li>Batería conectada → V constante; desconectada → Q constante.</li>
+<li><span class="tex">U = \tfrac12CV^2 = \tfrac12QV = Q^2/2C</span>; densidad de energía <span class="tex">u = \tfrac12\varepsilon_0E^2</span>.</li>
+</ul>
+<h3>El hilo de todo el libro</h3>
+<p><b>Coulomb</b> (fuerza entre cargas) → <b>campo</b> (fuerza por unidad de carga; sumas e integrales) → <b>Gauss</b> (atajo con simetría) → <b>potencial</b> (energía por unidad de carga) → <b>capacitores</b> (almacenar carga y energía). ¡Has recorrido toda la electrostática!</p>
+</div>
+
+  </div>
+</section>
+        <nav class="leccion-nav" aria-label="Navegación entre lecciones"></nav>
+      </main>
+    </div>
+  </div>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <span>© 2026 BeyondPhysics · Proyecto de Física II — PUCMM</span>
+    </div>
+  </footer>
+
+  <script src="../lib/katex/katex.min.js"></script>
+  <script src="../js/libro/almacen.js"></script>
+  <script src="../js/fisica/nucleo.js"></script>
+  <script src="../js/fisica/fuentes.js"></script>
+  <script src="../js/fisica/simulacion-base.js"></script>
+  <script src="../js/fisica/sim-puntuales.js"></script>
+  <script src="../js/fisica/sim-continuas.js"></script>
+  <script src="../js/fisica/sim-gauss.js"></script>
+  <script src="../js/fisica/sim-potencial.js"></script>
+  <script src="../js/fisica/sim-capacitor.js"></script>
+  <script src="../js/fisica/registro.js"></script>
+  <script src="../js/config/ejercicios.js"></script>
+  <script src="../js/config/guias.js"></script>
+  <script src="../js/vista/lienzo.js"></script>
+  <script src="../js/vista/grafica.js"></script>
+  <script src="../js/vista/paneles.js"></script>
+  <script src="../js/app/tutorial.js"></script>
+  <script src="../js/app/practica-guiada.js"></script>
+  <script src="../js/app/simulador.js"></script>
+  <script src="../js/vista/laboratorios.js"></script>
+  <script src="../js/libro/libro.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

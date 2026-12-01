@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Capítulo 2: Campo eléctrico | Beyond Physics</title>
+  <meta name="description" content="El campo eléctrico es la &quot;huella&quot; que una carga deja en el espacio a su alrededor. Este capítulo se divide en dos temas: 2.1 Cargas puntuales y 2.2 Cargas continuas.">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="stylesheet" href="../lib/katex/katex.min.css">
+  <link rel="stylesheet" href="../css/simulador.css">
+  <link rel="stylesheet" href="../css/libro.css">
+</head>
+<!-- Página GENERADA por herramientas/libro/generar.py — edita el contenido allí y vuelve a generar. -->
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="barra">
+    <nav class="contenedor">
+      <a href="../index.html" class="logo"><span class="logo-icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="12" rx="9" ry="3.7"/><ellipse cx="12" cy="12" rx="9" ry="3.7" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.7" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg></span> Beyond <span>Physics</span></a>
+      <button class="boton-menu" aria-label="Abrir menú">☰</button>
+      <ul class="menu"><li><a href="../index.html#indice">Índice</a></li><li><a href="capitulo-1.html">1. Coulomb</a></li><li><a href="capitulo-2.html" class="activo">2. Campo</a></li><li><a href="capitulo-3.html">3. Gauss</a></li><li><a href="capitulo-4.html">4. Potencial</a></li><li><a href="capitulo-5.html">5. Capacitancia</a></li></ul>
+    </nav>
+  </header>
+
+  <div class="libro-cuerpo" data-libro data-capitulo="cap2" data-titulo-capitulo="Campo eléctrico" data-anterior-url="capitulo-1.html" data-anterior-titulo="Capítulo 1: Ley de Coulomb" data-siguiente-url="capitulo-2-1.html" data-siguiente-titulo="Capítulo 2.1: Campo eléctrico de cargas puntuales">
+    <aside class="libro-lateral">
+      <nav class="libro-indice" aria-label="Lecciones del capítulo" hidden>
+        <p class="libro-indice-titulo">Capítulo 2</p>
+        <a href="#portada" data-leccion="portada"><span class="num">·</span><span class="tit">Portada</span></a>
+        <ol><li><a href="#l1" data-leccion="l1"><span class="num">1</span><span class="tit">¿Qué es el campo eléctrico y cómo se genera?</span></a></li><li><a href="#l2" data-leccion="l2"><span class="num">2</span><span class="tit">Diferencia entre fuerza y campo eléctrico</span></a></li><li><a href="#l3" data-leccion="l3"><span class="num">3</span><span class="tit">Dirección, sentido y vectores de campo</span></a></li><li><a href="#l4" data-leccion="l4"><span class="num">4</span><span class="tit">Líneas de campo</span></a></li><li><a href="#l5" data-leccion="l5"><span class="num">5</span><span class="tit">Principio de superposición</span></a></li><li><a href="#l6" data-leccion="l6"><span class="num">6</span><span class="tit">Autoevaluación de la introducción</span></a></li><li><a href="#resumen" data-leccion="resumen"><span class="num">·</span><span class="tit">Resumen de la introducción</span></a></li></ol>
+        <p class="libro-indice-pie"><span class="texto-progreso"></span></p>
+      </nav>
+    </aside>
+    <div class="libro-principal">
+      <div class="libro-ubicacion">
+        <p class="libro-capitulo">Capítulo 2: Campo eléctrico</p>
+        <button type="button" class="boton-indice-lecciones" aria-expanded="false">Lecciones <span class="contador-lecciones"></span></button>
+        <div class="libro-progreso" aria-label="Progreso de lectura del capítulo"><div class="barra-progreso"><i></i></div></div>
+        <nav class="subnav-capitulo" aria-label="Partes del capítulo 2"><a href="capitulo-2.html" aria-current=page>Introducción al campo</a><a href="capitulo-2-1.html">2.1 Cargas puntuales</a><a href="capitulo-2-2.html">2.2 Cargas continuas</a></nav>
+      </div>
+      <main class="libro-contenido" id="contenido">
+
+<section class="leccion" id="portada" data-titulo="Portada del capítulo" data-partes="A">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Capítulo 2</p>
+    <h2>Campo eléctrico</h2>
+    <p class="leccion-meta">El campo eléctrico es la "huella" que una carga deja en el espacio a su alrededor. Este capítulo se divide en dos temas: 2.1 Cargas puntuales y 2.2 Cargas continuas.</p>
+  </header>
+  <div class="leccion-cuerpo">
+    <p class="portada-previo"><b>Antes de empezar.</b> Necesitas la ley de Coulomb del capítulo 1 y saber sumar vectores (componentes x e y).</p>
+  </div>
+</section>
+<section class="leccion" id="l1" data-titulo="¿Qué es el campo eléctrico y cómo se genera?" data-etiqueta="Lección 1 de 6" data-partes="BC">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 1 de 6</p>
+    <h2>¿Qué es el campo eléctrico y cómo se genera?</h2>
+    <p class="leccion-meta">Aprenderás qué es el campo eléctrico y quién lo produce.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<div class="nota-conexion"><span>Lo que ya sabes.</span> <p>En el capítulo 1 calculamos la fuerza entre <b>dos</b> cargas. Pero ¿cómo "sabe" una carga que la otra está ahí, si no se tocan? La respuesta moderna es el <b>campo eléctrico</b>.</p></div>
+<p>Imagina que cada carga modifica el espacio que la rodea, como una persona que perfuma una habitación: el perfume llega a todos los rincones, haya o no alguien que lo huela. Esa "modificación" es el <b>campo eléctrico</b>. Cuando otra carga entra en esa región, siente una fuerza.</p>
+<aside class="caja caja-idea"><p class="caja-titulo">Definición</p><p>El campo eléctrico en un punto es la <b>fuerza por unidad de carga</b> que sentiría una pequeña carga de prueba positiva q₀ colocada en ese punto:</p><div class="tex-bloque">\vec{E} = \dfrac{\vec{F}}{q_0}</div></aside>
+<h3>¿Cómo se genera?</h3>
+<p><b>Toda carga genera un campo eléctrico</b> a su alrededor. Las cargas que crean el campo se llaman <b>cargas fuente</b>. El campo es más intenso cerca de ellas y se debilita al alejarse.</p>
+<aside class="caja caja-ejemplo"><p class="caja-titulo">El campo gravitatorio, que ya conoces</p><p>La Tierra crea a su alrededor un campo gravitatorio g ≈ 9.8 N/kg. Cualquier masa m que pongas allí siente un peso F = m·g. El campo eléctrico funciona igual: E es "cuánta fuerza por cada coulomb" y la fuerza sobre una carga q es F = q·E.</p></aside>
+<h3>¿Por qué usar el campo en lugar de la fuerza?</h3>
+<ul><li>Permite describir el efecto de muchas cargas fuente <b>una sola vez</b>, sin saber qué carga vendrá después.</li>
+<li>Se puede dibujar: con vectores y líneas de campo vemos "la forma" de la influencia eléctrica.</li>
+<li>Es la base del resto del curso: ley de Gauss, potencial y capacitores se construyen sobre el campo.</li></ul>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="carga-positiva" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Una carga positiva crea un campo en todo el espacio que la rodea, aunque allí no haya nada. Las flechas muestran ese campo en muchos puntos: mueve el punto P y la carga para ver que el campo existe en todas partes y es más intenso cerca de la carga.</p></div>
+</section>
+
+<h3>¿Para qué sirve en la vida real?</h3>
+<ul class="aplicaciones"><li><b>Pantallas táctiles de los celulares.</b> La pantalla mantiene un campo eléctrico sobre su superficie; tu dedo (conductor) lo deforma en el punto que tocas y el teléfono detecta dónde cambió el campo. Por eso no funcionan con un guante de lana.</li><li><b>Pararrayos.</b> El campo eléctrico es mucho más intenso cerca de las puntas de un conductor; la punta del pararrayos facilita que la descarga ocurra allí y se conduzca a tierra por un cable, en lugar de atravesar el edificio.</li><li><b>Impresoras de inyección continua (códigos en botellas y cajas).</b> Cada gotita de tinta recibe una carga y pasa entre dos placas con un campo eléctrico que la desvía; cambiando la carga de cada gota se decide dónde cae. Así se imprimen las fechas de vencimiento en las botellas.</li><li><b>Electrocardiograma y electroencefalograma.</b> El corazón y el cerebro producen campos eléctricos que llegan hasta la piel; los electrodos detectan esos cambios y los convierten en las curvas que lee el médico.</li></ul>
+  </div>
+</section>
+<section class="leccion" id="l2" data-titulo="Diferencia entre fuerza y campo eléctrico" data-etiqueta="Lección 2 de 6" data-partes="CD">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 2 de 6</p>
+    <h2>Diferencia entre fuerza y campo eléctrico</h2>
+    <p class="leccion-meta">Aprenderás a no confundir campo con fuerza.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<figure class="diagrama"><svg viewBox="0 0 700 210" role="img" aria-label="Diferencia entre campo y fuerza: el campo existe en el punto; la fuerza aparece al colocar una carga de prueba" class="svg-diagrama"><defs>
+  <marker id="fc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E8590C"/></marker>
+  <marker id="ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2B8A3E"/></marker>
+  <marker id="fv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#613D90"/></marker>
+  <marker id="fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8E8496"/></marker>
+</defs><rect width="700" height="210" rx="12" fill="#FBF8FA"/><circle cx="110" cy="120" r="22" fill="#C8385E"/><text x="110" y="128.36" text-anchor="middle" fill="#fff" font-size="26" font-weight="700">+</text><text x="110" y="159" text-anchor="middle" class="d-txt">carga fuente Q</text><circle cx="330" cy="120" r="5" fill="#1E1530"/><text x="330" y="150" text-anchor="middle" class="d-txt">punto P (vacío)</text><line x1="336" y1="120" x2="420" y2="120" stroke="#E8590C" stroke-width="3" marker-end="url(#fc)"/><text x="378.0" y="110.0" text-anchor="middle" class="d-txt" fill="#E8590C">E</text><text x="270" y="40" text-anchor="middle" class="d-txt">El campo existe en P aunque no haya nada allí</text><circle cx="560" cy="120" r="10" fill="#C8385E"/><text x="560" y="123.8" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">+</text><text x="560" y="147" text-anchor="middle" class="d-txt">q₀ de prueba</text><line x1="572" y1="120" x2="640" y2="120" stroke="#E8590C" stroke-width="2.5" marker-end="url(#fc)"/><text x="606.0" y="108.0" text-anchor="middle" class="d-txt" fill="#E8590C">E</text><line x1="572" y1="132" x2="620" y2="132" stroke="#2B8A3E" stroke-width="3" marker-end="url(#ff)"/><text x="616.0" y="154.0" text-anchor="middle" class="d-txt" fill="#2B8A3E">F = q₀E</text><text x="600" y="40" text-anchor="middle" class="d-txt">Si ponemos q₀ en P, aparece F</text></svg><figcaption>Izquierda: la carga fuente crea un campo E en el punto P, aunque P esté vacío. Derecha: al colocar una carga de prueba q₀, aparece la fuerza F = q₀E.</figcaption></figure>
+<table class="tabla-simple"><thead><tr><th></th><th>Campo eléctrico E</th><th>Fuerza eléctrica F</th></tr></thead><tbody>
+<tr><td>¿Qué es?</td><td>Propiedad de un <b>punto del espacio</b></td><td>Interacción que siente <b>una carga</b></td></tr>
+<tr><td>¿Quién lo determina?</td><td>Solo las cargas fuente</td><td>Las cargas fuente <b>y</b> la carga que lo siente</td></tr>
+<tr><td>¿Existe sin carga de prueba?</td><td>Sí</td><td>No</td></tr>
+<tr><td>Unidad</td><td>N/C</td><td>N</td></tr></tbody></table>
+
+<section class="ficha-formula" id="formula-campo">
+  <h3>Fuerza que un campo ejerce sobre una carga</h3>
+  <div class="tex-bloque">\vec{F} = q\,\vec{E}</div>
+  <p>La fuerza que siente una carga q colocada en un punto donde el campo vale E.</p>
+  <table class="tabla-variables"><thead><tr><th>Símbolo</th><th>Significado</th><th>Unidad</th></tr></thead><tbody><tr><td><span class="tex">\vec F</span></td><td>Fuerza sobre la carga</td><td>N</td></tr><tr><td><span class="tex">q</span></td><td>Carga colocada en el punto (con su signo)</td><td>C</td></tr><tr><td><span class="tex">\vec E</span></td><td>Campo eléctrico en ese punto</td><td>N/C</td></tr></tbody></table>
+  <details class="profundizar"><summary>Cuándo se usa, unidades y un ejemplo</summary><div class="profundizar-cuerpo">
+    <p><b>Cuándo se utiliza:</b> Siempre que conozcas el campo en un punto y quieras saber la fuerza sobre una carga que pongas allí (o al revés: E = F/q₀).</p>
+    <p><b>Unidades del resultado:</b> N. Si q > 0, F tiene el mismo sentido que E; si q < 0, sentido opuesto.</p>
+    <p><b>Ejemplo:</b> en un punto el campo vale 2 × 10⁴ N/C hacia el este. Una carga q = −3 μC siente F = (3 × 10⁻⁶)(2 × 10⁴) = 0.06 N, pero hacia el <b>oeste</b>, porque es negativa.</p>
+  </div></details>
+</section>
+<aside class="caja caja-cuidado"><p class="caja-titulo">Error frecuente</p><p>Duplicar la carga de prueba duplica la fuerza, pero <b>no</b> cambia el campo: E = F/q₀ se mantiene igual porque F y q₀ crecen juntas.</p></aside>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="carga-prueba" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Aquí ves juntos el campo E (lo crea la carga fuente) y la fuerza F = q₀E (la siente la carga de prueba). Cambia la carga de prueba y comprueba que F cambia pero E no.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l3" data-titulo="Dirección, sentido y vectores de campo" data-etiqueta="Lección 3 de 6" data-partes="C">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 3 de 6</p>
+    <h2>Dirección, sentido y vectores de campo</h2>
+    <p class="leccion-meta">Aprenderás cómo saber hacia dónde apunta el campo.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>El campo eléctrico es un <b>vector</b>. En cada punto tiene una magnitud (en N/C) y una dirección. Por convenio, la dirección del campo es la de la fuerza que sentiría una carga de prueba <b>positiva</b>:</p>
+<figure class="diagrama"><svg viewBox="0 0 600 250" role="img" aria-label="Campo de una carga positiva (sale) y de una negativa (entra)" class="svg-diagrama"><defs>
+  <marker id="fc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E8590C"/></marker>
+  <marker id="ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2B8A3E"/></marker>
+  <marker id="fv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#613D90"/></marker>
+  <marker id="fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8E8496"/></marker>
+</defs><rect width="600" height="250" rx="12" fill="#FBF8FA"/><circle cx="150" cy="120" r="20" fill="#C8385E"/><text x="150" y="127.6" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">+</text><line x1="184.0" y1="120.0" x2="245.0" y2="120.0" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="179.44486372867092" y1="137.0" x2="232.2724133595217" y2="167.5" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="167.0" y1="149.44486372867092" x2="197.5" y2="202.27241335952166" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="150.0" y1="154.0" x2="150.0" y2="215.0" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="133.0" y1="149.44486372867092" x2="102.50000000000003" y2="202.2724133595217" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="120.55513627132908" y1="137.0" x2="67.72758664047832" y2="167.5" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="116.0" y1="120.0" x2="55.0" y2="120.00000000000001" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="120.55513627132908" y1="103.00000000000001" x2="67.72758664047831" y2="72.50000000000003" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="133.0" y1="90.5551362713291" x2="102.49999999999996" y2="37.72758664047835" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="150.0" y1="86.0" x2="149.99999999999997" y2="25.0" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="167.0" y1="90.55513627132909" x2="197.5" y2="37.727586640478336" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="179.4448637286709" y1="102.99999999999999" x2="232.27241335952164" y2="72.49999999999996" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><text x="150" y="236" text-anchor="middle" class="d-txt">Carga positiva: E sale</text><circle cx="450" cy="120" r="20" fill="#3E6FC4"/><text x="450" y="127.6" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">−</text><line x1="545.0" y1="120.0" x2="484.0" y2="120.0" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="532.2724133595217" y1="167.5" x2="479.4448637286709" y2="137.0" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="497.5" y1="202.27241335952166" x2="467.0" y2="149.44486372867092" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="450.0" y1="215.0" x2="450.0" y2="154.0" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="402.5" y1="202.2724133595217" x2="433.0" y2="149.44486372867092" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="367.7275866404783" y1="167.5" x2="420.5551362713291" y2="137.0" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="355.0" y1="120.00000000000001" x2="416.0" y2="120.0" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="367.7275866404783" y1="72.50000000000003" x2="420.5551362713291" y2="103.00000000000001" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="402.49999999999994" y1="37.72758664047835" x2="433.0" y2="90.5551362713291" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="450.0" y1="25.0" x2="450.0" y2="86.0" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="497.5" y1="37.727586640478336" x2="467.0" y2="90.55513627132909" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><line x1="532.2724133595217" y1="72.49999999999996" x2="479.4448637286709" y2="102.99999999999999" stroke="#E8590C" stroke-width="2" marker-end="url(#fc)"/><text x="450" y="236" text-anchor="middle" class="d-txt">Carga negativa: E entra</text></svg><figcaption>El campo de una carga positiva apunta alejándose de ella; el de una negativa apunta hacia ella.</figcaption></figure>
+<ul><li><b>Carga fuente positiva:</b> una carga de prueba + sería empujada hacia afuera → E apunta <b>alejándose</b>.</li>
+<li><b>Carga fuente negativa:</b> una carga de prueba + sería atraída → E apunta <b>hacia la carga</b>.</li></ul>
+<h3>Vectores de campo</h3>
+<p>Una forma de representar el campo es dibujar flechas en muchos puntos: la <b>dirección</b> de cada flecha es la del campo y su <b>longitud</b> (o intensidad del color, en nuestros simuladores) indica la magnitud. Cerca de la carga las flechas son más intensas.</p>
+<details class="profundizar"><summary>Profundizar: Dirección y sentido</summary><div class="profundizar-cuerpo"><p>La <b>dirección</b> es la recta sobre la que actúa el vector (por ejemplo, horizontal); el <b>sentido</b> indica hacia qué lado de esa recta apunta (derecha o izquierda). Para una carga puntual, la dirección siempre es la recta que une la carga con el punto.</p></div></details>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="carga-positiva,carga-negativa" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Compara las dos pestañas: con la carga positiva el campo se aleja; con la negativa apunta hacia ella. Arrastra P alrededor de la carga y observa la dirección del vector.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l4" data-titulo="Líneas de campo" data-etiqueta="Lección 4 de 6" data-partes="C">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 4 de 6</p>
+    <h2>Líneas de campo</h2>
+    <p class="leccion-meta">Aprenderás a leer y dibujar líneas de campo.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>Las <b>líneas de campo</b> son otra forma de dibujar el campo: curvas que en cada punto son tangentes al vector E. Las inventó Michael Faraday para "ver" el campo.</p>
+<figure class="diagrama"><svg viewBox="0 0 600 265" role="img" aria-label="Líneas de campo de un dipolo" class="svg-diagrama"><defs>
+  <marker id="fc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E8590C"/></marker>
+  <marker id="ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2B8A3E"/></marker>
+  <marker id="fv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#613D90"/></marker>
+  <marker id="fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8E8496"/></marker>
+</defs><rect width="600" height="265" rx="12" fill="#FBF8FA"/><g fill="none" stroke="#B177B0" stroke-width="1.8"><path d="M190 130 C 250 3.500000000000014, 350 3.500000000000014, 410 130"/><path d="M190 130 C 250 49.5, 350 49.5, 410 130"/><path d="M190 130 C 250 89.75, 350 89.75, 410 130"/><path d="M190 130 C 250 130.0, 350 130.0, 410 130"/><path d="M190 130 C 250 170.25, 350 170.25, 410 130"/><path d="M190 130 C 250 210.5, 350 210.5, 410 130"/><path d="M190 130 C 250 256.5, 350 256.5, 410 130"/><line x1="190" y1="130" x2="60.0961894323342" y2="205.0"/><line x1="410" y1="130" x2="539.9038105676658" y2="205.0"/><line x1="190" y1="130" x2="40.0" y2="130.00000000000003"/><line x1="410" y1="130" x2="560.0" y2="130.00000000000003"/><line x1="190" y1="130" x2="60.0961894323342" y2="54.999999999999986"/><line x1="410" y1="130" x2="539.9038105676658" y2="54.999999999999986"/></g><path d="M296 63.625 L310 69.625 L296 75.625" fill="#613D90"/><path d="M296 124.0 L310 130.0 L296 136.0" fill="#613D90"/><path d="M296 184.375 L310 190.375 L296 196.375" fill="#613D90"/><circle cx="190" cy="130" r="20" fill="#C8385E"/><text x="190" y="137.6" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">+</text><circle cx="410" cy="130" r="20" fill="#3E6FC4"/><text x="410" y="137.6" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">−</text><text x="300" y="252" text-anchor="middle" class="d-txt">Las líneas salen de la carga positiva y llegan a la negativa; nunca se cruzan.</text></svg><figcaption>Líneas de campo de un dipolo (una carga positiva y una negativa).</figcaption></figure>
+<h3>Reglas de las líneas de campo</h3>
+<ol>
+<li>Salen de las cargas <b>positivas</b> y terminan en las <b>negativas</b> (o en el infinito).</li>
+<li>En cada punto, el campo es <b>tangente</b> a la línea y apunta en el sentido de las flechas.</li>
+<li>Donde las líneas están <b>más juntas</b>, el campo es <b>más intenso</b>.</li>
+<li><b>Nunca se cruzan</b>: si lo hicieran, el campo tendría dos direcciones en el mismo punto.</li>
+<li>El número de líneas que sale de una carga es proporcional a su valor.</li>
+</ol>
+<aside class="caja caja-cuidado"><p class="caja-titulo">Error frecuente</p><p>Las líneas de campo <b>no</b> son trayectorias: una carga soltada en reposo no tiene por qué seguir una línea curva (su velocidad no siempre apunta como su aceleración).</p></aside>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="dos-cargas" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Observa las líneas de campo de un dipolo: salen de la carga positiva y llegan a la negativa, y nunca se cruzan. Mueve las cargas y mira cómo se reorganizan las líneas.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l5" data-titulo="Principio de superposición" data-etiqueta="Lección 5 de 6" data-partes="CD">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 5 de 6</p>
+    <h2>Principio de superposición</h2>
+    <p class="leccion-meta">Aprenderás a sumar campos de varias cargas.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+<p>¿Qué pasa cuando hay varias cargas fuente? Cada una crea su propio campo, como si las demás no existieran. El campo total es la <b>suma vectorial</b> de todos:</p>
+<div class="tex-bloque">\vec{E}_{\text{total}} = \vec{E}_1 + \vec{E}_2 + \vec{E}_3 + \dots = \sum_i \vec{E}_i</div>
+<figure class="diagrama"><svg viewBox="0 0 560 270" role="img" aria-label="Principio de superposición: suma de vectores de campo" class="svg-diagrama"><defs>
+  <marker id="fc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E8590C"/></marker>
+  <marker id="ff" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2B8A3E"/></marker>
+  <marker id="fv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#613D90"/></marker>
+  <marker id="fg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8E8496"/></marker>
+</defs><rect width="560" height="270" rx="12" fill="#FBF8FA"/><circle cx="90" cy="200" r="18" fill="#C8385E"/><text x="90" y="206.84" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">+</text><text x="90" y="235" text-anchor="middle" class="d-txt">q₁ (+)</text><circle cx="470" cy="200" r="18" fill="#3E6FC4"/><text x="470" y="206.84" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">−</text><text x="470" y="235" text-anchor="middle" class="d-txt">q₂ (−)</text><circle cx="280" cy="90" r="5" fill="#1E1530"/><text x="292" y="82" text-anchor="start" class="d-txt">P</text><line x1="280" y1="90" x2="340" y2="55" stroke="#8E8496" stroke-width="2.5" marker-end="url(#fg)"/><text x="322.0" y="70.5" text-anchor="middle" class="d-txt" fill="#8E8496">E₁</text><line x1="280" y1="90" x2="345" y2="125" stroke="#8E8496" stroke-width="2.5" marker-end="url(#fg)"/><text x="328.5" y="117.5" text-anchor="middle" class="d-txt" fill="#8E8496">E₂</text><line x1="340" y1="55" x2="405" y2="90" stroke="#8E8496" stroke-dasharray="4 4"/><line x1="345" y1="125" x2="405" y2="90" stroke="#8E8496" stroke-dasharray="4 4"/><line x1="280" y1="90" x2="403" y2="90" stroke="#E8590C" stroke-width="3.5" marker-end="url(#fc)"/><text x="371.5" y="80.0" text-anchor="middle" class="d-txt" fill="#E8590C">E = E₁ + E₂</text><line x1="108" y1="190" x2="272" y2="96" stroke="#D9BCC6" stroke-dasharray="3 5"/><line x1="452" y1="190" x2="288" y2="96" stroke="#D9BCC6" stroke-dasharray="3 5"/><text x="280" y="255" text-anchor="middle" class="d-txt">Cada carga aporta su vector; el campo total es la suma VECTORIAL (regla del paralelogramo).</text></svg><figcaption>Superposición: el campo en P es la suma de los vectores E₁ (de q₁) y E₂ (de q₂).</figcaption></figure>
+<aside class="caja caja-ejemplo"><p class="caja-titulo">Un ejemplo rápido</p><p>Una carga +4 nC en x = 0 y otra −4 nC en x = 0.40 m. En el punto medio (x = 0.20 m), cada una crea un campo de magnitud <span class="tex">k(4\times10^{-9})/(0.20)^2</span> = 899 N/C. La positiva empuja hacia +x (lejos de ella) y la negativa atrae hacia +x (hacia ella): ¡los dos apuntan igual! E = 1.8 × 10³ N/C hacia +x.</p></aside>
+<h3>Dos caminos a partir de aquí</h3>
+<div class="dos-columnas">
+  <a class="tarjeta-concepto enlace-tarjeta" href="capitulo-2-1.html"><h4>2.1 Cargas puntuales →</h4><p>La superposición es una <b>suma</b> de unos pocos términos: una carga, dos cargas, varias cargas.</p></a>
+  <a class="tarjeta-concepto enlace-tarjeta" href="capitulo-2-2.html"><h4>2.2 Cargas continuas →</h4><p>La carga está repartida en barras, anillos o placas: la suma se convierte en una <b>integral</b>.</p></a>
+</div>
+
+<section class="bloque-simulacion">
+  <h3>Ahora, compruébalo en la simulación</h3>
+  <div class="simulador" data-ejercicios="superposicion" data-modo="guiado" data-procedimiento="cerrado"><p class="sim-mensaje">Agrega, elimina y mueve cargas. En P, los vectores grises son el campo de cada carga y el naranja es su suma vectorial.</p></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="l6" data-titulo="Autoevaluación de la introducción" data-etiqueta="Lección 6 de 6" data-partes="H">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Lección 6 de 6</p>
+    <h2>Autoevaluación de la introducción</h2>
+    <p class="leccion-meta">Aprenderás a comprobar que dominas las ideas básicas del campo.</p>
+  </header>
+  <div class="leccion-cuerpo">
+
+
+<section class="quiz" data-quiz="cap2-intro">
+  <h3>Autoevaluación: introducción al campo eléctrico</h3>
+  
+  <div class="pregunta" data-correcta="1" data-razon="E = F/q₀: indica la magnitud y la dirección de la fuerza por cada coulomb que sentiría una carga de prueba positiva.">
+    <p class="enunciado"><span class="nivel">Pregunta 1 de 4 · básico</span>¿Qué representa un vector de campo eléctrico en un punto?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="La fuerza depende de qué carga pongas; el campo no.">La fuerza que siente cualquier carga allí</button><button type="button" data-i="1" data-porque="">La fuerza por unidad de carga sobre una carga positiva de prueba</button><button type="button" data-i="2" data-porque="El campo no es una velocidad: en electrostática las cargas fuente están quietas.">La velocidad de las cargas en ese punto</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="F = qE = (1.602 × 10⁻¹⁹)(500) = 8.0 × 10⁻¹⁷ N. Como q es negativa, el sentido es opuesto a E: hacia abajo.">
+    <p class="enunciado"><span class="nivel">Pregunta 2 de 4 · intermedio</span>En un punto el campo vale 500 N/C hacia arriba. ¿Qué fuerza siente un electrón allí?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="El electrón es negativo: la fuerza va contra el campo.">8.0 × 10⁻¹⁷ N hacia arriba</button><button type="button" data-i="1" data-porque="">8.0 × 10⁻¹⁷ N hacia abajo</button><button type="button" data-i="2" data-porque="Hay que multiplicar por la carga del electrón.">500 N hacia abajo</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="1" data-razon="El campo total en cada punto es un único vector (la suma de todos los aportes). Una línea es tangente a ese vector, así que solo puede pasar una línea por cada punto.">
+    <p class="enunciado"><span class="nivel">Pregunta 3 de 4 · básico</span>¿Por qué dos líneas de campo nunca se cruzan?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Las líneas no son objetos físicos que se empujen.">Porque se repelen</button><button type="button" data-i="1" data-porque="">Porque el campo tendría dos direcciones en un mismo punto</button><button type="button" data-i="2" data-porque="El campo en cada punto es único.">Sí se cruzan cerca de las cargas</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="pregunta" data-correcta="2" data-razon="El campo lo crean las cargas fuente. La carga de prueba solo lo &quot;mide&quot;: al duplicar q₀ se duplica F y el cociente F/q₀ no cambia.">
+    <p class="enunciado"><span class="nivel">Pregunta 4 de 4 · básico</span>Duplicas la carga de prueba q₀ en un punto. ¿Qué pasa con el campo en ese punto?</p>
+    <div class="opciones"><button type="button" data-i="0" data-porque="Lo que se duplica es la fuerza.">Se duplica</button><button type="button" data-i="1" data-porque="E = F/q₀, pero F también se duplica.">Se reduce a la mitad</button><button type="button" data-i="2" data-porque="">No cambia</button></div>
+    <div class="retro" hidden aria-live="polite"></div>
+  </div>
+  <div class="quiz-pie"><p class="quiz-marcador" aria-live="polite"></p><button type="button" class="boton boton-claro boton-chico quiz-siguiente" hidden>Siguiente pregunta →</button><button type="button" class="boton boton-claro boton-chico quiz-reintentar" hidden>Reintentar</button></div>
+</section>
+
+  </div>
+</section>
+<section class="leccion" id="resumen" data-titulo="Resumen de la introducción" data-etiqueta="Resumen" data-partes="I">
+  <header class="leccion-cabecera">
+    <p class="leccion-num">Resumen</p>
+    <h2>Resumen de la introducción</h2>
+    
+  </header>
+  <div class="leccion-cuerpo">
+
+<div class="resumen-capitulo">
+<ul>
+<li>El <b>campo eléctrico</b> <span class="tex">\vec E = \vec F/q_0</span> es la fuerza por unidad de carga en un punto. Unidad: N/C.</li>
+<li>Lo generan las <b>cargas fuente</b>; existe aunque no haya carga de prueba.</li>
+<li>La fuerza sobre una carga q es <span class="tex">\vec F = q\vec E</span>: mismo sentido que E si q &gt; 0, opuesto si q &lt; 0.</li>
+<li>Apunta <b>alejándose</b> de cargas positivas y <b>hacia</b> las negativas.</li>
+<li>Las <b>líneas de campo</b> salen de + y llegan a −, no se cruzan y están más juntas donde E es mayor.</li>
+<li><b>Superposición:</b> <span class="tex">\vec E = \sum_i \vec E_i</span> (suma vectorial).</li>
+</ul>
+<p>Continúa con <a href="capitulo-2-1.html"><b>2.1 Cargas puntuales</b></a>.</p>
+</div>
+
+  </div>
+</section>
+        <nav class="leccion-nav" aria-label="Navegación entre lecciones"></nav>
+      </main>
+    </div>
+  </div>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <span>© 2026 BeyondPhysics · Proyecto de Física II — PUCMM</span>
+    </div>
+  </footer>
+
+  <script src="../lib/katex/katex.min.js"></script>
+  <script src="../js/libro/almacen.js"></script>
+  <script src="../js/fisica/nucleo.js"></script>
+  <script src="../js/fisica/fuentes.js"></script>
+  <script src="../js/fisica/simulacion-base.js"></script>
+  <script src="../js/fisica/sim-puntuales.js"></script>
+  <script src="../js/fisica/sim-continuas.js"></script>
+  <script src="../js/fisica/sim-gauss.js"></script>
+  <script src="../js/fisica/sim-potencial.js"></script>
+  <script src="../js/fisica/sim-capacitor.js"></script>
+  <script src="../js/fisica/registro.js"></script>
+  <script src="../js/config/ejercicios.js"></script>
+  <script src="../js/config/guias.js"></script>
+  <script src="../js/vista/lienzo.js"></script>
+  <script src="../js/vista/grafica.js"></script>
+  <script src="../js/vista/paneles.js"></script>
+  <script src="../js/app/tutorial.js"></script>
+  <script src="../js/app/practica-guiada.js"></script>
+  <script src="../js/app/simulador.js"></script>
+  <script src="../js/vista/laboratorios.js"></script>
+  <script src="../js/libro/libro.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
